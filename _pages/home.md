@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: "Mondego"
 layout: homelay
 excerpt: "Mondego Research Group at UC Irvine"
 sitemap: false

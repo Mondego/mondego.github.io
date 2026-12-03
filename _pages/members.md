@@ -59,6 +59,9 @@ permalink: /members/
 <br>
 <br>
 <br>
+{::nomarkdown}
+<script src="{{ site.baseurl }}/js/notes.js" data-base="{{ site.baseurl }}" defer></script>
+{:/nomarkdown}
 <style>
   @media (max-width: 420px) {.fa-ul::before{content: "\A";white-space: pre;}}
 </style>

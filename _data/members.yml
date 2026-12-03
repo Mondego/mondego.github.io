@@ -1,6 +1,6 @@
 # Current students (sorted by start year, then name).
 # photo:    file in images/group-members/students/ (leave empty to show initials)
-# homepage: personal website; clicking the photo/name opens it. Leave empty for no link.
+# homepage: personal website (or LinkedIn if none); clicking the photo/name opens it. Leave empty for no link.
 - name: Md Rakib Hossain
   photo: rakib-hossain.jpg
   role: PhD Student
@@ -11,19 +11,19 @@
   photo: ella-dodor.jpg
   role: PhD Student
   start: 2021
-  homepage:
+  homepage: https://www.linkedin.com/in/elladodor/
 
 - name: Samyak Jhaveri
   photo: samyak-jhaveri.jpg
   role: PhD Student
   start: 2021
-  homepage:
+  homepage: https://www.linkedin.com/in/samyak-jhaveri/
 
 - name: Iris Ma
   photo: iris-ma.jpg
   role: PhD Student
   start: 2022
-  homepage:
+  homepage: https://irisma00.github.io/
 
 - name: Yuangang (Ken) Li
   photo: yuangang-li.jpg

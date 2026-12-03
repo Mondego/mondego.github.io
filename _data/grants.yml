@@ -15,7 +15,8 @@
 #     by the Calit2-funded grants below.
 #   - NSF ACCESS allocations: allocations.access-ci.org current-projects JSON feed
 #     (CIS262727, CIS262729, CIS262730; Discover, 2026-11-30 to 2027-11-29).
-#     PIs are group students; Crista is listed as Co-PI.
+#     PIs are group students; Crista is listed as Co-PI. Intentionally not listed
+#     as entries; ACCESS appears only as a logo in the sponsor row (_pages/grants.md).
 #   - Not listed: ERC 695412, NSF 1544542, ONR 503353 from the DejaVu (OOPSLA 2017)
 #     acknowledgements -- those belong to co-author Jan Vitek.
 #
@@ -30,39 +31,6 @@
 #   Wikimedia Commons (public domain); Calit2 -- Wikimedia Commons (CC BY-SA 4.0);
 #   AHA -- heart.org; UCI Beall -- innovation.uci.edu.
 # Newest first.
-
-- title: "What Books Teach Language Models About Writing"
-  agency: "NSF ACCESS"
-  program: "Discover Allocation"
-  award_id: "CIS262730"
-  role: Co-PI
-  pi: "Iris Ma"
-  start: 2026
-  end: 2027
-  amount: "750,000 ACCESS Credits"
-  url: "https://allocations.access-ci.org/current-projects?_requestNumber=CIS262730"
-
-- title: "Verified End-to-End Code Generation"
-  agency: "NSF ACCESS"
-  program: "Discover Allocation"
-  award_id: "CIS262729"
-  role: Co-PI
-  pi: "Md Rakib Hossain"
-  start: 2026
-  end: 2027
-  amount: "750,000 ACCESS Credits"
-  url: "https://allocations.access-ci.org/current-projects?_requestNumber=CIS262729"
-
-- title: "CoVaL: Control-Value Separation in Foundation Models for Robust Reasoning in Astronomy, Physics, and Robotics"
-  agency: "NSF ACCESS"
-  program: "Discover Allocation"
-  award_id: "CIS262727"
-  role: Co-PI
-  pi: "Yuangang (Ken) Li"
-  start: 2026
-  end: 2027
-  amount: "750,000 ACCESS Credits"
-  url: "https://allocations.access-ci.org/current-projects?_requestNumber=CIS262727"
 
 - title: "RAGMan: Aligned Conversational Assistants"
   agency: "UCI Beall Applied Innovation"

@@ -16,10 +16,15 @@ permalink: /members/
   <div class="pi-links" markdown="0">
 <a href="https://scholar.google.com/citations?hl=en&user=FaY_RgsAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
 <a href="https://dblp.org/pid/l/CristinaVideiraLopes.html" target="_blank" rel="noopener" title="DBLP" aria-label="DBLP"><i class="ai ai-dblp"></i></a>
+<a href="https://github.com/crista" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
 <a href="https://tagide.com/" target="_blank" rel="noopener" title="Tagide" aria-label="Tagide"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></a>
   </div>
 
   </div>
+<div class="col-sm-8 pi-bio" markdown="0">
+<p>Cristina (Crista) Lopes is a Professor of Informatics in the School of Information and Computer Sciences at the University of California, Irvine, and Director of the Institute for Software Research at UC Irvine. Her research focuses on software engineering and programming languages for large-scale data and systems. Early in her career, she was a founding member of the team at Xerox PARC that developed Aspect-Oriented Programming. Along with her research program, she is also a prolific software developer. Her open source contributions include being one of the core developers of OpenSimulator, a virtual world server. She is also a founder and consultant of Encitra, a company specializing in online virtual reality for early-stage sustainable urban redevelopment projects. Her book “Exercises in Programming Style” has gained rave reviews. ACM Computing Surveys chose this volume in their list of “Notable Books” in 2014.</p>
+<p>She has a Ph.D. from Northeastern University, and MS and BS degrees from Instituto Superior Tecnico in Portugal. She is the recipient of several awards, including a prestigious CAREER Award and a Pizzigati Prize for Software in the Public Interest.</p>
+</div>
 </div>
 
 
@@ -35,7 +40,7 @@ permalink: /members/
 
 <h2 class="people-heading">Alumni</h2>
 
-{% assign alumni_groups = "phd|PhD,ms|Master's" | split: "," %}
+{% assign alumni_groups = "postdoc|Postdocs,phd|PhD,ms|Master's" | split: "," %}
 {% for g in alumni_groups %}
 {% assign g_parts = g | split: "|" %}
 {% assign group = site.data.alumni | where: "degree", g_parts[0] %}
@@ -43,7 +48,7 @@ permalink: /members/
 <div class="people-grid">
 {% for m in group %}
   {% if m.photo and m.photo != "" %}{% capture photo %}{{ site.url }}{{ site.baseurl }}/images/group-members/alumni/{{ m.photo }}{% endcapture %}{% else %}{% assign photo = "" %}{% endif %}
-  {% if m.start == m.end %}{% capture years %}{{ m.end }}{% endcapture %}{% else %}{% capture years %}{{ m.start }} – {{ m.end }}{% endcapture %}{% endif %}
+  {% if m.start == m.end or m.start == nil or m.start == "" %}{% capture years %}{{ m.end }}{% endcapture %}{% else %}{% capture years %}{{ m.start }} – {{ m.end }}{% endcapture %}{% endif %}
   {% include person-card.html name=m.name photo=photo link=m.linkedin position=m.position organization=m.organization years=years %}
 {% endfor %}
 </div>

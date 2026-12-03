@@ -1,10 +1,29 @@
 # Alumni, newest graduates first.
-# degree:       phd | ms   (controls which list they appear in)
+# degree:       postdoc | phd | ms   (controls which list they appear in)
 # position:     current job title   (leave empty if unknown)
 # organization: current company / institution
-# start / end:  years in the lab
+# start / end:  years in the lab (leave start empty if unknown; only the end year is shown)
 # photo:        file in images/group-members/alumni/ (leave empty to show initials)
 # linkedin:     clicking the photo/name opens this (LinkedIn, or another profile like Google Scholar). Leave empty for no link.
+
+# ---------------- Postdocs ----------------
+- name: Pedro Martins
+  degree: postdoc
+  photo: pedro-martins.jpg
+  position:
+  organization:
+  start: 2015
+  end: 2018
+  linkedin: https://github.com/pedromartins4
+
+- name: Ricardo Morla
+  degree: postdoc
+  photo: ricardo-morla.jpg
+  position: Data Scientist
+  organization: ThousandEyes (Cisco)
+  start: 2006
+  end: 2007
+  linkedin: https://www.linkedin.com/in/ricardomorla/
 
 # ---------------- PhD ----------------
 - name: Vanessa Klotzman
@@ -217,8 +236,8 @@
 
 - name: Anupriya Prasad
   degree: ms
-  photo:
-  position: Software Engineer
+  photo: anupriya-prasad.jpg
+  position: Senior Software Engineer, Machine Learning
   organization: Adobe
   start: 2020
   end: 2020
@@ -235,9 +254,9 @@
 
 - name: Andrea D'Souza
   degree: ms
-  photo:
-  position:
-  organization:
+  photo: andrea-dsouza.jpg
+  position: Software Engineer
+  organization: Facebook
   start: 2015
   end: 2016
   linkedin: https://www.linkedin.com/in/andrearenikadsouza/
@@ -249,6 +268,15 @@
   organization:
   start: 2014
   end: 2015
+  linkedin:
+
+- name: Xi Sun
+  degree: ms
+  photo:
+  position:
+  organization:
+  start:
+  end: 2014
   linkedin:
 
 - name: Pramit Choudhary
@@ -268,6 +296,15 @@
   start: 2011
   end: 2012
   linkedin: https://www.linkedin.com/in/praneetmhatre/
+
+- name: Shengwei (William) Li
+  degree: ms
+  photo:
+  position: Software Engineer
+  organization:
+  start: 2011
+  end: 2012
+  linkedin: https://www.linkedin.com/in/shengweili
 
 - name: Amy Henckel
   degree: ms
@@ -298,7 +335,7 @@
 
 - name: Trung Ngo
   degree: ms
-  photo:
+  photo: trung-ngo.jpg
   position: CEO
   organization: AgilityIO Vietnam
   start: 2005

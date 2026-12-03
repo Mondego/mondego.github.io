@@ -7,11 +7,11 @@
 # Fields:
 #   type:      Journal | Conference | Book | Book Chapter | Arxiv | Under Review | Technical Report | Thesis (Book and Book Chapter get their own badge)
 #   domain_id: one or more ids from _data/domains.yml, space-separated
-#   doi:       DOI link (shown as "DOI")
-#   url:       other link, e.g. arXiv (shown as "Link")
+#   doi:       DOI link (the paper title links here)
+#   url:       other link, e.g. arXiv (title links here when there is no DOI)
 #   venue:     short venue name shown as a badge, e.g. "ICSE", "TOSEM"
 #   award:     optional, e.g. "Distinguished Paper Award"
-#   pdf / code_link: optional ("" to hide)
+#   pdf / code_link: optional ("" to hide); shown as [pdf] / [code] after the year
 
 # ---------------- 2026 ----------------
 - title: "How Much Do Modern Embeddings Reveal? Inversion Attacks on Commercial Embedding Models"
@@ -128,7 +128,7 @@
   pdf: ""
   url: ""
   doi: "https://doi.org/10.1145/3643763"
-  code_link: ""
+  code_link: "https://github.com/Mondego/vRAG"
 
 - title: "SourcererJBF: A Java Build Framework For Large-Scale Compilation"
   authors: Md Rakib Hossain Misu, Rohan Achar, Cristina V. Lopes

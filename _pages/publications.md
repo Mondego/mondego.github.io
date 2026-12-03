@@ -31,7 +31,7 @@ permalink: /publications/
 <div class="papers {{ publi.year }} {{ publi.domain_id }}">
 <div class="col-sm-12">
   <p>
-  {% if publi.venue and publi.venue != "" %}<span class="pub-venue">{{ publi.venue }} {{ publi.year }}</span> {% elsif publi.type == "Book" %}<span class="pub-venue pub-book">Book {{ publi.year }}</span> {% elsif publi.type == "Book Chapter" %}<span class="pub-venue pub-chapter">Book Chapter {{ publi.year }}</span> {% elsif publi.type == "Under Review" %}<span class="pub-venue pub-review">Under Review {{ publi.year }}</span> {% elsif publi.type == "Arxiv" %}<span class="pub-venue pub-arxiv">arXiv {{ publi.year }}</span> {% endif %}{% assign title_link = "" %}{% if publi.doi and publi.doi != "" %}{% assign title_link = publi.doi %}{% elsif publi.url and publi.url != "" %}{% assign title_link = publi.url %}{% elsif publi.pdf and publi.pdf != "" %}{% assign title_link = publi.pdf %}{% endif %}{% if title_link != "" %}<a class="pub-title" href="{{ title_link }}" target="_blank"><b>{{ publi.title }}</b></a>{% else %}<b>{{ publi.title }}</b>{% endif %} <br/>
+  {% if publi.venue and publi.venue != "" %}<span class="pub-venue">{{ publi.venue }} {{ publi.year }}</span> {% elsif publi.type == "Book" %}<span class="pub-venue pub-book">Book {{ publi.year }}</span> {% elsif publi.type == "Book Chapter" %}<span class="pub-venue pub-chapter">Book Chapter {{ publi.year }}</span> {% elsif publi.type == "Under Review" %}<span class="pub-venue pub-review">Under Review {{ publi.year }}</span> {% elsif publi.type == "Arxiv" %}<span class="pub-venue pub-arxiv">arXiv {{ publi.year }}</span> {% elsif publi.type == "Technical Report" %}<span class="pub-venue pub-report">Tech Report {{ publi.year }}</span> {% endif %}{% assign title_link = "" %}{% if publi.doi and publi.doi != "" %}{% assign title_link = publi.doi %}{% elsif publi.url and publi.url != "" %}{% assign title_link = publi.url %}{% elsif publi.pdf and publi.pdf != "" %}{% assign title_link = publi.pdf %}{% endif %}{% if title_link != "" %}<a class="pub-title" href="{{ title_link }}" target="_blank"><b>{{ publi.title }}</b></a>{% else %}<b>{{ publi.title }}</b>{% endif %} <br/>
   <em>{{ publi.authors }} </em><br/>
   {{ publi.booktitle }} <b>[{{publi.year}}]</b>{% if publi.pdf and publi.pdf != "" and publi.pdf != title_link %} <a class="pub-extra" href="{{ publi.pdf }}" target="_blank">[pdf]</a>{% endif %}{% if publi.code_link and publi.code_link != "" %} <a class="pub-extra" href="{{ publi.code_link }}" target="_blank">[code]</a>{% endif %}{% if publi.award and publi.award != "" %}<br><span class="pub-award">&#127942; {{ publi.award }}</span>{% endif %}
   </p>
@@ -102,6 +102,7 @@ permalink: /publications/
 .pub-venue.pub-chapter { background-color: #E0A526; }
 .pub-venue.pub-review { background-color: #6A4C93; }
 .pub-venue.pub-arxiv { background-color: #2E8B57; }
+.pub-venue.pub-report { background-color: #5E6B78; }
 
 a.pub-title, a.pub-title:visited { color: inherit; }
 a.pub-title:hover { color: #196CA3; text-decoration: underline; }

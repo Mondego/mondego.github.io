@@ -218,21 +218,21 @@
 
 - name: Saumitra Kadge
   degree: ms
-  photo:
-  position:
-  organization:
+  photo: saumitra-kadge.jpg
+  position: Software Development Engineer
+  organization: Amazon
   start: 2020
   end: 2021
-  linkedin:
+  linkedin: https://www.linkedin.com/in/saumitra-kadge/
 
 - name: Xiaochen Yu
   degree: ms
-  photo:
-  position:
-  organization:
+  photo: xiaochen-yu.jpg
+  position: Software Development Engineer
+  organization: AWS
   start: 2020
   end: 2021
-  linkedin:
+  linkedin: https://www.linkedin.com/in/shawnyu3/
 
 - name: Anupriya Prasad
   degree: ms
@@ -245,7 +245,7 @@
 
 - name: Pritha Dawn
   degree: ms
-  photo:
+  photo: pritha-dawn.jpg
   position: Software Engineer
   organization: Microsoft
   start: 2019
@@ -268,7 +268,7 @@
   organization:
   start: 2014
   end: 2015
-  linkedin:
+  linkedin: https://www.linkedin.com/in/rezvan-ghaderi-1ba435a2/
 
 - name: Xi Sun
   degree: ms
@@ -299,9 +299,9 @@
 
 - name: Shengwei (William) Li
   degree: ms
-  photo:
-  position: Software Engineer
-  organization:
+  photo: shengwei-li.jpg
+  position: Senior Software Engineer
+  organization: Snap Inc.
   start: 2011
   end: 2012
   linkedin: https://www.linkedin.com/in/shengweili

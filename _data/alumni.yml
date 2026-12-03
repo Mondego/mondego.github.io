@@ -9,12 +9,12 @@
 # ---------------- Postdocs ----------------
 - name: Pedro Martins
   degree: postdoc
-  photo:
+  photo: pedro-martins.jpg
   position:
   organization:
   start: 2015
   end: 2018
-  linkedin:
+  linkedin: https://github.com/pedromartins4
 
 - name: Ricardo Morla
   degree: postdoc
@@ -300,11 +300,11 @@
 - name: Shengwei (William) Li
   degree: ms
   photo:
-  position:
+  position: Software Engineer
   organization:
-  start:
+  start: 2011
   end: 2012
-  linkedin:
+  linkedin: https://www.linkedin.com/in/shengweili
 
 - name: Amy Henckel
   degree: ms

@@ -12,31 +12,36 @@ The directory contains several **_.yml_** files to store different types of cont
 
 * Members & Alumni
 * Research Domains & Publications
-* Projects
 * Software & Datasets
 * Photos
 
 Follow the steps to learn how to add/update each type of content.
 
 * ### Add/Update Members & Alumni
-To add a new member, it requires to append the following entry in **[members.yml](/_data/members.yml)** file. 
-In generally, the entry should be at the  end of the file.<br>
-However, it can be placed anywhere to maintain the order/serialization of members. <br>
-Similarly, to add a new alumni just add an entry to the ***[alumni.yml](/_data/alumni.yml)*** file.
+The People page (`_pages/members.md`) has two sections, each driven by a data file.
+
+**Current students** — append to **[members.yml](/_data/members.yml)** and put the photo in `images/group-members/students/`:
 
 ``` yml
-- name: 
-  photo: dummy_dp.png
-  current_position:
-  current_organization:
-  email: 
-  # Homepage can be personal website/ Google Scholar/ LinkedIn or any other authenticated educational profiles such as Resarch_Gate, GitHub etc.
-  # However, keep it professional, do not add any social network account.
-  homepage:
-  # The value of number_educ varies between 1 to 5. Depending on the value, change the education1, education2 and so on.
-  number_educ: 2
-  education1:
-  education2:  
+- name: Jane Doe
+  photo: jane-doe.jpg       # square image works best; leave empty to show initials
+  role: PhD Student
+  start: 2025               # shown as "since 2025"
+  homepage: https://...     # clicking the photo/name opens this; leave empty for no link
+```
+
+**Alumni** — add to **[alumni.yml](/_data/alumni.yml)** (newest graduates first) and put the photo in `images/group-members/alumni/`.
+`degree` decides whether they are listed under PhD or Master's.
+
+``` yml
+- name: Jane Doe
+  degree: phd               # phd | ms
+  photo: jane-doe.jpg
+  position: Principal Scientist   # shown as "Principal Scientist @ Google"
+  organization: Google
+  start: 2019               # years in the lab, shown as "2019 – 2025"
+  end: 2025
+  linkedin: https://www.linkedin.com/in/...   # leave empty for no link
 ```
 
 * ### Add/Update Research Domain
@@ -80,30 +85,37 @@ To add a publication, it requires to append the following entry at **the top** o
   code_link:
 ```
 
-* ### Add Projects
+* ### Add/Update Projects
 
-To add a new project, it requires to create a **_YYYY-MM-DD-post-short-title.md_** 
-file inside the **[_projects](/_projects/)** directory.<br>
-The **_file name must be_** in **YYYY-MM-DD-project-short-title.md** format.<br>
-Before writing the project contents, the following entry must be made at the top of the **_YYYY-MM-DD-project-short-title.md_** file.
+Each project is one Markdown file in **[_projects](/_projects/)**. It gets its own page at `/projects/<file-name>/`
+and a card on the Projects page (`_pages/projects.md`). Put images in `images/projects/<project>/` and small
+downloadable data files in `files/projects/<project>/`. (Files over 50 MB don't belong in this repository.)
 
-
-```yaml
+``` yml
 ---
-layout: projects # Mandatory field 'projects'
-title:
-subtitle:
-author: 
-cover-img: /images/projects/img_file
-thumbnail-img: /images/projects/img_file
-share-img: /images/projects/img_file
-tags: [tag_name]
-permalink: /YYYY-MM-DD-project-short-title/
-comments: false
+layout: projects                 # Mandatory
+title: SourcererCC               # Mandatory
+subtitle: Scaling Type-3 Clone Detection to Large Software Repositories
+order: 1                         # position on the Projects page (lowest first)
+years: 2014–2016
+tags: [Code Clones, Tool]
+award: OOPSLA 2017 Distinguished Paper Award   # optional
+summary: >-                      # one or two sentences, shown on the card
+  A token-based clone detector that ...
+team: Hitesh Sajnani, Vaibhav Saini, Cristina V. Lopes
+collaborators: Chanchal K. Roy (University of Saskatchewan)   # optional
+links:                           # optional buttons under the title
+  - label: Source code
+    url: https://github.com/Mondego/SourcererCC
+papers:                          # optional, listed at the bottom of the page
+  - title: "SourcererCC: Scaling Code Clone Detection to Big-Code"
+    venue: ICSE 2016
+    doi: https://doi.org/10.1145/2884781.2884877   # or url: for non-DOI links
 ---
 
-# project contents ...
+## Overview
 
+Page content in Markdown ...
 ```
 
 * ### Add Photos

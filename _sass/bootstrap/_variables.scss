@@ -4,6 +4,26 @@ $bootstrap-sass-asset-helper: false !default;
 // --------------------------------------------------
 
 
+//== Theme palette
+//
+//## Light "Quiet Luxury" palette, matching the CEO website's light mode.
+
+$theme-bg:            #FBF9F3 !default;
+$theme-surface:       #F2EDE3 !default;
+$theme-ink:           #262626 !default;
+$theme-muted:         #5E5A54 !default;
+$theme-rule:          #DCD5C8 !default;
+$theme-accent:        #7A5C30 !default;
+$theme-field:         #FFFEFA !default;
+$theme-field-rule:    #CFC7B8 !default;
+
+$theme-footer-bg:     #262626 !default;
+$theme-footer-ink:    #FBF9F3 !default;
+$theme-footer-muted:  #C4BDB1 !default;
+$theme-footer-rule:   #45423D !default;
+$theme-footer-accent: #C8A96A !default;
+
+
 //== Colors
 //
 //## Gray and brand colors for use across Bootstrap.
@@ -15,7 +35,7 @@ $gray:                   lighten($gray-base, 33.5%) !default; // #555
 $gray-light:             lighten($gray-base, 60%) !default;   // #999
 $gray-lighter:           lighten($gray-base, 93.5%) !default; // #eee
 
-$brand-primary:         #158CBA !default;
+$brand-primary:         $theme-accent !default;
 $brand-success:         #28B62C !default;
 $brand-info:            #75CAEB !default;
 $brand-warning:         #FF851B !default;
@@ -27,9 +47,9 @@ $brand-danger:          #FF4136 !default;
 //## Settings for some of the most global styles.
 
 //** Background color for `<body>`.
-$body-bg:               #fff !default;
+$body-bg:               $theme-bg !default;
 //** Global text color on `<body>`.
-$text-color:            $gray !default;
+$text-color:            $theme-ink !default;
 
 //** Global textual link color.
 $link-color:            $brand-primary !default;
@@ -69,7 +89,7 @@ $line-height-computed:    floor(($font-size-base * $line-height-base)) !default;
 $headings-font-family:    inherit !default;
 $headings-font-weight:    400 !default;
 $headings-line-height:    1.1 !default;
-$headings-color:          $gray-dark !default;
+$headings-color:          $theme-ink !default;
 
 
 //== Iconography
@@ -130,13 +150,13 @@ $table-condensed-cell-padding:  5px !default;
 //** Default background color used for all tables.
 $table-bg:                      transparent !default;
 //** Background color used for `.table-striped`.
-$table-bg-accent:               #f9f9f9 !default;
+$table-bg-accent:               $theme-surface !default;
 //** Background color used for `.table-hover`.
-$table-bg-hover:                #f5f5f5 !default;
+$table-bg-hover:                $theme-surface !default;
 $table-bg-active:               $table-bg-hover !default;
 
 //** Border color for table and cell borders.
-$table-border-color:            $gray-lighter !default;
+$table-border-color:            $theme-rule !default;
 
 
 //== Buttons
@@ -145,12 +165,12 @@ $table-border-color:            $gray-lighter !default;
 
 $btn-font-weight:                normal !default;
 
-$btn-default-color:              $gray !default;
-$btn-default-bg:                 $gray-lighter !default;
+$btn-default-color:              $theme-ink !default;
+$btn-default-bg:                 $theme-surface !default;
 $btn-default-border:             darken($btn-default-bg, 5%) !default;
 
-$btn-primary-color:              #fff !default;
-$btn-primary-bg:                 $brand-primary !default;
+$btn-primary-color:              $theme-bg !default;
+$btn-primary-bg:                 $theme-ink !default;
 $btn-primary-border:             darken($btn-primary-bg, 5%) !default;
 
 $btn-success-color:              #fff !default;
@@ -182,14 +202,14 @@ $btn-border-radius-small:        $border-radius-small !default;
 //##
 
 //** `<input>` background color
-$input-bg:                       #fff !default;
+$input-bg:                       $theme-field !default;
 //** `<input disabled>` background color
-$input-bg-disabled:              $gray-lighter !default;
+$input-bg-disabled:              $theme-surface !default;
 
 //** Text color for `<input>`s
-$input-color:                    $gray !default;
+$input-color:                    $theme-ink !default;
 //** `<input>` border color
-$input-border:                   darken(#f8f8f8, 6.5%) !default;
+$input-border:                   $theme-field-rule !default;
 
 // TODO: Rename `$input-border-radius` to `$input-border-radius-base` in v4
 //** Default `.form-control` border radius
@@ -201,10 +221,10 @@ $input-border-radius-large:      $border-radius-large !default;
 $input-border-radius-small:      $border-radius-small !default;
 
 //** Border color for inputs on focus
-$input-border-focus:             #66afe9 !default;
+$input-border-focus:             $theme-accent !default;
 
 //** Placeholder text color
-$input-color-placeholder:        $gray-light !default;
+$input-color-placeholder:        $theme-muted !default;
 
 //** Default `.form-control` height
 $input-height-base:              ($line-height-computed + ($padding-base-vertical * 2) + 4) !default;
@@ -216,11 +236,11 @@ $input-height-small:             (floor($font-size-small * $line-height-small) +
 //** `.form-group` margin
 $form-group-margin-bottom:       15px !default;
 
-$legend-color:                   $gray-dark !default;
-$legend-border-color:            #e5e5e5 !default;
+$legend-color:                   $theme-ink !default;
+$legend-border-color:            $theme-rule !default;
 
 //** Background color for textual input addons
-$input-group-addon-bg:           $gray-lighter !default;
+$input-group-addon-bg:           $theme-surface !default;
 //** Border color for textual input addons
 $input-group-addon-border-color: $input-border !default;
 
@@ -233,18 +253,18 @@ $cursor-disabled:                not-allowed !default;
 //## Dropdown menu container and contents.
 
 //** Background for the dropdown menu.
-$dropdown-bg:                    #fff !default;
+$dropdown-bg:                    $theme-bg !default;
 //** Dropdown menu `border-color`.
-$dropdown-border:                $input-border !default;
+$dropdown-border:                $theme-rule !default;
 //** Dropdown menu `border-color` **for IE8**.
 $dropdown-fallback-border:       #ccc !default;
 //** Divider color for between dropdown items.
-$dropdown-divider-bg:            $gray-lighter !default;
+$dropdown-divider-bg:            $theme-rule !default;
 
 //** Dropdown link text color.
-$dropdown-link-color:            $gray-light !default;
+$dropdown-link-color:            $theme-muted !default;
 //** Hover color for dropdown links.
-$dropdown-link-hover-color:      $gray-dark !default;
+$dropdown-link-hover-color:      $theme-ink !default;
 //** Hover background for dropdown links.
 $dropdown-link-hover-bg:         transparent !default;
 
@@ -257,7 +277,7 @@ $dropdown-link-active-bg:        $component-active-bg !default;
 $dropdown-link-disabled-color:   $gray-lighter !default;
 
 //** Text color for headers within dropdown menus.
-$dropdown-header-color:          $gray-light !default;
+$dropdown-header-color:          $theme-muted !default;
 
 //** Deprecated `$dropdown-caret-color` as of v3.1.0
 $dropdown-caret-color:           #000 !default;
@@ -365,13 +385,13 @@ $navbar-padding-horizontal:        floor(($grid-gutter-width / 2)) !default;
 $navbar-padding-vertical:          (($navbar-height - $line-height-computed) / 2) !default;
 $navbar-collapse-max-height:       340px !default;
 
-$navbar-default-color:             $text-color !default;
-$navbar-default-bg:                #f8f8f8 !default;
-$navbar-default-border:            $input-border !default;
+$navbar-default-color:             $theme-ink !default;
+$navbar-default-bg:                $theme-bg !default;
+$navbar-default-border:            $theme-rule !default;
 
 // Navbar links
-$navbar-default-link-color:                $gray-light !default;
-$navbar-default-link-hover-color:          $gray-dark !default;
+$navbar-default-link-color:                $theme-ink !default;
+$navbar-default-link-hover-color:          $theme-accent !default;
 $navbar-default-link-hover-bg:             transparent !default;
 $navbar-default-link-active-color:         $navbar-default-link-hover-color !default;
 $navbar-default-link-active-bg:            transparent !default;
@@ -379,14 +399,14 @@ $navbar-default-link-disabled-color:       $gray-lighter !default;
 $navbar-default-link-disabled-bg:          transparent !default;
 
 // Navbar brand label
-$navbar-default-brand-color:               $navbar-default-link-hover-color !default;
+$navbar-default-brand-color:               $theme-ink !default;
 $navbar-default-brand-hover-color:         $navbar-default-link-hover-color !default;
 $navbar-default-brand-hover-bg:            transparent !default;
 
 // Navbar toggle
-$navbar-default-toggle-hover-bg:           #fff !default;
-$navbar-default-toggle-icon-bar-bg:        $gray-light !default;
-$navbar-default-toggle-border-color:       $gray-lighter !default;
+$navbar-default-toggle-hover-bg:           $theme-surface !default;
+$navbar-default-toggle-icon-bar-bg:        $theme-ink !default;
+$navbar-default-toggle-border-color:       $theme-rule !default;
 
 
 //=== Inverted navbar
@@ -421,7 +441,7 @@ $navbar-inverse-toggle-border-color:        $gray-lighter !default;
 
 //=== Shared nav styles
 $nav-link-padding:                          10px 15px !default;
-$nav-link-hover-bg:                         #fff !default;
+$nav-link-hover-bg:                         $theme-surface !default;
 
 $nav-disabled-link-color:                   $gray-light !default;
 $nav-disabled-link-hover-color:             $gray-light !default;
@@ -431,8 +451,8 @@ $nav-tabs-border-color:                     $navbar-default-border !default;
 
 $nav-tabs-link-hover-border-color:          $gray-lighter !default;
 
-$nav-tabs-active-link-hover-bg:             #fff !default;
-$nav-tabs-active-link-hover-color:          $gray !default;
+$nav-tabs-active-link-hover-bg:             $theme-bg !default;
+$nav-tabs-active-link-hover-color:          $theme-ink !default;
 $nav-tabs-active-link-hover-border-color:   $nav-tabs-border-color !default;
 
 $nav-tabs-justified-link-border-color:            $nav-tabs-border-color !default;
@@ -487,7 +507,7 @@ $pager-disabled-color:                 $pagination-disabled-color !default;
 
 $jumbotron-padding:              30px !default;
 $jumbotron-color:                inherit !default;
-$jumbotron-bg:                   #fafafa !default;
+$jumbotron-bg:                   $theme-surface !default;
 $jumbotron-heading-color:        inherit !default;
 $jumbotron-font-size:            ceil(($font-size-base * 1.5)) !default;
 $jumbotron-heading-font-size:    ceil(($font-size-base * 4.5)) !default;
@@ -537,7 +557,7 @@ $tooltip-arrow-color:         $tooltip-bg !default;
 //##
 
 //** Popover body background color
-$popover-bg:                          #fff !default;
+$popover-bg:                          $theme-bg !default;
 //** Popover maximum width
 $popover-max-width:                   276px !default;
 //** Popover border color
@@ -597,7 +617,7 @@ $modal-title-padding:         15px !default;
 $modal-title-line-height:     $line-height-base !default;
 
 //** Background color of modal content area
-$modal-content-bg:                             #fff !default;
+$modal-content-bg:                             $theme-bg !default;
 //** Modal content border color
 $modal-content-border-color:                   rgba(0,0,0,.05) !default;
 //** Modal content border color **for IE8**
@@ -608,7 +628,7 @@ $modal-backdrop-bg:           #000 !default;
 //** Modal backdrop opacity
 $modal-backdrop-opacity:      .5 !default;
 //** Modal header border color
-$modal-header-border-color:   #e5e5e5 !default;
+$modal-header-border-color:   $theme-rule !default;
 //** Modal footer border color
 $modal-footer-border-color:   $modal-header-border-color !default;
 
@@ -670,14 +690,14 @@ $progress-bar-info-bg:        $brand-info !default;
 //##
 
 //** Background color on `.list-group-item`
-$list-group-bg:                 #fff !default;
+$list-group-bg:                 $theme-bg !default;
 //** `.list-group-item` border color
-$list-group-border:             $gray-lighter !default;
+$list-group-border:             $theme-rule !default;
 //** List group border radius
 $list-group-border-radius:      $border-radius-base !default;
 
 //** Background color of single list items on hover
-$list-group-hover-bg:           #f5f5f5 !default;
+$list-group-hover-bg:           $theme-surface !default;
 //** Text color of active list items
 $list-group-active-color:       $component-active-color !default;
 //** Background color of active list elements
@@ -694,16 +714,16 @@ $list-group-disabled-bg:         $gray-lighter !default;
 //** Text color for content within disabled list items
 $list-group-disabled-text-color: $list-group-disabled-color !default;
 
-$list-group-link-color:         #555 !default;
+$list-group-link-color:         $theme-ink !default;
 $list-group-link-hover-color:   $list-group-link-color !default;
-$list-group-link-heading-color: #333 !default;
+$list-group-link-heading-color: $theme-ink !default;
 
 
 //== Panels
 //
 //##
 
-$panel-bg:                    #fff !default;
+$panel-bg:                    $theme-bg !default;
 $panel-body-padding:          15px !default;
 $panel-heading-padding:       10px 15px !default;
 $panel-footer-padding:        $panel-heading-padding !default;
@@ -711,11 +731,11 @@ $panel-border-radius:         $border-radius-base !default;
 
 //** Border color for elements within panels
 $panel-inner-border:          transparent !default;
-$panel-footer-bg:             #f5f5f5 !default;
+$panel-footer-bg:             $theme-surface !default;
 
-$panel-default-text:          $gray-dark !default;
+$panel-default-text:          $theme-ink !default;
 $panel-default-border:        transparent !default;
-$panel-default-heading-bg:    #f5f5f5 !default;
+$panel-default-heading-bg:    $theme-surface !default;
 
 $panel-primary-text:          #fff !default;
 $panel-primary-border:        transparent !default;
@@ -747,7 +767,7 @@ $thumbnail-padding:           4px !default;
 //** Thumbnail background color
 $thumbnail-bg:                $body-bg !default;
 //** Thumbnail border color
-$thumbnail-border:            $gray-lighter !default;
+$thumbnail-border:            $theme-rule !default;
 //** Thumbnail border radius
 $thumbnail-border-radius:     $border-radius-base !default;
 
@@ -762,7 +782,7 @@ $thumbnail-caption-padding:   9px !default;
 //##
 
 $well-bg:                     $jumbotron-bg !default;
-$well-border:                 darken($well-bg, 7%) !default;
+$well-border:                 $theme-rule !default;
 
 
 //== Badges
@@ -777,7 +797,7 @@ $badge-bg:                    $brand-primary !default;
 //** Badge text color in active nav link
 $badge-active-color:          $link-color !default;
 //** Badge background color in active nav link
-$badge-active-bg:             #fff !default;
+$badge-active-bg:             $theme-bg !default;
 
 $badge-font-weight:           normal !default;
 $badge-line-height:           1 !default;
@@ -793,9 +813,9 @@ $breadcrumb-padding-horizontal: 15px !default;
 //** Breadcrumb background color
 $breadcrumb-bg:                 $well-bg !default;
 //** Breadcrumb text color
-$breadcrumb-color:              $gray-light !default;
+$breadcrumb-color:              $theme-muted !default;
 //** Text color of current page in the breadcrumb
-$breadcrumb-active-color:       $gray-light !default;
+$breadcrumb-active-color:       $theme-muted !default;
 //** Textual separator for between breadcrumb elements
 $breadcrumb-separator:          ">" !default;
 
@@ -831,14 +851,14 @@ $close-text-shadow:           0 1px 0 #fff !default;
 //##
 
 $code-color:                  #c7254e !default;
-$code-bg:                     #f9f2f4 !default;
+$code-bg:                     $theme-surface !default;
 
 $kbd-color:                   #fff !default;
 $kbd-bg:                      #333 !default;
 
-$pre-bg:                      #f5f5f5 !default;
-$pre-color:                   $gray-dark !default;
-$pre-border-color:            #ccc !default;
+$pre-bg:                      $theme-surface !default;
+$pre-color:                   $theme-ink !default;
+$pre-border-color:            $theme-rule !default;
 $pre-scrollable-max-height:   340px !default;
 
 
@@ -849,22 +869,22 @@ $pre-scrollable-max-height:   340px !default;
 //** Horizontal offset for forms and lists.
 $component-offset-horizontal: 180px !default;
 //** Text muted color
-$text-muted:                  $gray-light !default;
+$text-muted:                  $theme-muted !default;
 //** Abbreviations and acronyms border color
-$abbr-border-color:           $gray-light !default;
+$abbr-border-color:           $theme-muted !default;
 //** Headings small color
-$headings-small-color:        $gray-light !default;
+$headings-small-color:        $theme-muted !default;
 //** Blockquote small color
-$blockquote-small-color:      $gray-light !default;
+$blockquote-small-color:      $theme-muted !default;
 //** Blockquote font size
 $blockquote-font-size:        ($font-size-base * 1.25) !default;
 //** Blockquote border color
-$blockquote-border-color:     $gray-lighter !default;
+$blockquote-border-color:     $theme-rule !default;
 //** Page header border color
-$page-header-border-color:    $gray-lighter !default;
+$page-header-border-color:    $theme-rule !default;
 //** Width of horizontal description list titles
 $dl-horizontal-offset:        $component-offset-horizontal !default;
 //** Point at which .dl-horizontal becomes horizontal
 $dl-horizontal-breakpoint:    $grid-float-breakpoint !default;
 //** Horizontal line color.
-$hr-border:                   $gray-lighter !default;
+$hr-border:                   $theme-rule !default;

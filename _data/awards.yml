@@ -1,0 +1,151 @@
+# Awards and honors for the Mondego group.
+#
+# Sources (checked 2026-12-02):
+#   - CV: CV-VideiraLopes-Jan22.pdf, "Awards and Honors" and the award notes on
+#     publications (C.26, C.41, C.105, C.109, J.24).
+#   - Old group site (Downloads/mondego/index.html, "Mondego Group Awards"): adds the
+#     ICS Dean's Award for Excellence in Service (2007), the Butterworth Competition
+#     winners (2007, 2011) and the Microsoft Speller Challenge (2011).
+#   - Test of Time Award (2017): the CV says it goes to an ECOOP paper from 20 years
+#     earlier, i.e. "Aspect-Oriented Programming" (ECOOP'97, CV C.6).
+#   - Paper DOIs match _data/publications.yml.
+#
+# Fields:
+#   category: honor (Cristina V. Lopes) | paper | competition
+#   year, title, who (people, for paper/competition), venue / org, note, url
+# Newest first within each category.
+
+# ---------------- Honors (Cristina V. Lopes) ----------------
+- category: honor
+  year: 2021
+  title: "Chancellor's Professor"
+  org: "University of California, Irvine"
+
+- category: honor
+  year: 2020
+  title: "Special Recognition, ACM SIGSOFT and IEEE Computer Society TCSE"
+  note: "For outstanding contributions as Virtualization Chair of ICSE 2020"
+
+- category: honor
+  year: 2019
+  title: "IEEE Fellow"
+  org: "IEEE"
+
+- category: honor
+  year: 2018
+  title: "Dean's Honoree for Teaching Excellence"
+  org: "Bren School of ICS, UC Irvine"
+
+- category: honor
+  year: 2017
+  title: "AITO Test of Time Award"
+  org: "ECOOP 2017"
+  note: "For \"Aspect-Oriented Programming\" (ECOOP 1997), with Kiczales, Lamping, Mendhekar, Maeda, Loingtier and Irwin"
+  url: "https://doi.org/10.1007/bfb0053381"
+
+- category: honor
+  year: 2016
+  title: "Pizzigati Prize for Software in the Public Interest"
+  org: "Tides Foundation"
+  note: "For OpenSimulator's Hypergrid"
+
+- category: honor
+  year: 2011
+  title: "ACM Distinguished Scientist"
+  org: "ACM"
+
+- category: honor
+  year: 2010
+  title: "IEEE Senior Member"
+  org: "IEEE"
+
+- category: honor
+  year: 2007
+  title: "Dean's Award for Excellence in Service"
+  org: "Bren School of ICS, UC Irvine"
+
+- category: honor
+  year: 2004
+  title: "NSF CAREER Award"
+  org: "National Science Foundation"
+
+- category: honor
+  year: 2004
+  title: "Chancellor's Award for Excellence in Undergraduate Research"
+  org: "University of California, Irvine"
+
+- category: honor
+  year: 2004
+  title: "Distinguished Alumni Award"
+  org: "Northeastern University"
+
+- category: honor
+  year: 2000
+  title: "Xerox Achievement Award"
+  org: "Xerox"
+
+- category: honor
+  year: "1992–1997"
+  title: "Fulbright Scholar"
+
+- category: honor
+  year: "1992–1997"
+  title: "Fellowship, Portuguese Foundation for Science and Technology"
+
+# ---------------- Paper awards ----------------
+- category: paper
+  year: 2019
+  title: "Distinguished Artifact Award"
+  venue: "ICSE 2019"
+  paper: "Towards Automating Precision Studies of Clone Detectors"
+  who: "Vaibhav Saini, Farima Farmahinifarahani, Yadong Lu, Di Yang, Pedro Martins, Hitesh Sajnani, Pierre Baldi, Cristina V. Lopes"
+  url: "https://doi.org/10.1109/ICSE.2019.00023"
+
+- category: paper
+  year: 2018
+  title: "Distinguished Paper Award"
+  venue: "ESEC/FSE 2018"
+  paper: "Oreo: Detection of Clones in the Twilight Zone"
+  who: "Vaibhav Saini, Farima Farmahinifarahani, Yadong Lu, Pierre Baldi, Cristina V. Lopes"
+  url: "https://doi.org/10.1145/3236024.3236026"
+
+- category: paper
+  year: 2017
+  title: "Distinguished Artifact Award"
+  venue: "OOPSLA 2017"
+  paper: "DéjàVu: A Map of Code Duplicates on GitHub"
+  who: "Cristina V. Lopes, Petr Maj, Pedro Martins, Vaibhav Saini, Di Yang, Jakub Zitny, Hitesh Sajnani, Jan Vitek"
+  url: "https://doi.org/10.1145/3133908"
+
+- category: paper
+  year: 2009
+  title: "Best Paper Award"
+  venue: "MSR 2009"
+  paper: "Mining Search Topics from a Code Search Engine Usage Log"
+  who: "Sushil Bajracharya, Cristina V. Lopes"
+  url: "https://doi.org/10.1109/msr.2009.5069489"
+
+- category: paper
+  year: 2007
+  title: "Mining Challenge Winner"
+  venue: "MSR 2007"
+  paper: "Mining Eclipse Developer Contributions via Author-Topic Models"
+  who: "Erik Linstead, Paul Rigor, Sushil Bajracharya, Cristina V. Lopes, Pierre Baldi"
+  url: "https://doi.org/10.1109/msr.2007.20"
+
+# ---------------- Competitions and student awards ----------------
+- category: competition
+  year: 2011
+  title: "3rd Place, Microsoft Speller Challenge"
+  note: "Out of 100+ competing teams"
+  who: "Y. Ganjisaffar, A. Zilio, S. Javanmardi, I. Cetindil, M. Sikka, S. Katumalla, N. Khatib, C. Li, Cristina V. Lopes"
+
+- category: competition
+  year: 2011
+  title: "Winners, ICS/UCI Butterworth Competition"
+  who: "Arthur Valadares, Jackie Doong, Boaz Gurdin"
+
+- category: competition
+  year: 2007
+  title: "Winner, ICS/UCI Butterworth Competition"
+  who: "Sara Javanmardi"

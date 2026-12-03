@@ -1,37 +1,90 @@
 $(document).ready(function () {
 
-    // get recent five years
-    const present = new Date().getFullYear();
-    const older = present - 10;
-    const recent_years = [present, present - 1, present - 2, present - 3, present - 4, present-5, present-6, present-7,present-8, present-9];
+    const PAGE_SIZE = 10;          // publications per page
 
-    // add recent five years filter button dynamically
-    $('#filterByYear').append('<button type="button" class="btn  filterBtn selected" id="all">All</button>');
-    for (let year = present; year > older; year--) {
-        $('#filterByYear').append('<button type="button" class="btn  filterBtn " id="' + year + '">' + year + '</button>');
+    // Year buttons: the past 5 years (current year and the 4 before it), then "Older".
+    const NUM_RECENT_YEARS = 5;
+    const present = new Date().getFullYear();
+    const recent_years = [];
+    for (let i = 0; i < NUM_RECENT_YEARS; i++) {
+        recent_years.push(present - i);
     }
+
+    // add year filter buttons dynamically
+    $('#filterByYear').append('<button type="button" class="btn  filterBtn selected" id="all">All</button>');
+    recent_years.forEach(function (year) {
+        // skip years with no publications (e.g. 2022)
+        if ($('.papers.' + year).length === 0) return;
+        $('#filterByYear').append('<button type="button" class="btn  filterBtn " id="' + year + '">' + year + '</button>');
+    });
     $('#filterByYear').append('<button type="button" class="btn filterBtn " id="older">Older</button>');
 
-    // click on button  in the filter area
-    $("button").click(function (event) {
-        let filter_id = event.target.id;
-        // remove the already selected filter
-        $('.selected').removeClass("selected");
-        // highlighted the selected filter
-        $('#' + filter_id).addClass("selected");
-        let filter_class = '.' + filter_id;
-        if (filter_id == 'all') {
-            $('.papers').show();
-        } else if (filter_id == 'older') {
-            $('.papers').hide();
-            // show all publications except the recent years
-            $('.papers').not('.' + recent_years[0]).not('.' + recent_years[1])
-                .not('.' + recent_years[2]).not('.' + recent_years[3]).not('.' + recent_years[4]).not('.' + recent_years[5])
-				.not('.' + recent_years[6]).not('.' + recent_years[7]).not('.' + recent_years[8]).not('.' + recent_years[9]).show();
-        } else {
-            // show only the selected filtered papers
-            $(filter_class).show();
-            $('.papers').not(filter_class).hide();
+    // the publications matching a filter button
+    function matching(filter_id) {
+        if (filter_id == 'all') return $('.papers');
+        if (filter_id == 'older') {
+            let older = $('.papers');
+            recent_years.forEach(function (year) { older = older.not('.' + year); });
+            return older;
         }
+        return $('.papers.' + filter_id);
+    }
+
+    let current = $('.papers');
+
+    // page numbers to show: always first and last, plus two either side of the current page
+    function pageList(page, total) {
+        const pages = [];
+        for (let p = 1; p <= total; p++) {
+            if (p == 1 || p == total || Math.abs(p - page) <= 2) {
+                pages.push(p);
+            } else if (pages[pages.length - 1] !== '…') {
+                pages.push('…');
+            }
+        }
+        return pages;
+    }
+
+    function showPage(page) {
+        const total = Math.max(1, Math.ceil(current.length / PAGE_SIZE));
+        page = Math.min(Math.max(1, page), total);
+
+        $('.papers').hide();
+        current.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE).show();
+
+        const pager = $('#pub-pager').empty();
+        if (total <= 1) return;
+        pager.append('<button type="button" class="pageBtn" data-page="' + (page - 1) + '"' +
+            (page == 1 ? ' disabled' : '') + ' aria-label="Previous page">&lsaquo; Prev</button>');
+        pageList(page, total).forEach(function (p) {
+            if (p === '…') {
+                pager.append('<span class="pageGap">…</span>');
+            } else {
+                pager.append('<button type="button" class="pageBtn' + (p == page ? ' current' : '') +
+                    '" data-page="' + p + '"' + (p == page ? ' aria-current="page"' : '') + '>' + p + '</button>');
+            }
+        });
+        pager.append('<button type="button" class="pageBtn" data-page="' + (page + 1) + '"' +
+            (page == total ? ' disabled' : '') + ' aria-label="Next page">Next &rsaquo;</button>');
+        pager.append('<span class="pageInfo">' + current.length + ' publications</span>');
+    }
+
+    // click on a filter button: filter, then go back to page 1
+    $('.filterBtn').click(function (event) {
+        let filter_id = event.target.id;
+        $('.filterBtn.selected').removeClass('selected');
+        $('#' + filter_id).addClass('selected');
+        current = matching(filter_id);
+        showPage(1);
     });
+
+    // click on a page button: show that page and scroll back to the top of the list
+    $('#pub-pager').on('click', '.pageBtn', function () {
+        if ($(this).prop('disabled')) return;
+        showPage(parseInt($(this).data('page'), 10));
+        const top = $('#publications_space').offset().top - 80;   // room for the fixed navbar
+        if ($(window).scrollTop() > top) $('html, body').scrollTop(top);
+    });
+
+    showPage(1);
 })

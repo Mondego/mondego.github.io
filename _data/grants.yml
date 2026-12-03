@@ -1,0 +1,287 @@
+# Research grants for the Mondego group (PI: Cristina V. Lopes).
+#
+# Sources (checked 2026-12-02):
+#   - CV: CV-VideiraLopes-Jan22.pdf, "Contracts, Grants and Sponsored Research"
+#     (the Mar 2026 CV lists the same grants).
+#   - NSF awards: NSF Award Search API (api.nsf.gov). NSF dates/amounts are used
+#     where they differ from the CV (NSF end dates include no-cost extensions).
+#   - DARPA "Software Analytics for Big Code": USAspending.gov, grant FA8750-16-2-0286
+#     (Dept. of the Air Force / AFRL for DARPA MUSE), 2016-08-16 to 2018-08-16, $562,762.
+#   - PoP grant: https://innovation.uci.edu/pop/ ("2024 Spring Awardees", AI Track);
+#     not in Crista's CV; amount from Iris Ma's CV.
+#   - Old group site (Downloads/mondego/index.html, "Funding"): NSF awards and DARPA
+#     MUSE match the entries below; adds the AHA award number (13GRNT16990060) and the
+#     Amazon AWS gift. Its "Additional gifts" line also names Calit2, which is covered
+#     by the Calit2-funded grants below.
+#   - NSF ACCESS allocations: allocations.access-ci.org current-projects JSON feed
+#     (CIS262727, CIS262729, CIS262730; Discover, 2026-11-30 to 2027-11-29).
+#     PIs are group students; Crista is listed as Co-PI.
+#   - Not listed: ERC 695412, NSF 1544542, ONR 503353 from the DejaVu (OOPSLA 2017)
+#     acknowledgements -- those belong to co-author Jan Vitek.
+#
+# Fields:
+#   title, agency, program, award_id, role (PI / Co-PI / Member), pi (if Crista is
+#   Co-PI, or the PI when role is Member, i.e. Crista not on the award),
+#   co_pis, note, start, end (years), amount (USD string), url,
+#   category: grant (default) | gift  -- gifts render in "Industry Support"
+#   logo: file in images/sponsors/ (optional; otherwise mapped from `agency` in
+#         _pages/grants.md; entries with no logo get a letter badge)
+# Logo sources: NSF seal, DARPA, Intel, Northrop Grumman, Microsoft, UC seal --
+#   Wikimedia Commons (public domain); Calit2 -- Wikimedia Commons (CC BY-SA 4.0);
+#   AHA -- heart.org; UCI Beall -- innovation.uci.edu.
+# Newest first.
+
+- title: "What Books Teach Language Models About Writing"
+  agency: "NSF ACCESS"
+  program: "Discover Allocation"
+  award_id: "CIS262730"
+  role: Co-PI
+  pi: "Iris Ma"
+  start: 2026
+  end: 2027
+  amount: "750,000 ACCESS Credits"
+  url: "https://allocations.access-ci.org/current-projects?_requestNumber=CIS262730"
+
+- title: "Verified End-to-End Code Generation"
+  agency: "NSF ACCESS"
+  program: "Discover Allocation"
+  award_id: "CIS262729"
+  role: Co-PI
+  pi: "Md Rakib Hossain"
+  start: 2026
+  end: 2027
+  amount: "750,000 ACCESS Credits"
+  url: "https://allocations.access-ci.org/current-projects?_requestNumber=CIS262729"
+
+- title: "CoVaL: Control-Value Separation in Foundation Models for Robust Reasoning in Astronomy, Physics, and Robotics"
+  agency: "NSF ACCESS"
+  program: "Discover Allocation"
+  award_id: "CIS262727"
+  role: Co-PI
+  pi: "Yuangang (Ken) Li"
+  start: 2026
+  end: 2027
+  amount: "750,000 ACCESS Credits"
+  url: "https://allocations.access-ci.org/current-projects?_requestNumber=CIS262727"
+
+- title: "RAGMan: Aligned Conversational Assistants"
+  agency: "UCI Beall Applied Innovation"
+  program: "Proof of Product (PoP) Grant, Artificial Intelligence Track"
+  role: PI
+  start: 2024
+  amount: "$48,000"
+  url: "https://innovation.uci.edu/pop/"
+
+- title: "Collaborative Research: RAPID: Virtual Conference Platform"
+  agency: NSF
+  program: "HCC / SHF"
+  award_id: "2035000"
+  role: PI
+  note: "Collaborative award with Jonathan Bell and Benjamin Pierce ($160,000 total)"
+  start: 2020
+  end: 2021
+  amount: "$93,326"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=2035000"
+
+- title: "Principles of Deep Neural Network Software"
+  agency: "UCI Bren School of ICS"
+  program: "Exploration Grant"
+  role: PI
+  co_pis: "Pierre Baldi"
+  start: 2019
+  end: 2020
+  amount: "$75,000"
+
+- title: "CRI: CI-New: Collaborative Research: NJR: A Normalized Java Resource"
+  agency: NSF
+  program: "CISE Community Research Infrastructure"
+  award_id: "1823227"
+  role: PI
+  note: "Collaborative award with Jens Palsberg ($1,100,000 total)"
+  start: 2018
+  end: 2022
+  amount: "$500,000"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=1823227"
+
+- title: "Collaborative Research: CI-P: NJR: A National Java Resource"
+  agency: NSF
+  program: "CISE Community Research Infrastructure (planning grant)"
+  award_id: "1730229"
+  role: PI
+  note: "Collaborative award with Jens Palsberg ($120,000 total)"
+  start: 2017
+  end: 2018
+  amount: "$62,000"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=1730229"
+
+- title: "Software Analytics for Big Code"
+  agency: DARPA
+  program: "MUSE, via Air Force Research Laboratory"
+  award_id: "FA8750-16-2-0286"
+  role: PI
+  start: 2016
+  end: 2018
+  amount: "$562,762"
+  url: "https://www.usaspending.gov/award/ASST_NON_FA87501620286_097"
+
+- title: "Engineering and Scientific Support of the Mining and Understanding Software Enclaves (MUSE) Program"
+  agency: DARPA
+  program: "MUSE (subcontract)"
+  role: PI
+  start: 2016
+  amount: "$599,365"
+
+- title: "SHF: Small: An Aspect-Oriented Approach to Large-Scale Urban Simulations"
+  agency: NSF
+  program: "Software & Hardware Foundations"
+  award_id: "1526593"
+  role: PI
+  start: 2015
+  end: 2018
+  amount: "$465,040"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=1526593"
+
+- title: "Programming Languages Mentoring Workshop at SPLASH (October 27, 2015)"
+  agency: NSF
+  program: "Software & Hardware Foundations"
+  award_id: "1552208"
+  role: PI
+  start: 2015
+  end: 2018
+  amount: "$20,000"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=1552208"
+
+- title: "Engineering and Scientific Support of the Mining and Understanding Software Enclaves (MUSE) Program"
+  agency: DARPA
+  program: "MUSE (subcontract)"
+  role: PI
+  start: 2015
+  end: 2016
+  amount: "$299,482"
+
+- title: "Spatial Augmented Reality Games for Post-Stroke Rehabilitation"
+  agency: "American Heart Association"
+  award_id: "13GRNT16990060"
+  role: PI
+  start: 2013
+  end: 2015
+  amount: "$140,000"
+
+- title: "SHF: Small: Automatic Software Architecture Recovery: A Machine Learning Approach"
+  agency: NSF
+  program: "Software & Hardware Foundations"
+  award_id: "1218228"
+  role: PI
+  start: 2012
+  end: 2016
+  amount: "$500,000"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=1218228"
+
+- title: "SHF: Small: Open Source Software Components: Utilization Assessment and Automatic Retrieval"
+  agency: NSF
+  program: "Software & Hardware Foundations"
+  award_id: "1018374"
+  role: PI
+  start: 2010
+  end: 2015
+  amount: "$499,619"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=1018374"
+
+- title: "HCC-Large: Decentralized Virtual Activities and Technologies: A Socio-Technical Approach"
+  agency: NSF
+  program: "Human-Centered Computing"
+  award_id: "0808783"
+  role: Co-PI
+  pi: "Walt Scacchi"
+  co_pis: "Bonnie Nardi, Richard N. Taylor, Gloria Mark"
+  start: 2008
+  end: 2012
+  amount: "$2,997,936"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=0808783"
+
+- title: "Large Scale Empirical Validation of the Aspect-Oriented Design Hypothesis"
+  agency: NSF
+  program: "Science of Design"
+  award_id: "0725370"
+  role: PI
+  co_pis: "Pierre Baldi"
+  start: 2007
+  end: 2012
+  amount: "$693,180"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=0725370"
+
+- title: "SDCI Data New: Trust Management for Open Collaborative Information Repositories: The CalSWIM Cyberinfrastructure"
+  agency: NSF
+  program: "Software Development for Cyberinfrastructure"
+  award_id: "0724806"
+  role: PI
+  co_pis: "Michael T. Goodrich, Stanley B. Grant"
+  start: 2007
+  end: 2012
+  amount: "$1,103,590"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=0724806"
+
+- title: "Effect of Internet-Enabled Intense Exercise Therapy on Motor Status after Spinal Cord Injury"
+  agency: "Calit2 / Nicholas Foundation"
+  role: Co-PI
+  co_pis: "Steve Cramer"
+  start: 2005
+  end: 2006
+  amount: "$80,000"
+
+- title: "The California Sustainable Watershed/Wetland Information Management (CalSWIM)"
+  agency: CalSWIM
+  role: Co-PI
+  co_pis: "Stanley Grant"
+  start: 2005
+  end: 2006
+  amount: "$80,000"
+
+- title: "The UCI Autonomous Car for the DARPA Grand Challenge"
+  agency: Calit2
+  role: PI
+  start: 2005
+  amount: "$15,000"
+
+- title: "CAREER: A Linguistic Approach to Software Development"
+  agency: NSF
+  program: "Software Engineering and Languages"
+  award_id: "0347902"
+  role: PI
+  start: 2004
+  end: 2010
+  amount: "$400,000"
+  url: "https://www.nsf.gov/awardsearch/show-award?AWD_ID=0347902"
+
+- title: "Enabling Technologies for Location-Aware Handheld Devices in Interactive Ubiquitous Environments"
+  agency: "University of California MICRO"
+  program: "in partnership with Microsoft"
+  role: PI
+  co_pis: "Tony Givargis"
+  start: 2003
+  end: 2004
+  amount: "$34,225"
+
+# Industry support ("Other" in the CV; no project titles given)
+# Amazon AWS: listed under "Additional gifts" on the old group site
+#   (Downloads/mondego/index.html); not in the CV, so no year or amount.
+- title: "Amazon Web Services"
+  category: gift
+  logo: aws.svg
+
+- title: "Northrop Grumman"
+  category: gift
+  logo: northrop-grumman.png
+  start: 2009
+  amount: "$15,000"
+
+- title: "Intel"
+  category: gift
+  logo: intel.png
+  start: 2009
+  amount: "$30,000"
+
+- title: "Unimodal Inc."
+  category: gift
+  start: 2007
+  amount: "$16,000"

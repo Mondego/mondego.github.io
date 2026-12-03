@@ -1,0 +1,184 @@
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/default/114239.java 369 379
+/home/jeff/BigCloneBench/sample/default/114239.java 955 967
+----------------------------------------
+    public void test18() throws Exception {
+        String data = "1\r";
+        CsvReader reader = CsvReader.parse(data);
+        Assert.assertTrue(reader.readRecord());
+        Assert.assertEquals("1", reader.get(0));
+        Assert.assertEquals(0L, reader.getCurrentRecord());
+        Assert.assertEquals(1, reader.getColumnCount());
+        Assert.assertEquals("1", reader.getRawRecord());
+        Assert.assertFalse(reader.readRecord());
+        reader.close();
+    }
+
+----------------------------------------
+    public void test52() throws Exception {
+        String data = "\\xfa\\u0afa\\xFA\\u0AFA";
+        CsvReader reader = CsvReader.parse(data);
+        reader.setUseTextQualifier(false);
+        reader.setEscapeMode(CsvReader.ESCAPE_MODE_BACKSLASH);
+        Assert.assertTrue(reader.readRecord());
+        Assert.assertEquals("úૺúૺ", reader.get(0));
+        Assert.assertEquals("\\xfa\\u0afa\\xFA\\u0AFA", reader.getRawRecord());
+        Assert.assertEquals(0L, reader.getCurrentRecord());
+        Assert.assertEquals(1, reader.getColumnCount());
+        Assert.assertFalse(reader.readRecord());
+        reader.close();
+    }
+
+----------------------------------------
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/default/103146.java 394 404
+/home/jeff/BigCloneBench/sample/default/15343.java 493 507
+----------------------------------------
+    private void build(DirWriter w, String[] args, int off) throws IOException {
+        DirBuilderPref pref = getDirBuilderPref();
+        long t1 = System.currentTimeMillis();
+        int[] counter = new int[2];
+        DirBuilder builder = fact.newDirBuilder(w, pref);
+        for (int i = off; i < args.length; ++i) {
+            append(builder, new File(args[i]), counter);
+        }
+        long t2 = System.currentTimeMillis();
+        System.out.println(MessageFormat.format(messages.getString("insertDone"), new Object[] { String.valueOf(counter[1]), String.valueOf(counter[0]), String.valueOf((t2 - t1) / 1000f) }));
+    }
+
+----------------------------------------
+    public void remove(String[] args, int off, boolean delFiles) throws IOException {
+        long t1 = System.currentTimeMillis();
+        int[] counter = new int[2];
+        DirWriter w = fact.newDirWriter(dirFile, encodeParam());
+        try {
+            for (int i = off; i < args.length; ++i) {
+                addFileIDs(w, new File(args[i]));
+            }
+            doRemove(w, counter, delFiles);
+        } finally {
+            w.close();
+        }
+        long t2 = System.currentTimeMillis();
+        System.out.println(MessageFormat.format(messages.getString("removeDone"), new Object[] { String.valueOf(counter[1]), String.valueOf(counter[0]), String.valueOf((t2 - t1) / 1000f) }));
+    }
+
+----------------------------------------
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/selected/2453163.java 65 72
+/home/jeff/BigCloneBench/sample/selected/1151366.java 69 76
+----------------------------------------
+    public void onThreadWaitTimeout(SceKernelThreadInfo thread) {
+        if (removeWaitingThread(thread)) {
+            thread.cpuContext.gpr[2] = ERROR_KERNEL_WAIT_TIMEOUT;
+        } else {
+            log.warn("Mutex deleted while we were waiting for it! (timeout expired)");
+            thread.cpuContext.gpr[2] = ERROR_KERNEL_WAIT_DELETE;
+        }
+    }
+
+----------------------------------------
+    public void onThreadWaitReleased(SceKernelThreadInfo thread) {
+        if (removeWaitingThread(thread)) {
+            thread.cpuContext.gpr[_v0] = ERROR_KERNEL_WAIT_STATUS_RELEASED;
+        } else {
+            log.warn("EventFlag deleted while we were waiting for it!");
+            thread.cpuContext.gpr[_v0] = ERROR_KERNEL_WAIT_DELETE;
+        }
+    }
+
+----------------------------------------
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/default/124923.java 220 231
+/home/jeff/BigCloneBench/sample/default/28532.java 264 274
+----------------------------------------
+    public void test8() throws Exception {
+        String data = "1\n";
+        CsvReader reader = CsvReader.parse(data);
+        Assert.assertTrue(reader.readRecord());
+        Assert.assertEquals("1", reader.get(0));
+        Assert.assertEquals(0L, reader.getCurrentRecord());
+        Assert.assertEquals(1, reader.getColumnCount());
+        Assert.assertEquals("1", reader.getRawRecord());
+        Assert.assertFalse(reader.readRecord());
+        Assert.assertEquals("", reader.getRawRecord());
+        reader.close();
+    }
+
+----------------------------------------
+    public void test11() throws Exception {
+        String data = "\"July 4th, 2005\"";
+        CsvReader reader = CsvReader.parse(data);
+        Assert.assertTrue(reader.readRecord());
+        Assert.assertEquals("July 4th, 2005", reader.get(0));
+        Assert.assertEquals(0L, reader.getCurrentRecord());
+        Assert.assertEquals(1, reader.getColumnCount());
+        Assert.assertEquals("\"July 4th, 2005\"", reader.getRawRecord());
+        Assert.assertFalse(reader.readRecord());
+        reader.close();
+    }
+
+----------------------------------------
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/selected/2081974.java 139 145
+/home/jeff/BigCloneBench/sample/selected/2493013.java 61 66
+----------------------------------------
+    private org.omg.CORBA.portable.OutputStream _OB_op_get_qos(org.omg.CORBA.portable.InputStream in, org.omg.CORBA.portable.ResponseHandler handler) {
+        org.omg.CORBA.portable.OutputStream out = null;
+        org.omg.CosNotification.Property[] _ob_r = get_qos();
+        out = handler.createReply();
+        org.omg.CosNotification.QoSPropertiesHelper.write(out, _ob_r);
+        return out;
+    }
+
+----------------------------------------
+    private org.omg.CORBA.portable.OutputStream _OB_att_get_admin_if(org.omg.CORBA.portable.InputStream in, org.omg.CORBA.portable.ResponseHandler handler) {
+        Admin _ob_r = admin_if();
+        org.omg.CORBA.portable.OutputStream out = handler.createReply();
+        AdminHelper.write(out, _ob_r);
+        return out;
+    }
+
+----------------------------------------
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/selected/2290446.java 325 332
+/home/jeff/BigCloneBench/sample/selected/2493013.java 110 115
+----------------------------------------
+    private org.omg.CORBA.portable.OutputStream _OB_op_set_def_match_card(org.omg.CORBA.portable.InputStream in, org.omg.CORBA.portable.ResponseHandler handler) {
+        org.omg.CORBA.portable.OutputStream out = null;
+        int _ob_a0 = in.read_ulong();
+        int _ob_r = set_def_match_card(_ob_a0);
+        out = handler.createReply();
+        out.write_ulong(_ob_r);
+        return out;
+    }
+
+----------------------------------------
+    private org.omg.CORBA.portable.OutputStream _OB_att_get_supports_proxy_offers(org.omg.CORBA.portable.InputStream in, org.omg.CORBA.portable.ResponseHandler handler) {
+        boolean _ob_r = supports_proxy_offers();
+        org.omg.CORBA.portable.OutputStream out = handler.createReply();
+        out.write_boolean(_ob_r);
+        return out;
+    }
+
+----------------------------------------
+$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+/home/jeff/BigCloneBench/sample/selected/2290446.java 196 201
+/home/jeff/BigCloneBench/sample/selected/382940.java 72 77
+----------------------------------------
+    private org.omg.CORBA.portable.OutputStream _OB_att_get_max_list(org.omg.CORBA.portable.InputStream in, org.omg.CORBA.portable.ResponseHandler handler) {
+        int _ob_r = max_list();
+        org.omg.CORBA.portable.OutputStream out = handler.createReply();
+        out.write_ulong(_ob_r);
+        return out;
+    }
+
+----------------------------------------
+    private org.omg.CORBA.portable.OutputStream _OB_att_get_naming_service(org.omg.CORBA.portable.InputStream in, org.omg.CORBA.portable.ResponseHandler handler) {
+        org.omg.CosNaming.NamingContext _ob_r = naming_service();
+        org.omg.CORBA.portable.OutputStream out = handler.createReply();
+        org.omg.DsObservationAccess.NamingContextHelper.write(out, _ob_r);
+        return out;
+    }
+
+----------------------------------------

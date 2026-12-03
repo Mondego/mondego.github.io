@@ -1,14 +1,14 @@
-# 1
-- domain_name: Code Search
-  domain_id: code_search
-# 2
-- domain_name: Code Clone
+# Research domains used as filter buttons on the Publications page (shown in this order).
+# domain_id must match the ids used in _data/publications.yml.
+
+- domain_name: Neurosymbolic AI & Verification
+  domain_id: neurosymbolic
+
+- domain_name: Programming Languages & Systems
+  domain_id: systems
+
+- domain_name: Code Clones & Reuse
   domain_id: code_clone
 
-# 3
-- domain_name: Empirical Study
+- domain_name: Empirical Studies & Datasets
   domain_id: empirical_study
-
-# 4
-- domain_name: Technical Report
-  domain_id: technical_report

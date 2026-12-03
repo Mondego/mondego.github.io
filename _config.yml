@@ -19,6 +19,12 @@ include:
   - .htaccess
   - _pages
 
+# Project pages live in _projects/ (one Markdown file each) and are listed on /projects/
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
 sass:
   sass_dir: _sass
 

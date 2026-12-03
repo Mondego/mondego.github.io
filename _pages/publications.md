@@ -20,51 +20,57 @@ permalink: /publications/
 <div class="row">
 <div id="filterByDomain" class="filters">
 <!-- research domains will be added dynamically-->
-{% for res_area in site.data.research_domains %}<button class="btn  filterBtn " id="{{res_area.domain_id}}">{{res_area.domain_name}}</button>
+{% for res_area in site.data.domains %}<button class="btn  filterBtn " id="{{res_area.domain_id}}">{{res_area.domain_name}}</button>
 {% endfor %}
 </div>
 </div>
 
 <br>
 <div id="publications_space">
-{% for publi in site.data.publication_list %}
+{% for publi in site.data.publications %}
 <div class="papers {{ publi.year }} {{ publi.domain_id }}">
-<div class="col-sm-1" style="padding:0px">
-  {% if publi.type == "Journal" %} 
-  <div class="box" style="background-color: #C32B72;"></div>
-  <p style="display:inline-block;">[Journal] </p>
-  {% endif %}
-  {% if publi.type == "Conference" %} 
-  <div class="box" style="background-color: #196CA3;"></div>
-  <p style="display:inline-block;">[Conf] </p>
-  {% endif %}
-  {% if publi.type == "Arxiv" %} 
-  <div class="box" style="background-color: #606B70;"></div>
-  <p style="display:inline-block;">[Arxiv] </p>
-  {% endif %}
-  {% if publi.type == "Thesis" %} 
-  <div class="box" style="background-color: #33C3BA;"></div>
-  <p style="display:inline-block;">[Thesis] </p>
-  {% endif %}
-  {% if publi.type <> "Journal" and publi.type <> "Conference" and publi.type <> "Arxiv" and publi.type <> "Thesis" %} 
-  <div class="box"></div>
-  <p style="display:inline-block;">[Other] </p>
-  {% endif %}
-</div>
-<div class="col-sm-11">
+<div class="col-sm-12">
   <p>
-  **{{ publi.title }}** <br/>
+  {% if publi.venue and publi.venue != "" %}<span class="pub-venue">{{ publi.venue }} {{ publi.year }}</span> {% elsif publi.type == "Book" %}<span class="pub-venue pub-book">Book {{ publi.year }}</span> {% elsif publi.type == "Book Chapter" %}<span class="pub-venue pub-chapter">Book Chapter {{ publi.year }}</span> {% endif %}**{{ publi.title }}** <br/>
   <em>{{ publi.authors }} </em><br/>
-  {{ publi.booktitle }} <b>[{{publi.year}}]</b> <br>
-  ( {% if publi.pdf %} <a href="{{ publi.pdf }}" target="_blank">Paper PDF</a> {% endif %} {% if publi.pdf and publi.doi %} | {% endif %} {% if publi.doi %} <a href="{{ publi.doi }}" target="_blank">DOI</a> {% endif %} {% if publi.pdf and publi.code_link %} | {% endif %}  {% if publi.code_link %} <a href="{{ publi.code_link }}" target="_blank">Code</a> {% endif %} )
+  {{ publi.booktitle }} <b>[{{publi.year}}]</b> <br>{% if publi.award and publi.award != "" %}<span class="pub-award">&#127942; {{ publi.award }}</span><br>{% endif %}
+  {% assign links = "" | split: "" %}{% if publi.pdf and publi.pdf != "" %}{% capture l %}<a href="{{ publi.pdf }}" target="_blank">Paper PDF</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}{% if publi.doi and publi.doi != "" %}{% capture l %}<a href="{{ publi.doi }}" target="_blank">DOI</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}{% if publi.url and publi.url != "" %}{% capture l %}<a href="{{ publi.url }}" target="_blank">Link</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}{% if publi.code_link and publi.code_link != "" %}{% capture l %}<a href="{{ publi.code_link }}" target="_blank">Code</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}{% if links.size > 0 %}( {{ links | join: " | " }} ){% endif %}
   </p>
 </div>
 </div>
 {% endfor %}
 </div>
+<div id="pub-pager" class="pub-pager"></div>
 
 <br><br>
 <style>
+.pub-pager {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px 0 8px;
+  font-family: 'Roboto', sans-serif;
+}
+.pub-pager .pageBtn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #DCD5C8;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.pub-pager .pageBtn:hover:not([disabled]):not(.current) { background: #F1ECE3; }
+.pub-pager .pageBtn.current { background: #262626; border-color: #262626; color: #fff; cursor: default; }
+.pub-pager .pageBtn[disabled] { opacity: 0.4; cursor: default; }
+.pub-pager .pageGap { padding: 0 4px; color: #5E5A54; }
+.pub-pager .pageInfo { flex-basis: 100%; text-align: center; font-size: 13px; color: #5E5A54; margin-top: 4px; }
+
 .container {
   height: 200px;
   position: relative;
@@ -77,6 +83,28 @@ permalink: /publications/
   top: 50%;
   -ms-transform: translateY(-50%);
   transform: translateY(-50%);
+}
+
+.pub-venue {
+  display: inline-block;
+  padding: 1px 7px;
+  margin-right: 4px;
+  border-radius: 3px;
+  background-color: #196CA3;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.pub-venue.pub-book { background-color: #C32B72; }
+.pub-venue.pub-chapter { background-color: #E0A526; }
+
+.pub-award {
+  color: #B3261E;
+  font-weight: 500;
 }
 
 .box {

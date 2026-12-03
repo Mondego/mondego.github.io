@@ -1,36 +1,2254 @@
-# Conference
-- title: "Conference Paper"
-  authors: Conference Authors
-  booktitle: "Conference Name"
+# Mondego publications (newest first).
+# Sources: Crista Lopes' CVs (incl. CV-VideiraLopes-Jan22.pdf for pre-2016 work) and Google Scholar profile, cross-checked with current
+# students' pages; entries verified against their DOI (Crossref) or arXiv record where one exists.
+# Entries marked "no DOI found" use the details given in the CV.
+# Only papers co-authored by Crista Lopes are listed.
+#
+# Fields:
+#   type:      Journal | Conference | Book | Book Chapter | Arxiv | Under Review | Technical Report | Thesis (Book and Book Chapter get their own badge)
+#   domain_id: one or more ids from _data/domains.yml, space-separated
+#   doi:       DOI link (shown as "DOI")
+#   url:       other link, e.g. arXiv (shown as "Link")
+#   venue:     short venue name shown as a badge, e.g. "ICSE", "TOSEM"
+#   award:     optional, e.g. "Distinguished Paper Award"
+#   pdf / code_link: optional ("" to hide)
+
+# ---------------- 2026 ----------------
+- title: "How Much Do Modern Embeddings Reveal? Inversion Attacks on Commercial Embedding Models"
+  authors: Kareem Elaasar, Cristina V. Lopes
+  venue: "BlackboxNLP @ EMNLP"
+  booktitle: "Proceedings of the 9th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP, pp. 76–89"
+  year: 2026
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.18653/2026.blackboxnlp-1.6"
+  code_link: ""
+
+- title: "The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning"
+  authors: Cristina V. Lopes, Yuangang Li, Justin Tian Jin Chen, Alberto Krone-Martins, Iris Ma, Md Rakib Hossain Misu
+  booktitle: "Under review. Preprint: arXiv:2609.32927"
+  year: 2026
+  domain_id: neurosymbolic
+  type: Under Review
+  pdf: ""
+  url: "https://arxiv.org/abs/2609.32927"
+  doi: ""
+  code_link: ""
+
+- title: "Spec-Harness: Assessing and Guiding LLM-Synthesized Formal Specifications Beyond Verifiability"
+  authors: Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, Yuangang Li, Shuvendu Lahiri
+  booktitle: "Under review. Preprint: arXiv:2604.00280"
+  year: 2026
+  domain_id: neurosymbolic
+  type: Under Review
+  pdf: ""
+  url: "https://arxiv.org/abs/2604.00280"
+  doi: ""
+  code_link: ""
+
+- title: "Bridging the Gap: Empowering Small Models in Reliable OpenACC-based Parallelization via GEPA-Optimized Prompting"
+  authors: Samyak Jhaveri, Cristina V. Lopes
+  booktitle: "Under review. Preprint: arXiv:2601.08884"
+  year: 2026
+  domain_id: neurosymbolic
+  type: Under Review
+  pdf: ""
+  url: "https://arxiv.org/abs/2601.08884"
+  doi: ""
+  code_link: ""
+
+# ---------------- 2025 ----------------
+- title: "Checkstyle+: Reducing Technical Debt Through The Use of Linters with LLMs"
+  authors: Ella Dodor, Cristina V. Lopes
+  booktitle: "Under review. Preprint: arXiv:2510.23068"
   year: 2025
-  domain_id: code_search
+  domain_id: neurosymbolic
+  type: Under Review
+  pdf: ""
+  url: "https://arxiv.org/abs/2510.23068"
+  doi: ""
+  code_link: ""
+
+- title: "ACCeLLiuM: Supervised Fine-Tuning for Automated OpenACC Pragma Generation"
+  authors: Samyak Jhaveri, Vanessa Klotzman, Cristina V. Lopes
+  booktitle: "Under review. Preprint: arXiv:2509.20380"
+  year: 2025
+  domain_id: neurosymbolic
+  type: Under Review
+  pdf: ""
+  url: "https://arxiv.org/abs/2509.20380"
+  doi: ""
+  code_link: ""
+
+- title: "Memorization: A Close Look at Books"
+  authors: Iris Ma, Ian Domingo, Alberto Krone-Martins, Pierre Baldi, Cristina V. Lopes
+  venue: "L2M2 @ ACL"
+  booktitle: "Proceedings of the First Workshop on Large Language Model Memorization (L2M2), pp. 169–182"
+  year: 2025
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.18653/v1/2025.l2m2-1.13"
+  code_link: ""
+
+- title: "Development of a CDH-Specific Conversational Assistant Using RAG"
+  authors: Vanessa Klotzman, Cristina V. Lopes, John Schomberg, Yostina S. Armanyous, Danielle Linden, Iris Ma, Andreina Giron, Peter Yu, Hira Ahmad, Laura F. Goodman, Mustafa Kabeer, Yigit Guner
+  booktitle: "International Pediatric and Lifespan Data Science Conference, Communications in Computer and Information Science (Springer), pp. 31–46"
+  year: 2025
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-3-031-88346-0_3"
+  code_link: ""
+
+# ---------------- 2024 ----------------
+- title: "Integrating AI Tutors in a Programming Course"
+  authors: Iris Ma, Alberto Krone-Martins, Cristina V. Lopes
+  venue: "SIGCSE Virtual"
+  booktitle: "Proceedings of the 2024 ACM Virtual Global Computing Education Conference (SIGCSE Virtual 2024), Vol. 1, pp. 130–136"
+  year: 2024
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3649165.3690094"
+  code_link: ""
+
+- title: "Towards AI-Assisted Synthesis of Verified Dafny Methods"
+  authors: Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, James Noble
+  venue: "FSE"
+  booktitle: "Proceedings of the ACM on Software Engineering, Vol. 1, FSE, pp. 812–835"
+  year: 2024
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3643763"
+  code_link: ""
+
+- title: "SourcererJBF: A Java Build Framework For Large-Scale Compilation"
+  authors: Md Rakib Hossain Misu, Rohan Achar, Cristina V. Lopes
+  venue: "TOSEM"
+  booktitle: "ACM Transactions on Software Engineering and Methodology (TOSEM), 33(3), pp. 1–35"
+  year: 2024
+  domain_id: empirical_study
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3635710"
+  code_link: ""
+
+- title: "Commit Messages in the Age of Large Language Models"
+  authors: Cristina V. Lopes, Vanessa I. Klotzman, Iris Ma, Iftekar Ahmed
+  booktitle: "arXiv preprint arXiv:2401.17622"
+  year: 2024
+  domain_id: neurosymbolic empirical_study
+  type: Arxiv
+  pdf: ""
+  url: "https://arxiv.org/abs/2401.17622"
+  doi: ""
+  code_link: ""
+
+# ---------------- 2023 ----------------
+- title: "Cloning and Beyond: A Quantum Solution to Duplicate Code"
+  authors: Samyak Jhaveri, Alberto Krone-Martins, Cristina V. Lopes
+  venue: "Onward!"
+  booktitle: "Proceedings of the 2023 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward! 2023), pp. 32–49"
+  year: 2023
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3622758.3622889"
+  code_link: ""
+
+- title: "Improving the Quality of Commit Messages in Students' Projects"
+  authors: Iris Ma, Cristina V. Lopes
+  venue: "SEENG @ ICSE"
+  booktitle: "2023 IEEE/ACM 5th International Workshop on Software Engineering Education for the Next Generation (SEENG), pp. 1–4"
+  year: 2023
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/SEENG59157.2023.00005"
+  code_link: ""
+
+- title: "Black Boxes, White Noise: Similarity Detection for Neural Functions"
+  authors: Farima Farmahinifarahani, Cristina V. Lopes
+  venue: "Programming"
+  booktitle: "The Art, Science, and Engineering of Programming, 7(3)"
+  year: 2023
+  domain_id: neurosymbolic code_clone
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.22152/programming-journal.org/2023/7/12"
+  code_link: ""
+
+# ---------------- 2021 ----------------
+- title: "Public Software Development Activity During the Pandemic"
+  authors: Vanessa Klotzman, Farima Farmahinifarahani, Cristina V. Lopes
+  venue: "ESEM"
+  booktitle: "Proceedings of the 15th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM '21), pp. 1–12"
+  year: 2021
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3475716.3475778"
+  code_link: ""
+
+- title: "D-REX: Static Detection of Relevant Runtime Exceptions with Location Aware Transformer"
+  authors: Farima Farmahinifarahani, Yadong Lu, Vaibhav Saini, Pierre Baldi, Cristina V. Lopes
+  venue: "SCAM"
+  booktitle: "2021 IEEE 21st International Working Conference on Source Code Analysis and Manipulation (SCAM), pp. 198–208"
+  year: 2021
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/SCAM52516.2021.00032"
+  code_link: ""
+
+- title: "Oreo: Scaling Clone Detection Beyond Near-Miss Clones"
+  authors: Vaibhav Saini, Farima Farmahinifarahani, Hitesh Sajnani, Cristina V. Lopes
+  booktitle: "Code Clone Analysis: Research, Tools, and Practices (Springer), pp. 63–74"
+  year: 2021
+  domain_id: code_clone
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-981-16-1927-4_5"
+  code_link: ""
+
+- title: "SourcererCC: Scalable and Accurate Clone Detection"
+  authors: Hitesh Sajnani, Vaibhav Saini, Chanchal K. Roy, Cristina V. Lopes
+  booktitle: "Code Clone Analysis: Research, Tools, and Practices (Springer), pp. 51–62"
+  year: 2021
+  domain_id: code_clone
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-981-16-1927-4_4"
+  code_link: ""
+
+# ---------------- 2020 ----------------
+- title: "Exercises in Programming Style (2nd Edition)"
+  authors: Cristina V. Lopes
+  booktitle: "CRC Press (Chapman & Hall). ISBN 9780367350208"
+  year: 2020
+  domain_id: systems
+  type: Book
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1201/9780429343216"
+  code_link: ""
+
+- title: "Conferences in an Era of Expensive Carbon"
+  authors: Benjamin C. Pierce, Michael Hicks, Cristina V. Lopes, Jens Palsberg
+  venue: "CACM"
+  booktitle: "Communications of the ACM, 63(3), pp. 35–37"
+  year: 2020
+  domain_id: ""
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3380445"
+  code_link: ""
+
+- title: "ColosseumRL: A Framework for Multiagent Reinforcement Learning in N-Player Games"
+  authors: Alexander Shmakov, John Lanier, Stephen McAleer, Rohan Achar, Cristina V. Lopes, Pierre Baldi
+  venue: "COMARL @ AAAI"
+  booktitle: "Challenges and Opportunities for Multi-Agent Reinforcement Learning (COMARL), AAAI 2020"
+  year: 2020
+  domain_id: neurosymbolic systems
+  type: Conference
+  pdf: ""
+  url: "https://arxiv.org/abs/1912.04451"
+  doi: ""
+  code_link: ""
+
+# ---------------- 2019 ----------------
+- title: "A Simulation Analysis of Large Contests with Thresholding Agents"
+  authors: Wen Shen, Rohan Achar, Cristina V. Lopes
+  venue: "WSC"
+  booktitle: "2019 Winter Simulation Conference (WSC), pp. 181–192"
+  year: 2019
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/WSC40007.2019.9004668"
+  code_link: ""
+
+- title: "GoTcha: An Interactive Debugger for GoT-Based Distributed Systems"
+  authors: Rohan Achar, Pritha Dawn, Cristina V. Lopes
+  venue: "Onward!"
+  booktitle: "Proceedings of the 2019 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward! 2019), pp. 94–110"
+  year: 2019
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3359591.3359733"
+  code_link: ""
+
+- title: "Multi-Winner Contests for Strategic Diffusion in Social Networks"
+  authors: Wen Shen, Yang Feng, Cristina V. Lopes
+  venue: "AAAI"
+  booktitle: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-19), 33(01), pp. 6154–6162"
+  year: 2019
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1609/aaai.v33i01.33016154"
+  code_link: ""
+
+- title: "Analyzing and Supporting Adaptation of Online Code Examples"
+  authors: Tianyi Zhang, Di Yang, Cristina V. Lopes, Miryung Kim
+  venue: "ICSE"
+  booktitle: "2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE), Montreal, QC, Canada, pp. 316–327"
+  year: 2019
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/ICSE.2019.00046"
+  code_link: ""
+
+- title: "Towards Automating Precision Studies of Clone Detectors"
+  authors: Vaibhav Saini, Farima Farmahinifarahani, Yadong Lu, Di Yang, Pedro Martins, Hitesh Sajnani, Pierre Baldi, Cristina V. Lopes
+  venue: "ICSE"
+  booktitle: "2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE), pp. 49–59"
+  year: 2019
+  domain_id: code_clone
+  award: "Distinguished Artifact Award"
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/ICSE.2019.00023"
+  code_link: ""
+
+- title: "GoT: Git, but for Objects"
+  authors: Rohan Achar, Cristina V. Lopes
+  booktitle: "arXiv preprint arXiv:1904.06584"
+  year: 2019
+  domain_id: systems
+  type: Arxiv
+  pdf: ""
+  url: "https://arxiv.org/abs/1904.06584"
+  doi: ""
+  code_link: ""
+
+- title: "On Precision of Code Clone Detection Tools"
+  authors: Farima Farmahinifarahani, Vaibhav Saini, Di Yang, Hitesh Sajnani, Cristina V. Lopes
+  venue: "SANER"
+  booktitle: "2019 IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER), pp. 84–94"
+  year: 2019
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/SANER.2019.8668015"
+  code_link: ""
+
+# ---------------- 2018 ----------------
+- title: "Toward Understanding the Impact of User Participation in Autonomous Ridesharing Systems"
+  authors: Wen Shen, Rohan Achar, Cristina V. Lopes
+  venue: "WSC"
+  booktitle: "2018 Winter Simulation Conference (WSC), pp. 845–856"
+  year: 2018
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/WSC.2018.8632454"
+  code_link: ""
+
+- title: "Oreo: Detection of Clones in the Twilight Zone"
+  authors: Vaibhav Saini, Farima Farmahinifarahani, Yadong Lu, Pierre Baldi, Cristina V. Lopes
+  venue: "ESEC/FSE"
+  booktitle: "Proceedings of the 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2018), pp. 354–365"
+  year: 2018
+  domain_id: neurosymbolic code_clone
+  award: "Distinguished Paper Award"
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3236024.3236026"
+  code_link: ""
+
+- title: "Cloned and Non-Cloned Java Methods: A Comparative Study"
+  authors: Vaibhav Saini, Hitesh Sajnani, Cristina V. Lopes
+  venue: "EMSE"
+  booktitle: "Empirical Software Engineering, 23(4), pp. 2232–2278"
+  year: 2018
+  domain_id: code_clone empirical_study
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/s10664-017-9572-7"
+  code_link: ""
+
+- title: "Predicting Gains With Visuospatial Training After Stroke Using an EEG Measure of Frontoparietal Circuit Function"
+  authors: Robert J. Zhou, Hossein M. Hondori, Maryam Khademi, Jessica M. Cassidy, Katherine M. Wu, Derek Z. Yang, Nikhita Kathuria, Fareshte R. Erani, Lucy Dodakian, Alison McKenzie, Cristina V. Lopes, Walt Scacchi, Ramesh Srinivasan, Steven C. Cramer
+  venue: "Front. Neurol."
+  booktitle: "Frontiers in Neurology, 9, Article 597"
+  year: 2018
+  domain_id: ""
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.3389/fneur.2018.00597"
+  code_link: ""
+
+- title: "NJR: A Normalized Java Resource"
+  authors: Jens Palsberg, Cristina V. Lopes
+  venue: "ISSTA/ECOOP Workshops"
+  booktitle: "Companion Proceedings for the ISSTA/ECOOP 2018 Workshops, pp. 100–106"
+  year: 2018
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3236454.3236501"
+  code_link: ""
+
+- title: "50K-C: A Dataset of Compilable, and Compiled, Java Projects"
+  authors: Pedro Martins, Rohan Achar, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "Proceedings of the 15th International Conference on Mining Software Repositories (MSR 2018), pp. 1–5"
+  year: 2018
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3196398.3196450"
+  code_link: ""
+
+- title: "The Java Build Framework: Large Scale Compilation"
+  authors: Pedro Martins, Rohan Achar, Cristina V. Lopes
+  booktitle: "arXiv preprint arXiv:1804.04621"
+  year: 2018
+  domain_id: empirical_study
+  type: Arxiv
+  pdf: ""
+  url: "https://arxiv.org/abs/1804.04621"
+  doi: ""
+  code_link: ""
+
+- title: "Information Design in Crowdfunding under Thresholding Policies"
+  authors: Wen Shen, Jacob W. Crandall, Ke Yan, Cristina V. Lopes
+  venue: "AAMAS"
+  booktitle: "Proceedings of the 17th International Conference on Autonomous Agents and MultiAgent Systems (AAMAS '18), pp. 632–640"
+  year: 2018
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: "https://www.ifaamas.org/Proceedings/aamas2018/pdfs/p632.pdf"
+  doi: ""
+  code_link: ""
+
+# ---------------- 2017 ----------------
+- title: "DéjàVu: A Map of Code Duplicates on GitHub"
+  authors: Cristina V. Lopes, Petr Maj, Pedro Martins, Vaibhav Saini, Di Yang, Jakub Zitny, Hitesh Sajnani, Jan Vitek
+  venue: "OOPSLA"
+  booktitle: "Proceedings of the ACM on Programming Languages, Vol. 1, OOPSLA, Article 84 (28 pages)"
+  year: 2017
+  domain_id: code_clone empirical_study
+  award: "Distinguished Artifact Award"
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/3133908"
+  code_link: ""
+
+- title: "An Exploratory Study of Functional Redundancy in Code Repositories"
+  authors: Marcelo Suzuki, Adriano Carvalho de Paula, Eduardo Guerra, Cristina V. Lopes, Otavio Augusto Lazzarini Lemos
+  venue: "SCAM"
+  booktitle: "2017 IEEE 17th International Working Conference on Source Code Analysis and Manipulation (SCAM), pp. 31–40"
+  year: 2017
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/SCAM.2017.21"
+  code_link: ""
+
+- title: "Stack Overflow in GitHub: Any Snippets There?"
+  authors: Di Yang, Pedro Martins, Vaibhav Saini, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "2017 IEEE/ACM 14th International Conference on Mining Software Repositories (MSR), pp. 280–290"
+  year: 2017
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/MSR.2017.13"
+  code_link: ""
+
+- title: "Predicate Collection Classes"
+  authors: Cristina V. Lopes, Rohan Achar, Arthur Valadares
+  venue: "JOT"
+  booktitle: "Journal of Object Technology, 16(2), pp. 3:1–38"
+  year: 2017
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.5381/jot.2017.16.2.a3"
+  code_link: ""
+
+# ---------------- 2016 ----------------
+- title: "CADIS: Aspect-Oriented Architecture for Collaborative Modeling and Simulation"
+  authors: Arthur Valadares, Cristina V. Lopes, Rohan Achar, Mic Bowman
+  venue: "WSC"
+  booktitle: "2016 Winter Simulation Conference (WSC), pp. 1024–1035"
+  year: 2016
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/WSC.2016.7822162"
+  code_link: ""
+
+- title: "Comparing Quality Metrics for Cloned and Non Cloned Java Methods: A Large Scale Empirical Study"
+  authors: Vaibhav Saini, Hitesh Sajnani, Cristina V. Lopes
+  venue: "ICSME"
+  booktitle: "2016 IEEE International Conference on Software Maintenance and Evolution (ICSME), pp. 256–266"
+  year: 2016
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/ICSME.2016.94"
+  code_link: ""
+
+- title: "An Exploratory Study of Interface Redundancy in Code Repositories"
+  authors: Adriano Carvalho de Paula, Eduardo Guerra, Cristina V. Lopes, Hitesh Sajnani, Otavio Augusto Lazzarini Lemos
+  venue: "SCAM"
+  booktitle: "2016 IEEE 16th International Working Conference on Source Code Analysis and Manipulation (SCAM), pp. 107–116"
+  year: 2016
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/SCAM.2016.31"
+  code_link: ""
+
+- title: "Collective Intelligence for Smarter API Recommendations in Python"
+  authors: Andrea Renika D'Souza, Di Yang, Cristina V. Lopes
+  venue: "SCAM"
+  booktitle: "2016 IEEE 16th International Working Conference on Source Code Analysis and Manipulation (SCAM), pp. 51–60"
+  year: 2016
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/SCAM.2016.22"
+  code_link: ""
+
+- title: "On Designing and Testing Distributed Virtual Environments"
+  authors: Arthur Valadares, Eugenia Gabrielova, Cristina V. Lopes
+  venue: "CCPE"
+  booktitle: "Concurrency and Computation: Practice and Experience, 28(12), pp. 3291–3312"
+  year: 2016
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1002/cpe.3803"
+  code_link: ""
+
+- title: "From Query to Usable Code: An Analysis of Stack Overflow Code Snippets"
+  authors: Di Yang, Aftab Hussain, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "Proceedings of the 13th International Conference on Mining Software Repositories (MSR 2016), pp. 391–402"
+  year: 2016
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2901739.2901767"
+  code_link: ""
+
+- title: "SourcererCC and SourcererCC-I: Tools to Detect Clones in Batch Mode and During Software Development"
+  authors: Vaibhav Saini, Hitesh Sajnani, Jaewoo Kim, Cristina V. Lopes
+  venue: "ICSE Companion"
+  booktitle: "Proceedings of the 38th International Conference on Software Engineering Companion (ICSE '16), pp. 597–600"
+  year: 2016
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2889160.2889165"
+  code_link: ""
+
+- title: "SourcererCC: Scaling Code Clone Detection to Big-Code"
+  authors: Hitesh Sajnani, Vaibhav Saini, Jeffrey Svajlenko, Chanchal K. Roy, Cristina V. Lopes
+  venue: "ICSE"
+  booktitle: "Proceedings of the 38th International Conference on Software Engineering (ICSE '16), pp. 1157–1168"
+  year: 2016
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2884781.2884877"
+  code_link: ""
+
+- title: "Simulating Cities: A Software Engineering Perspective"
+  authors: Cristina V. Lopes
+  venue: "ESOP"
+  booktitle: "European Symposium on Programming (ESOP 2016), Lecture Notes in Computer Science (Springer), pp. 1–14"
+  year: 2016
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-3-662-49498-1_1"
+  code_link: ""
+
+- title: "An Online Mechanism for Ridesharing in Autonomous Mobility-on-Demand Systems"
+  authors: Wen Shen, Cristina V. Lopes, Jacob W. Crandall
+  booktitle: "arXiv preprint arXiv:1603.02208"
+  year: 2016
+  domain_id: systems
+  type: Arxiv
+  pdf: ""
+  url: "https://arxiv.org/abs/1603.02208"
+  doi: ""
+  code_link: ""
+
+- title: "Choice of Human–Computer Interaction Mode in Stroke Rehabilitation"
+  authors: Hossein Mousavi Hondori, Maryam Khademi, Lucy Dodakian, Alison McKenzie, Cristina V. Lopes, Steven C. Cramer
+  venue: "NNR"
+  booktitle: "Neurorehabilitation and Neural Repair, 30(3), pp. 258–265"
+  year: 2016
+  domain_id: ""
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1177/1545968315593805"
+  code_link: ""
+
+# ---------------- 2015 ----------------
+- title: "RESTful Client–Server Architecture: A Scalable Architecture for Massively Multiuser Online Environments"
+  authors: T. Debeauvais, A. Valadares, Cristina V. Lopes
+  booktitle: "Computer Games and Software Engineering, pp. 162–191"
+  year: 2015
+  domain_id: systems
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1201/b18453-9"
+  code_link: ""
+  # CV BC.6
+
+- title: "Managing Autonomous Mobility on Demand Systems for Better Passenger Experience"
+  authors: Wen Shen, Cristina V. Lopes
+  venue: "PRIMA"
+  booktitle: "Lecture Notes in Computer Science, pp. 20–35"
+  year: 2015
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-3-319-25524-8_2"
+  code_link: ""
+  # CV C.93
+
+- title: "How scale affects structure in Java programs"
+  authors: Cristina V. Lopes, Joel Ossher
+  venue: "OOPSLA"
+  booktitle: "ACM SIGPLAN Notices, 50(10), pp. 675–694"
+  year: 2015
+  domain_id: systems empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2858965.2814300"
+  code_link: ""
+  # CV C.92
+
+- title: "Can the use of types and query expansion help improve large-scale code search?"
+  authors: Otavio Augusto Lazzarini Lemos, Adriano Carvalho de Paula, Hitesh Sajnani, Cristina V. Lopes
+  venue: "SCAM"
+  booktitle: "2015 IEEE 15th International Working Conference on Source Code Analysis and Manipulation (SCAM), pp. 41–50"
+  year: 2015
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/scam.2015.7335400"
+  code_link: ""
+  # CV C.91
+
+- title: "A parallel and efficient approach to large scale clone detection"
+  authors: Hitesh Sajnani, Vaibhav Saini, Cristina V. Lopes
+  venue: "JSEP"
+  booktitle: "Journal of Software: Evolution and Process, 27(6), pp. 402–429"
+  year: 2015
+  domain_id: code_clone
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1002/smr.1707"
+  code_link: ""
+  # CV J.20
+
+# ---------------- 2014 ----------------
+- title: "Exercises in Programming Style"
+  authors: Cristina V. Lopes
+  booktitle: "Chapman and Hall/CRC Press, 1st Edition. ISBN 1482227371"
+  year: 2014
+  domain_id: systems
+  type: Book
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1201/b16963"
+  code_link: ""
+  # CV B.1 (DOI 10.1201/b16963, 1st edition)
+
+- title: "Enabling fine-grained load balancing for virtual worlds with distributed simulation engines"
+  authors: Arthur Valadares, Cristina V. Lopes, Huaiyu Liu
+  venue: "WSC"
+  booktitle: "Proceedings of the Winter Simulation Conference 2014, pp. 3459–3470"
+  year: 2014
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/wsc.2014.7020178"
+  code_link: ""
+  # CV C.90
+
+- title: "A Framework for Designing and Evaluating Distributed Real-Time Applications"
+  authors: Arthur Valadares, Cristina V. Lopes
+  venue: "DS-RT"
+  booktitle: "2014 IEEE/ACM 18th International Symposium on Distributed Simulation and Real Time Applications, pp. 67–76"
+  year: 2014
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/ds-rt.2014.17"
+  code_link: ""
+  # CV C.89
+
+- title: "A Comparative Study of Bug Patterns in Java Cloned and Non-cloned Code"
+  authors: Hitesh Sajnani, Vaibhav Saini, Cristina V. Lopes
+  venue: "SCAM"
+  booktitle: "2014 IEEE 14th International Working Conference on Source Code Analysis and Manipulation, pp. 21–30"
+  year: 2014
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/scam.2014.12"
+  code_link: ""
+  # CV C.88
+
+- title: "Is Popularity a Measure of Quality? An Analysis of Maven Components"
+  authors: Hitesh Sajnani, Vaibhav Saini, Joel Ossher, Cristina V. Lopes
+  venue: "ICSME"
+  booktitle: "2014 IEEE International Conference on Software Maintenance and Evolution, pp. 231–240"
+  year: 2014
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/icsme.2014.45"
+  code_link: ""
+  # CV C.87
+
+- title: "Impact of Event Filtering on OpenSimulator Server Performance"
+  authors: Eugenia Gabrielova, Cristina V. Lopes
+  venue: "SummerSim"
+  booktitle: "Proceedings of the 2014 Summer Simulation Multi-Conference (SummerSim)"
+  year: 2014
+  domain_id: systems
   type: Conference
   pdf: ""
   url: ""
   doi: ""
   code_link: ""
+  # CV C.86 (no DOI; venue confirmed via web search)
 
+- title: "A dataset for maven artifacts and bug patterns found in them"
+  authors: Vaibhav Saini, Hitesh Sajnani, Joel Ossher, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "Proceedings of the 11th Working Conference on Mining Software Repositories, pp. 416–419"
+  year: 2014
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2597073.2597134"
+  code_link: ""
+  # CV C.85
 
-# Journal
-- title: "Journal Paper"
-  authors: Journal Authors
-  booktitle: "Journal Name"
-  year: 2025
-  domain_id: code_search
+- title: "Thesaurus-based automatic query expansion for interface-driven code search"
+  authors: Otávio A. L. Lemos, Adriano C. de Paula, Felipe C. Zanichelli, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "Proceedings of the 11th Working Conference on Mining Software Repositories, pp. 212–221"
+  year: 2014
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2597073.2597087"
+  code_link: ""
+  # CV C.84
+
+- title: "Comparing direct and indirect interaction in stroke rehabilitation"
+  authors: Maryam Khademi, Hossein Mousavi Hondori, Alison McKenzie, Lucy Dodakian, Cristina V. Lopes, Steven C. Cramer
+  venue: "CHI EA"
+  booktitle: "CHI '14 Extended Abstracts on Human Factors in Computing Systems, pp. 1639–1644"
+  year: 2014
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2559206.2581192"
+  code_link: ""
+  # CV C.83
+
+- title: "Free-hand interaction with leap motion controller for stroke rehabilitation"
+  authors: Maryam Khademi, Hossein Mousavi Hondori, Alison McKenzie, Lucy Dodakian, Cristina V. Lopes, Steven C. Cramer
+  venue: "CHI EA"
+  booktitle: "CHI '14 Extended Abstracts on Human Factors in Computing Systems, pp. 1663–1668"
+  year: 2014
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2559206.2581203"
+  code_link: ""
+  # CV C.82
+
+- title: "Retention and progression: Seven months in World of Warcraft"
+  authors: Thomas Debeauvais, Cristina V. Lopes, Nick Yee, Nicolas Ducheneaut
+  venue: "FDG"
+  booktitle: "Proceedings of the 9th International Conference on the Foundations of Digital Games (FDG 2014)"
+  year: 2014
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: "http://www.fdg2014.org/papers/fdg2014_paper_08.pdf"
+  doi: ""
+  code_link: ""
+  # CV C.81 (no DOI; venue confirmed via web search)
+
+- title: "Probabilistic component identification"
+  authors: Hitesh S. Sajnani, Cristina V. Lopes
+  venue: "ISEC"
+  booktitle: "Proceedings of the 7th India Software Engineering Conference, pp. 1–10"
+  year: 2014
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2590748.2590757"
+  code_link: ""
+  # CV C.80
+
+- title: "Thesaurus-Based Tag Clouds for Test-Driven Code Search"
+  authors: Otavio A. L. Lemos, Adriano C. de Paula, Gustavo Konishi, Sushil Bajracharya, Joel Ossher, Cristina V. Lopes
+  venue: "J.UCS"
+  booktitle: "Journal of Universal Computer Science, 20(5), pp. 772–796"
+  year: 2014
+  domain_id: code_clone
   type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.3217/jucs-020-05-0772"
+  code_link: ""
+  # CV J.19 (DOI found via web search)
+
+- title: "Sourcerer: An infrastructure for large-scale collection and analysis of open-source code"
+  authors: Sushil Bajracharya, Joel Ossher, Cristina V. Lopes
+  venue: "SCP"
+  booktitle: "Science of Computer Programming, 79, pp. 241–259"
+  year: 2014
+  domain_id: code_clone empirical_study
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1016/j.scico.2012.04.008"
+  code_link: ""
+  # CV J.18
+
+# ---------------- 2013 ----------------
+- title: "Applying Program Analysis to Code Retrieval"
+  authors: Joel Ossher, Cristina V. Lopes
+  booktitle: "Finding Source Code on the Web for Remix and Reuse, pp. 205–225"
+  year: 2013
+  domain_id: code_clone
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-1-4614-6596-6_11"
+  code_link: ""
+  # CV BC.5
+
+- title: "Learning to Detect Vandalism in Social Content Systems: A Study on Wikipedia"
+  authors: Sara Javanmardi, David W. McDonald, Rich Caruana, Sholeh Forouzan, Cristina V. Lopes
+  booktitle: "Lecture Notes in Social Networks, pp. 203–225"
+  year: 2013
+  domain_id: ""
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-94-007-6359-3_11"
+  code_link: ""
+  # CV BC.4
+
+- title: "An assistive tabletop keyboard for stroke rehabilitation"
+  authors: Maryam Khademi, Hossein Mousavi Hondori, Lucy Dodakian, Steven C. Cramer, Cristina V. Lopes
+  venue: "ITS"
+  booktitle: "Proceedings of the 2013 ACM international conference on Interactive tabletops and surfaces, pp. 337–340"
+  year: 2013
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2512349.2512394"
+  code_link: ""
+  # CV C.79
+
+- title: "Using Thesaurus-Based Tag Clouds to Improve Test-Driven Code Search"
+  authors: Otavio Augusto Lazzarini Lemos, Adriano Carvalho de Paula, Gustavo Konishi, Joel Ossher, Sushil Bajracharya, Cristina V. Lopes
+  venue: "SBCARS"
+  booktitle: "2013 VII Brazilian Symposium on Software Components, Architectures and Reuse, pp. 99–108"
+  year: 2013
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/sbcars.2013.21"
+  code_link: ""
+  # CV C.78
+
+- title: "Comparing “pick and place” task in spatial Augmented Reality versus non-immersive Virtual Reality for rehabilitation setting"
+  authors: Maryam Khademi, Hossein Mousavi Hondori, Lucy Dodakian, S. C. Cramer, Cristina V. Lopes
+  venue: "IECBES"
+  booktitle: "2013 35th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp. 4613–4616"
+  year: 2013
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/embc.2013.6610575"
+  code_link: ""
+  # CV C.77
+
+- title: "A parallel and efficient approach to large scale clone detection"
+  authors: Hitesh Sajnani, Cristina V. Lopes
+  venue: "IWSC"
+  booktitle: "2013 7th International Workshop on Software Clones (IWSC), pp. 46–52"
+  year: 2013
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/iwsc.2013.6613042"
+  code_link: ""
+  # CV C.76
+
+- title: "A Spatial Augmented Reality Rehab System for Post-Stroke Hand Rehabilitation"
+  authors: H. Hondori, M. Khademi, L. Dodakian, S. Cramer, Cristina V. Lopes
+  booktitle: "Studies in Health Technology and Informatics"
+  year: 2013
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.3233/978-1-61499-209-7-279"
+  code_link: ""
+  # CV C.75
+
+- title: "The MICA Experiment: Astrophysics in Virtual Worlds"
+  authors: S. G. Djorgovski, Piet Hut, Rob Knop, Giuseppe Longo, Steve McMillan, Enrico Vesperini, Ciro Donalek, Matthew Graham, Asish Mahabal, Franz Sauer, Charles White, Cristina V. Lopes
+  venue: "SLACTIONS"
+  booktitle: "SLACTIONS 2012 International Research Conference on Virtual Worlds (invited paper)"
+  year: 2013
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: "https://arxiv.org/abs/1301.6808"
+  doi: ""
+  code_link: ""
+  # CV C.74 (no DOI; venue confirmed via web search)
+
+# ---------------- 2012 ----------------
+- title: "Haptic Augmented Reality to monitor human arm's stiffness in rehabilitation"
+  authors: Maryam Khademi, H. Handori, Cristina V. Lopes, Lucy Dodakian, Steve C. Cramer
+  venue: "IECBES"
+  booktitle: "2012 IEEE-EMBS Conference on Biomedical Engineering and Sciences, pp. 892–895"
+  year: 2012
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/iecbes.2012.6498168"
+  code_link: ""
+  # CV C.73
+
+- title: "Use of a portable device for measuring arm's planar mechanical impedance during motion"
+  authors: Hossein Mousavi Hondori, Maryam Khademi, Cristina V. Lopes
+  venue: "IECBES"
+  booktitle: "2012 IEEE-EMBS Conference on Biomedical Engineering and Sciences, pp. 980–983"
+  year: 2012
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/iecbes.2012.6498166"
+  code_link: ""
+  # CV C.72
+
+- title: "Monitoring intake gestures using sensor fusion (microsoft kinect and inertial sensors) for smart home tele-rehab setting"
+  authors: Hossein Mousavi Hondori, Maryam Khademi, Cristina V. Lopes
+  venue: "HIC"
+  booktitle: "IEEE EMBS Conference on Healthcare Innovation (HIC 2012), Houston, TX"
+  year: 2012
+  domain_id: ""
+  type: Conference
   pdf: ""
   url: ""
   doi: ""
   code_link: ""
- 
-# Book Chapter
-- title: "Book Chapter Name"
-  authors: Book Authors
-  booktitle: "Book Name"
-  year: 2025
-  domain_id: code_search
+  # CV C.71 (no DOI; venue confirmed via web search)
+
+- title: "Astra: Bottom-up Construction of Structured Artifact Repositories"
+  authors: Joel Ossher, Hitesh Sajnani, Cristina V. Lopes
+  venue: "WCRE"
+  booktitle: "2012 19th Working Conference on Reverse Engineering, pp. 41–50"
+  year: 2012
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/wcre.2012.14"
+  code_link: ""
+  # CV C.70
+
+- title: "Evolution of scalability with synchronized state in virtual environments"
+  authors: Arthur Valadares, Thomas Debeauvais, Cristina V. Lopes
+  venue: "HAVE"
+  booktitle: "2012 IEEE International Workshop on Haptic Audio Visual Environments and Games (HAVE 2012) Proceedings, pp. 142–147"
+  year: 2012
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/have.2012.6374453"
+  code_link: ""
+  # CV C.69
+
+- title: "RESTful Massively Multi-user Virtual Environments: A feasibility study"
+  authors: Arthur Valadares, Thomas Debeauvais, Cristina V. Lopes
+  venue: "IGIC"
+  booktitle: "2012 IEEE International Games Innovation Conference, pp. 1–4"
+  year: 2012
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/igic.2012.6329833"
+  code_link: ""
+  # CV C.68
+
+- title: "Trendy bugs: Topic trends in the Android bug reports"
+  authors: L. Martie, V. K. Palepu, H. Sajnani, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "2012 9th IEEE Working Conference on Mining Software Repositories (MSR), pp. 120–123"
+  year: 2012
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/msr.2012.6224268"
+  code_link: ""
+  # CV C.67
+
+- title: "10,000 Gold for 20 Dollars: An exploratory study of World of Warcraft gold buyers"
+  authors: Thomas Debeauvais, Bonnie A. Nardi, Cristina V. Lopes, Nicholas Yee, Nicolas Ducheneaut
+  venue: "FDG"
+  booktitle: "Proceedings of the International Conference on the Foundations of Digital Games, pp. 105–112"
+  year: 2012
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2282338.2282361"
+  code_link: ""
+  # CV C.66
+
+- title: "Easing software evolution: change-data and domain-driven approach"
+  authors: Hitesh Sajnani, Ravindra Naik, Cristina V. Lopes
+  venue: "ISEC"
+  booktitle: "Proceedings of the 5th India Software Engineering Conference, pp. 119–123"
+  year: 2012
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2134254.2134275"
+  code_link: ""
+  # CV C.65
+
+- title: "Software reuse through methodical component reuse and amethodical snippet remixing"
+  authors: Kavita Philip, Medha Umarji, Megha Agarwala, Susan Elliott Sim, Rosalva Gallardo-Valencia, Cristina V. Lopes, Sukanya Ratanotayanon
+  venue: "CSCW"
+  booktitle: "Proceedings of the ACM 2012 conference on Computer Supported Cooperative Work, pp. 1361–1370"
+  year: 2012
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2145204.2145407"
+  code_link: ""
+  # CV C.64
+
+- title: "Virtual Cities in Urban Planning: The Uppsala Case Study"
+  authors: Cristina V. Lopes, Christer Lindström
+  venue: "JTAER"
+  booktitle: "Journal of theoretical and applied electronic commerce research, 7(3), pp. 17–18"
+  year: 2012
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.4067/s0718-18762012000300009"
+  code_link: ""
+  # CV J.17
+
+- title: "Analyzing and mining a code search engine usage log"
+  authors: Sushil Krishna Bajracharya, Cristina V. Lopes
+  venue: "EMSE"
+  booktitle: "Empirical Software Engineering, 17(4-5), pp. 424–466"
+  year: 2012
+  domain_id: code_clone empirical_study
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/s10664-010-9144-6"
+  code_link: ""
+  # CV J.16
+
+- title: "Efficient verification of web-content searching through authenticated web crawlers"
+  authors: Michael T. Goodrich, Charalampos Papamanthou, Duy Nguyen, Roberto Tamassia, Cristina V. Lopes, Olga Ohrimenko, Nikos Triandopoulos
+  venue: "PVLDB"
+  booktitle: "Proceedings of the VLDB Endowment, 5(10), pp. 920–931"
+  year: 2012
+  domain_id: ""
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.14778/2336664.2336666"
+  code_link: ""
+  # CV J.15
+
+- title: "How Well Do Search Engines Support Code Retrieval on the Web?"
+  authors: Susan Elliott Sim, Medha Umarji, Sukanya Ratanotayanon, Cristina V. Lopes
+  venue: "TOSEM"
+  booktitle: "ACM Transactions on Software Engineering and Methodology, 21(1), pp. 1–25"
+  year: 2012
+  domain_id: code_clone
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2063239.2063243"
+  code_link: ""
+  # CV J.14
+
+- title: "The Universal Campus: An open virtual 3-D world infrastructure for research and education"
+  authors: Cristina V. Lopes, Pierre Baldi
+  venue: "eLearn"
+  booktitle: "eLearn, 2012(4)"
+  year: 2012
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2181207.2206888"
+  code_link: ""
+  # CV M.3
+
+# ---------------- 2011 ----------------
+- title: "Trust in Online Collaborative IS"
+  authors: Sara Javanmardi, Cristina V. Lopes
+  booktitle: "Community-Built Databases, pp. 341–369"
+  year: 2011
+  domain_id: ""
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-3-642-19047-6_14"
+  code_link: ""
+  # CV BC.3
+
+- title: "RCAT: A RESTful client-scalable architecture"
+  authors: Arthur Valadares, Thomas Debeauvais, Cristina V. Lopes
+  venue: "NetGames"
+  booktitle: "2011 10th Annual Workshop on Network and Systems Support for Games, pp. 1–2"
+  year: 2011
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/netgames.2011.6080987"
+  code_link: ""
+  # CV C.63
+
+- title: "Application Architecture Discovery - Towards Domain-driven, Easily-Extensible Code Structure"
+  authors: Hitesh Sajnani, Ravindra Naik, Cristina V. Lopes
+  venue: "WCRE"
+  booktitle: "2011 18th Working Conference on Reverse Engineering, pp. 401–405"
+  year: 2011
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/wcre.2011.56"
+  code_link: ""
+  # CV C.62
+
+- title: "Vandalism Detection in Wikipedia: A High-Performing, Feature-Rich Model and its Reduction through Lasso"
+  authors: Sara Javanmardi, David W. McDonald, Cristina V. Lopes
+  venue: "WikiSym"
+  booktitle: "Proceedings of the 7th International Symposium on Wikis and Open Collaboration, pp. 82–90"
+  year: 2011
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2038558.2038573"
+  code_link: ""
+  # CV C.61
+
+- title: "File cloning in open source Java projects: The good, the bad, and the ugly"
+  authors: Joel Ossher, Hitesh Sajnani, Cristina V. Lopes
+  venue: "ICSM"
+  booktitle: "2011 27th IEEE International Conference on Software Maintenance (ICSM), pp. 283–292"
+  year: 2011
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/icsm.2011.6080795"
+  code_link: ""
+  # CV C.60
+
+- title: "Distributed tuning of machine learning algorithms using MapReduce Clusters"
+  authors: Yasser Ganjisaffar, Thomas Debeauvais, Sara Javanmardi, Rich Caruana, Cristina V. Lopes
+  venue: "KDD Workshop"
+  booktitle: "Proceedings of the Third Workshop on Large Scale Data Mining: Theory and Applications, pp. 1–8"
+  year: 2011
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2002945.2002947"
+  code_link: ""
+  # CV C.59
+
+- title: "Multi-Label Classification of Short Text: A Study on Wikipedia Barnstars"
+  authors: Hitesh Sajnani, Sara Javanmardi, David W. McDonald, Cristina V. Lopes
+  venue: "AAAI Workshop"
+  booktitle: "AAAI-11 Workshop on Analyzing Microtext (AAAI Technical Report WS-11-05)"
+  year: 2011
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: "https://aaai.org/proceeding/ws11-05"
+  doi: ""
+  code_link: ""
+  # CV C.58 (no DOI; venue confirmed via web search)
+
+- title: "Bagging gradient-boosted trees for high precision, low variance ranking models"
+  authors: Yasser Ganjisaffar, Rich Caruana, Cristina V. Lopes
+  venue: "SIGIR"
+  booktitle: "Proceedings of the 34th international ACM SIGIR conference on Research and development in Information Retrieval, pp. 85–94"
+  year: 2011
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/2009916.2009932"
+  code_link: ""
+  # CV C.57
+
+- title: "qSpell: Spelling Correction of Web Search Queries using Ranking Models and Iterative Correction"
+  authors: Y. Ganjisaffar, A. Zilio, S. Javanmardi, I. Cetindil, M. Sikka, S. Katumalla, N. Khatib, C. Li, Cristina V. Lopes
+  booktitle: "Spelling Alteration for Web Search Workshop, Bellevue, WA (Microsoft Speller Challenge, 3rd place)"
+  year: 2011
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.56 (no DOI; venue confirmed via web search)
+
+- title: "Virtually Centralized, Globally Dispersed: A Sametime 3D Analysis"
+  authors: Arthur Valadares, Cristina V. Lopes
+  venue: "LAMDa @ IUI"
+  booktitle: "Workshop on Location Awareness for Mixed and Dual Reality (LAMDa'11), held with IUI 2011"
+  year: 2011
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.55 (no DOI; venue confirmed via web search)
+
+- title: "A test-driven approach to code search and its application to the reuse of auxiliary functionality"
+  authors: Otávio Augusto Lazzarini Lemos, Sushil Bajracharya, Joel Ossher, Paulo Cesar Masiero, Cristina V. Lopes
+  venue: "IST"
+  booktitle: "Information and Software Technology, 53(4), pp. 294–306"
+  year: 2011
+  domain_id: code_clone
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1016/j.infsof.2010.11.009"
+  code_link: ""
+  # CV J.13
+
+- title: "Hypergrid: Architecture and Protocol for Virtual World Interoperability"
+  authors: Cristina V. Lopes
+  venue: "IEEE Internet Computing"
+  booktitle: "IEEE Internet Computing, 15(5), pp. 22–29"
+  year: 2011
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/mic.2011.77"
+  code_link: ""
+  # CV M.2
+
+# ---------------- 2010 ----------------
+- title: "Leveraging usage similarity for effective retrieval of examples in code repositories"
+  authors: Sushil K. Bajracharya, Joel Ossher, Cristina V. Lopes
+  venue: "FSE"
+  booktitle: "Proceedings of the eighteenth ACM SIGSOFT international symposium on Foundations of software engineering, pp. 157–166"
+  year: 2010
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1882291.1882316"
+  code_link: ""
+  # CV C.54
+
+- title: "Statistical measure of quality in Wikipedia"
+  authors: Sara Javanmardi, Cristina V. Lopes
+  venue: "KDD Workshop"
+  booktitle: "Proceedings of the First Workshop on Social Media Analytics, pp. 132–138"
+  year: 2010
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1964858.1964876"
+  code_link: ""
+  # CV C.53
+
+- title: "Statistical Measure of the Effectiveness of the Open Editing Model of Wikipedia"
+  authors: S. Javanmardi, Y. Ganjisaffar, S. Grant, Cristina V. Lopes
+  venue: "ICWSM"
+  booktitle: "Proceedings of the ICWSM Data Challenge"
+  year: 2010
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.52 (no DOI found; details from CV)
+
+- title: "Scientific Mashups: The Issue of Trust in the Aggregation of Web 2.0 Content"
+  authors: S. Javanmardi, Y. Ganjisaffar, Cristina V. Lopes, P. Baldi
+  venue: "WebSci"
+  booktitle: "WebScience 2010"
+  year: 2010
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.51 (no DOI found; details from CV)
+
+- title: "Modeling user reputation in wikis"
+  authors: Sara Javanmardi, Cristina V. Lopes, Pierre Baldi
+  venue: "SADM"
+  booktitle: "Statistical Analysis and Data Mining: The ASA Data Science Journal, 3(2), pp. 126–139"
+  year: 2010
+  domain_id: ""
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1002/sam.10070"
+  code_link: ""
+  # CV J.11
+
+- title: "A tele-assessment system for monitoring treatment effects in subjects with spinal cord injury"
+  authors: Nuray Yozbatiran, Eric T Harness, V. Le, Daniel Luu, Cristina V. Lopes, Steven C Cramer
+  venue: "J. Telemed. Telecare"
+  booktitle: "Journal of Telemedicine and Telecare, 16(3), pp. 152–157"
+  year: 2010
+  domain_id: ""
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1258/jtt.2009.090703"
+  code_link: ""
+  # CV J.10
+
+# ---------------- 2009 ----------------
+- title: "User contribution and trust in Wikipedia"
+  authors: Sara Javanmardi, Yasser Ganjisaffar, Cristina V. Lopes, Pierre Baldi
+  venue: "CollaborateCom"
+  booktitle: "Proceedings of the 5th International ICST Conference on Collaborative Computing: Networking, Applications, Worksharing"
+  year: 2009
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.4108/icst.collaboratecom2009.8376"
+  code_link: ""
+  # CV C.50
+
+- title: "Leveraging crowdsourcing heuristics to improve search in Wikipedia"
+  authors: Yasser Ganjisaffar, Sara Javanmardi, Cristina V. Lopes
+  venue: "WikiSym"
+  booktitle: "Proceedings of the 5th International Symposium on Wikis and Open Collaboration, pp. 1–2"
+  year: 2009
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1641309.1641348"
+  code_link: ""
+  # CV C.49
+
+- title: "Applying test-driven code search to the reuse of auxiliary functionality"
+  authors: Otávio Augusto Lazzarini Lemos, Sushil Bajracharya, Joel Ossher, Paulo Cesar Masiero, Cristina V. Lopes
+  venue: "SAC"
+  booktitle: "Proceedings of the 2009 ACM symposium on Applied Computing, pp. 476–482"
+  year: 2009
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1529282.1529384"
+  code_link: ""
+  # CV C.48
+
+- title: "StellarSim: A Plug-In Architecture for Scientific Visualizations in Virtual Worlds"
+  authors: Amy Henckel, Cristina V. Lopes
+  booktitle: "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering, pp. 106–120"
+  year: 2009
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-3-642-11743-5_9"
+  code_link: ""
+  # CV C.46
+
+- title: "Using User Reviews to Improve Search in Wikipedia"
+  authors: Y. Ganjisaffar, S. Javanmardi, Cristina V. Lopes
+  venue: "SIGIR Workshop"
+  booktitle: "SIGIR 2009 Workshop on Search in Social Media"
+  year: 2009
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.45 (no DOI found; details from CV)
+
+- title: "Review-Based Ranking of Wikipedia Articles"
+  authors: Yasser Ganjisaffar, Sara Javanmardi, Cristina V. Lopes
+  booktitle: "2009 International Conference on Computational Aspects of Social Networks, pp. 98–104"
+  year: 2009
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/cason.2009.14"
+  code_link: ""
+  # CV C.44
+
+- title: "Sourcerer: An internet-scale software repository"
+  authors: Sushil Bajracharya, Joel Ossher, Cristina V. Lopes
+  venue: "SUITE @ ICSE"
+  booktitle: "2009 ICSE Workshop on Search-Driven Development-Users, Infrastructure, Tools and Evaluation, pp. 1–4"
+  year: 2009
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/suite.2009.5070010"
+  code_link: ""
+  # CV C.43
+
+- title: "Exploring Java software vocabulary: A search and mining perspective"
+  authors: Erik Linstead, Lindsey Hughes, Cristina V. Lopes, Pierre Baldi
+  venue: "SUITE @ ICSE"
+  booktitle: "2009 ICSE Workshop on Search-Driven Development-Users, Infrastructure, Tools and Evaluation, pp. 29–32"
+  year: 2009
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/suite.2009.5070017"
+  code_link: ""
+  # CV C.42
+
+- title: "Mining search topics from a code search engine usage log"
+  authors: Sushil Bajracharya, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "2009 6th IEEE International Working Conference on Mining Software Repositories, pp. 111–120"
+  year: 2009
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/msr.2009.5069489"
+  code_link: ""
+  # CV C.41
+
+- title: "SourcererDB: An aggregated repository of statically analyzed and cross-linked open source Java projects"
+  authors: Joel Ossher, Sushil Bajracharya, Erik Linstead, Pierre Baldi, Cristina V. Lopes
+  venue: "MSR"
+  booktitle: "2009 6th IEEE International Working Conference on Mining Software Repositories, pp. 183–186"
+  year: 2009
+  domain_id: code_clone empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/msr.2009.5069501"
+  code_link: ""
+  # CV C.40
+
+- title: "Sourcerer: mining and searching internet-scale software repositories"
+  authors: Erik Linstead, Sushil Bajracharya, Trung Ngo, Paul Rigor, Cristina V. Lopes, Pierre Baldi
+  venue: "DMKD"
+  booktitle: "Data Mining and Knowledge Discovery, 18(2), pp. 300–336"
+  year: 2009
+  domain_id: code_clone empirical_study
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/s10618-008-0118-x"
+  code_link: ""
+  # CV J.9
+
+- title: "The massification and webification of systems' modeling and simulation with virtual worlds"
+  authors: Cristina V. Lopes
+  venue: "ESEC/FSE"
+  booktitle: "Proceedings of the 7th joint meeting of the European software engineering conference and the ACM SIGSOFT symposium on The foundations of software engineering, pp. 63–70"
+  year: 2009
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1595696.1595708"
+  code_link: ""
+  # CV C.47
+
+# ---------------- 2008 ----------------
+- title: "An Application of Latent Dirichlet Allocation to Analyzing Software Evolution"
+  authors: Erik Linstead, Cristina V. Lopes, Pierre Baldi
+  venue: "ICMLA"
+  booktitle: "2008 Seventh International Conference on Machine Learning and Applications, pp. 813–818"
+  year: 2008
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/icmla.2008.47"
+  code_link: ""
+  # CV C.39
+
+- title: "CalSWIM: A Wiki–Based Data Sharing Platform"
+  authors: Y. Ganjissaffar, Sara Javanmardi, Stanley Grant, Cristina V. Lopes
+  venue: "CollaborateCom"
+  booktitle: "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering, pp. 34–43"
+  year: 2008
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-3-642-03354-4_4"
+  code_link: ""
+  # CV C.38
+
+- title: "A theory of aspects as latent topics"
+  authors: Pierre F. Baldi, Cristina V. Lopes, Erik J. Linstead, Sushil K. Bajracharya
+  venue: "OOPSLA"
+  booktitle: "ACM SIGPLAN Notices, 43(10), pp. 543–562"
+  year: 2008
+  domain_id: systems empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1449955.1449807"
+  code_link: ""
+  # CV C.37
+
+- title: "Archetypal Internet-Scale Source Code Searching"
+  authors: Medha Umarji, Susan Elliott Sim, Cristina V. Lopes
+  venue: "OSS"
+  booktitle: "Open Source Development, Communities and Quality (OSS 2008), IFIP Vol. 275, Springer, pp. 257–263"
+  year: 2008
+  domain_id: code_clone
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/978-0-387-09684-1_21"
+  code_link: ""
+  # CV C.36 (DOI found via web search)
+
+- title: "XE (eXtreme editor) - bridging the aspect-oriented programming usability gap"
+  authors: Wiwat Ruengmee, R. Silva, Sushil Krishna Bajracharya, David F. Redmiles, Cristina V. Lopes
+  venue: "ASE"
+  booktitle: "2008 23rd IEEE/ACM International Conference on Automated Software Engineering, pp. 435–438"
+  year: 2008
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/ase.2008.67"
+  code_link: ""
+  # CV C.35
+
+- title: "PRT Simulation in an Immersive Virtual World"
+  authors: Cristina V. Lopes, Lorraine Kan, Anton Popov, Ricardo Morla
+  venue: "SIMUTools"
+  booktitle: "Proceedings of the First International ICST Conference on Simulation Tools and Techniques for Communications Networks and Systems"
+  year: 2008
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.4108/icst.simutools2008.3014"
+  code_link: ""
+  # CV C.34
+
+- title: "Mote-based underwater sensor networks: opportunities, challenges, and guidelines"
+  authors: Raja Jurdak, Antonio G. Ruzzelli, Gregory M. P. O’Hare, Cristina V. Lopes
+  venue: "Telecommun. Syst."
+  booktitle: "Telecommunication Systems, 37(1-3), pp. 37–47"
+  year: 2008
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/s11235-008-9075-3"
+  code_link: ""
+  # CV J.8
+
+# ---------------- 2007 ----------------
+- title: "Modeling trust in collaborative information systems"
+  authors: Sara Javanmardi, Cristina V. Lopes
+  venue: "CollaborateCom"
+  booktitle: "2007 International Conference on Collaborative Computing: Networking, Applications and Worksharing (CollaborateCom 2007), pp. 299–302"
+  year: 2007
+  domain_id: ""
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/colcom.2007.4553846"
+  code_link: ""
+  # CV C.33
+
+- title: "Reliable Symbol Synchronization in Software-Driven Acoustic Sensor Networks"
+  authors: Raja Jurdak, Antonio G. Ruzzelli, Gregory M. P. O'Hare, Cristina V. Lopes
+  venue: "GLOBECOM"
+  booktitle: "IEEE GLOBECOM 2007-2007 IEEE Global Telecommunications Conference, pp. 823–827"
+  year: 2007
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/glocom.2007.159"
+  code_link: ""
+  # CV C.32
+
+- title: "Design Considerations for Deploying Underwater Sensor Networks"
+  authors: Raja Jurdak, Antonio G. Ruzzelli, Gregory M. P. O'Hare, Cristina V. Lopes
+  venue: "SENSORCOMM"
+  booktitle: "2007 International Conference on Sensor Technologies and Applications (SENSORCOMM 2007), pp. 227–232"
+  year: 2007
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/sensorcomm.2007.4394925"
+  code_link: ""
+  # CV C.31
+
+- title: "Mining Internet-Scale Software Repositories"
+  authors: Erik Linstead, Paul Rigor, Sushil Bajracharya, Cristina V. Lopes, Pierre Baldi
+  venue: "NIPS"
+  booktitle: "Advances in Neural Information Processing Systems 20 (NIPS 2007), pp. 929–936"
+  year: 2007
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: "https://proceedings.neurips.cc/paper/2007/hash/a532400ed62e772b9dc0b86f46e583ff-Abstract.html"
+  doi: ""
+  code_link: ""
+  # CV C.30 (no DOI; venue confirmed via web search)
+
+- title: "Mining concepts from code with probabilistic topic models"
+  authors: Erik Linstead, Paul Rigor, B. Bajracharya, Cristina V. Lopes, Pierre Baldi
+  venue: "ASE"
+  booktitle: "Proceedings of the twenty-second IEEE/ACM international conference on Automated software engineering, pp. 461–464"
+  year: 2007
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1321631.1321709"
+  code_link: ""
+  # CV C.28
+
+- title: "Software Modems for Underwater Sensor Networks"
+  authors: Raja Jurdak, Pedro Aguiar, Pierre Baldi, Cristina V. Lopes
+  venue: "OCEANS"
+  booktitle: "OCEANS 2007 - Europe, pp. 1–6"
+  year: 2007
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/oceanse.2007.4302209"
+  code_link: ""
+  # CV C.27
+
+- title: "Mining Eclipse Developer Contributions via Author-Topic Models"
+  authors: Erik Linstead, Paul Rigor, Sushil Bajracharya, Cristina V. Lopes, Pierre Baldi
+  venue: "MSR"
+  booktitle: "Fourth International Workshop on Mining Software Repositories (MSR'07:ICSE Workshops 2007), pp. 30–30"
+  year: 2007
+  domain_id: empirical_study
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/msr.2007.20"
+  code_link: ""
+  # CV C.26
+
+- title: "Intelligent Optimal Power Flow System Development Using Aspect-Oriented Modeling"
+  authors: Leonardo M. Honório, Daniele A. Barbosa, A. C. Zambroni de Souza, Cristina V. Lopes
+  venue: "IEEE Trans. Power Syst."
+  booktitle: "IEEE Transactions on Power Systems, 22(4), pp. 1826–1834"
+  year: 2007
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/tpwrs.2007.907539"
+  code_link: ""
+  # CV J.7
+
+- title: "Adaptive Low Power Listening for Wireless Sensor Networks"
+  authors: Raja Jurdak, Pierre Baldi, Cristina V. Lopes
+  venue: "TMC"
+  booktitle: "IEEE Transactions on Mobile Computing, 6(8), pp. 988–1004"
+  year: 2007
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/tmc.2007.1037"
+  code_link: ""
+  # CV J.6
+
+# ---------------- 2006 ----------------
+- title: "Battery Lifetime Estimation and Optimization for Underwater Sensor Networks"
+  authors: R. Jurdak, Cristina V. Lopes, P. Baldi
+  booktitle: "Sensor Network Operations, IEEE Press, pp. 397–420"
+  year: 2006
+  domain_id: systems
   type: Book Chapter
   pdf: ""
   url: ""
   doi: ""
   code_link: ""
+  # CV BC.2 (no DOI; venue confirmed via web search)
+
+- title: "Testing aspect-oriented programming Pointcut Descriptors"
+  authors: Otávio Augusto Lazzarini Lemos, Fabiano Cutigi Ferrari, Paulo Cesar Masiero, Cristina V. Lopes
+  booktitle: "Proceedings of the 2nd workshop on Testing aspect-oriented programs, pp. 33–38"
+  year: 2006
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1146374.1146380"
+  code_link: ""
+  # CV C.25
+
+- title: "Software Acoustic Modems for Short Range Mote-based Underwater Sensor Networks"
+  authors: Raja Jurdak, Cristina V. Lopes, Pierre Baldi
+  venue: "OCEANS"
+  booktitle: "OCEANS 2006 - Asia Pacific, pp. 1–7"
+  year: 2006
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/oceansap.2006.4393864"
+  code_link: ""
+  # CV C.24
+
+- title: "Localization of Off-the-shelf Mobile Devices Using Audible Sound: Architectures, Protocols and Performance Assessment"
+  authors: Cristina V. Lopes, Amir Haghighat, Atri Mandal, Tony Givargis, Pierre Baldi
+  venue: "MC2R"
+  booktitle: "ACM SIGMOBILE Mobile Computing and Communications Review, 10(2), pp. 38–50"
+  year: 2006
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1137975.1137980"
+  code_link: ""
+  # CV J.5
+
+- title: "Assessing Aspect Modularizations Using Design Structure Matrix and Net Option Value"
+  authors: Cristina V. Lopes, Sushil Krishna Bajracharya
+  venue: "TAOSD"
+  booktitle: "Lecture Notes in Computer Science, pp. 1–35"
+  year: 2006
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/11687061_1"
+  code_link: ""
+  # CV J.4
+
+# ---------------- 2005 ----------------
+- title: "Análise e Desenvolvimento do Método Primal-Dual de Pontos Interiores Aplicado na Resolução do Problema de Fluxo de Potência usando Programação Orientada a Aspectos"
+  authors: L. M. Honório, D. A. Barbosa, Cristina V. Lopes
+  venue: "LARS"
+  booktitle: "II IEEE Latin-American Robotics Symposium (LARS'05) / VII Simpósio Brasileiro de Automação Inteligente (SBAI'05)"
+  year: 2005
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.23 (no DOI found; details from CV)
+
+- title: "On using Net Options Value as a value based design framework"
+  authors: Sushil Krishna Bajracharya, Trung Chi Ngo, Cristina V. Lopes
+  venue: "EDSER"
+  booktitle: "ACM SIGSOFT Software Engineering Notes, 30(4), pp. 1–3"
+  year: 2005
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1082983.1083104"
+  code_link: ""
+  # CV C.22
+
+- title: "State-Driven Energy Optimization in Wireless Sensor Networks"
+  authors: R. Jurdak, P. Baldi, Cristina V. Lopes
+  booktitle: "2005 Systems Communications (ICW'05, ICHSN'05, ICMCS'05, SENET'05), pp. 356–363"
+  year: 2005
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/icw.2005.76"
+  code_link: ""
+  # CV C.21
+
+- title: "Unit-Testing Aspectual Behavior"
+  authors: Cristina V. Lopes, Trung Ngo
+  venue: "WTAOP"
+  booktitle: "Workshop on Testing Aspect-Oriented Programs (WTAOP), held with the 4th International Conference on Aspect-Oriented Software Development (AOSD'05)"
+  year: 2005
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.20 (no DOI; venue confirmed via web search)
+
+- title: "An analysis of modularity in aspect oriented design"
+  authors: Cristina V. Lopes, Sushil Krishna Bajracharya
+  venue: "AOSD"
+  booktitle: "Proceedings of the 4th international conference on Aspect-oriented software development, pp. 15–26"
+  year: 2005
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/1052898.1052900"
+  code_link: ""
+  # CV C.19
+
+- title: "Beep: 3D indoor positioning using audible sound"
+  authors: A. Mandal, Cristina V. Lopes, T. Givargis, A. Haghighat, R. Jurdak, P. Baldi
+  venue: "CCNC"
+  booktitle: "Second IEEE Consumer Communications and Networking Conference, 2005. CCNC. 2005, pp. 348–353"
+  year: 2005
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/ccnc.2005.1405195"
+  code_link: ""
+  # CV C.18
+
+- title: "U‐MAC: a proactive and adaptive UWB medium access control protocol"
+  authors: Raja Jurdak, Pierre Baldi, Cristina V. Lopes
+  venue: "WCMC"
+  booktitle: "Wireless Communications and Mobile Computing, 5(5), pp. 551–566"
+  year: 2005
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1002/wcm.312"
+  code_link: ""
+  # CV J.3
+
+- title: "JAML: An Extensible Language Framework for Developing Aspect-Specific Languages"
+  authors: Cristina V. Lopes, T. Ngo
+  booktitle: "ISR Technical Report, UC Irvine"
+  year: 2005
+  domain_id: systems
+  type: Technical Report
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV TR.3 (no DOI found; details from CV)
+
+# ---------------- 2004 ----------------
+- title: "AOP: A Historical Perspective (What’s in a Name?)"
+  authors: Cristina V. Lopes
+  booktitle: "Aspect-Oriented Software Development, Addison-Wesley. ISBN 0321219767"
+  year: 2004
+  domain_id: systems
+  type: Book Chapter
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV BC.1 (no DOI; venue confirmed via web search)
+
+- title: "Location-Aware Web System"
+  authors: A. Haghighat, Cristina V. Lopes, T. Givargis, A. Mandal
+  venue: "OOPSLA Workshop"
+  booktitle: "Workshop on Building Software for Pervasive Computing at OOPSLA'04"
+  year: 2004
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.17 (no DOI found; details from CV)
+
+- title: "A Framework for Modeling Sensor Networks"
+  authors: R. Jurdak, Cristina V. Lopes, P. Baldi
+  venue: "OOPSLA Workshop"
+  booktitle: "Workshop on Building Software for Pervasive Computing at OOPSLA'04"
+  year: 2004
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.16 (no DOI found; details from CV)
+
+- title: "An acoustic identification scheme for location systems"
+  authors: R. Jurdak, Cristina V. Lopes, P. Baldi
+  venue: "ICPS"
+  booktitle: "The IEEE/ACS International Conference onPervasive Services, 2004. ICPS 2004. Proceedings., pp. 61–70"
+  year: 2004
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/perser.2004.1356767"
+  code_link: ""
+  # CV C.15
+
+- title: "A survey, classification and comparative analysis of medium access control protocols for ad hoc networks"
+  authors: Raja Jurdak, Cristina V. Lopes, Pierre Baldi
+  venue: "IEEE COMST"
+  booktitle: "IEEE Communications Surveys & Tutorials, 6(1), pp. 2–16"
+  year: 2004
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/comst.2004.5342231"
+  code_link: ""
+  # CV J.2
+
+- title: "The Aspect Oriented Markup Language and its Support of Aspect Plugins"
+  authors: Cristina V. Lopes, T. Ngo
+  booktitle: "Technical Report UCI-ISR-04-8, Institute for Software Research, UC Irvine"
+  year: 2004
+  domain_id: systems
+  type: Technical Report
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV TR.2 (no DOI found; details from CV)
+
+# ---------------- 2003 ----------------
+- title: "A 40 bps speech coding scheme"
+  authors: Cristina V. Lopes, A. Chadha
+  venue: "GLOBECOM"
+  booktitle: "GLOBECOM '03. IEEE Global Telecommunications Conference (IEEE Cat. No.03CH37489), pp. 2223–2226"
+  year: 2003
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/glocom.2003.1258630"
+  code_link: ""
+  # CV C.14
+
+- title: "Beyond AOP: Toward Naturalistic Programming"
+  authors: Cristina V. Lopes, Paul Dourish, David H. Lorenz, Karl Lieberherr
+  venue: "Onward!"
+  booktitle: "ACM SIGPLAN Notices, 38(12), pp. 34–43"
+  year: 2003
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/966051.966058"
+  code_link: ""
+  # CV C.13
+
+- title: "Acoustic modems for ubiquitous computing"
+  authors: Cristina V. Lopes, P.M.Q. Aguiar
+  venue: "IEEE Pervasive Computing"
+  booktitle: "IEEE Pervasive Computing, 2(3), pp. 62–71"
+  year: 2003
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/mprv.2003.1228528"
+  code_link: ""
+  # CV M.1
+
+# ---------------- 2002 ----------------
+- title: "Aerial communications using piano, clarinet, and bells"
+  authors: N. Domingues, J. Lacerda, P.M.Q. Aguiar, Cristina V. Lopes
+  venue: "MMSP"
+  booktitle: "2002 IEEE Workshop on Multimedia Signal Processing., pp. 460–463"
+  year: 2002
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/mmsp.2002.1203345"
+  code_link: ""
+  # CV C.12
+
+- title: "Making Sense of Sensing Systems: Five Questions for Designers and Researchers"
+  authors: Victoria Bellotti, Maribeth Back, K. Edwards, Rebecca E. Grinter, Austin Henderson, Cristina V. Lopes
+  venue: "CHI"
+  booktitle: "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, pp. 415–422"
+  year: 2002
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/503376.503450"
+  code_link: ""
+  # CV C.11
+
+# ---------------- 2001 ----------------
+- title: "Aerial acoustic communications"
+  authors: Cristina V. Lopes, P.M.Q. Aguiar
+  venue: "WASPAA"
+  booktitle: "Proceedings of the 2001 IEEE Workshop on the Applications of Signal Processing to Audio and Acoustics (Cat. No.01TH8575), pp. 219–222"
+  year: 2001
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/aspaa.2001.969582"
+  code_link: ""
+  # CV C.10
+
+# ---------------- 2000 ----------------
+- title: "Workshop on Aspects and Dimensions of Concern: Requirements on, and Challenge Problems for, Advanced Separation of Concerns"
+  authors: Peri Tarr, Maja D’Hondt, Lodewijk Bergmans, Cristina V. Lopes
+  venue: "ECOOP Workshop"
+  booktitle: "Lecture Notes in Computer Science, pp. 203–240"
+  year: 2000
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/3-540-44555-2_16"
+  code_link: ""
+  # CV C.9
+
+- title: "A study on exception detection and handling using aspect-oriented programming"
+  authors: M. Lippert, Cristina V. Lopes
+  venue: "ICSE"
+  booktitle: "Proceedings of the 2000 International Conference on Software Engineering. ICSE 2000 the New Millennium, pp. 418–427"
+  year: 2000
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/icse.2000.870432"
+  code_link: ""
+  # CV C.8
+
+# ---------------- 1998 ----------------
+- title: "Recent Developments in AspectJ™"
+  authors: Cristina V. Lopes, Gregor Kiczales
+  venue: "ECOOP Workshop"
+  booktitle: "Lecture Notes in Computer Science, pp. 398–401"
+  year: 1998
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/3-540-49255-0_119"
+  code_link: ""
+  # CV C.7
+
+# ---------------- 1997 ----------------
+- title: "Aspect-oriented programming"
+  authors: Gregor Kiczales, John Lamping, Anurag Mendhekar, Chris Maeda, Cristina V. Lopes, Jean-Marc Loingtier, John Irwin
+  venue: "ECOOP"
+  booktitle: "Lecture Notes in Computer Science, pp. 220–242"
+  year: 1997
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/bfb0053381"
+  code_link: ""
+  # CV C.6
+
+- title: "Open implementation design guidelines"
+  authors: Gregor Kiczales, John Lamping, Cristina V. Lopes, Chris Maeda, Anurag Mendhekar, Gail Murphy
+  venue: "ICSE"
+  booktitle: "Proceedings of the 19th international conference on Software engineering  - ICSE '97, pp. 481–490"
+  year: 1997
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1145/253228.253431"
+  code_link: ""
+  # CV C.5
+
+# ---------------- 1996 ----------------
+- title: "Adaptive parameter passing"
+  authors: Cristina V. Lopes
+  booktitle: "Lecture Notes in Computer Science, pp. 118–136"
+  year: 1996
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/3-540-60954-7_47"
+  code_link: ""
+  # CV C.4
+
+- title: "AP/S++: Case-study of a MOP for purposes of software evolution"
+  authors: Cristina V. Lopes, K. Lieberherr
+  venue: "Reflection"
+  booktitle: "Proceedings of Reflection'96, San Francisco, California"
+  year: 1996
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV C.3 (no DOI; venue confirmed via web search)
+
+# ---------------- 1995 ----------------
+- title: "Graph-based optimizations for parameter passing in remote invocations"
+  authors: Cristina V. Lopes
+  booktitle: "Proceedings of International Workshop on Object Orientation in Operating Systems, pp. 179–182"
+  year: 1995
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1109/iwoos.1995.470558"
+  code_link: ""
+  # CV C.2
+
+- title: "Separation of Concerns"
+  authors: W. Hürsch, Cristina V. Lopes
+  booktitle: "Technical Report NU-CCS-95-03, Northeastern University"
+  year: 1995
+  domain_id: systems
+  type: Technical Report
+  pdf: ""
+  url: ""
+  doi: ""
+  code_link: ""
+  # CV TR.1 (no DOI found; details from CV)
+
+# ---------------- 1994 ----------------
+- title: "Abstracting process-to-function relations in concurrent object-oriented applications"
+  authors: Cristina V. Lopes, Karl J. Lieberherr
+  venue: "ECOOP"
+  booktitle: "Lecture Notes in Computer Science, pp. 81–99"
+  year: 1994
+  domain_id: systems
+  type: Conference
+  pdf: ""
+  url: ""
+  doi: "https://doi.org/10.1007/bfb0052177"
+  code_link: ""
+  # CV C.1
+
+# ---------------- 1993 ----------------
+- title: "Distribution and Persistence in the IK Platform: Overview and Evaluation"
+  authors: Pedro Sousa, Manuel Sequeira, André Zúquete, Paulo Ferreira, Cristina V. Lopes, José Pereira, Paulo Guedes, José Alves Marques
+  venue: "Computing Systems"
+  booktitle: "Computing Systems (USENIX), 6(4), pp. 391–424"
+  year: 1993
+  domain_id: systems
+  type: Journal
+  pdf: ""
+  url: "https://www.usenix.org/legacy/publications/compsystems/1993/fall.html"
+  doi: ""
+  code_link: ""
+  # CV J.1 (no DOI; venue confirmed via web search)

@@ -1,17 +1,306 @@
-- name: This could be You!!
-  photo: dummy_male_dp.png
-  current_position: ...
-  current_organization: ...
-  email: ...
-  homepage: "#"
-  number_educ: 1
-  education1: ... 
+# Alumni, newest graduates first.
+# degree:       phd | ms   (controls which list they appear in)
+# position:     current job title   (leave empty if unknown)
+# organization: current company / institution
+# start / end:  years in the lab
+# photo:        file in images/group-members/alumni/ (leave empty to show initials)
+# linkedin:     clicking the photo/name opens this (LinkedIn, or another profile like Google Scholar). Leave empty for no link.
 
-- name: This could be You!!
-  photo: dummy_female_dp.png
-  current_position: ...
-  current_organization: ...
-  email: ...
-  homepage: "#"
-  number_educ: 1
-  education1: ...
+# ---------------- PhD ----------------
+- name: Vanessa Klotzman
+  degree: phd
+  photo: vanessa-klotzman.jpg
+  position: AI/ML Engineer
+  organization: Clarvos
+  start: 2020
+  end: 2025
+  linkedin: https://www.linkedin.com/in/vanesailanaaaa/
+
+- name: Farima Farahani
+  degree: phd
+  photo: farima-farahani.jpg
+  position: Applied Scientist II
+  organization: AWS
+  start: 2017
+  end: 2022
+  linkedin: https://www.linkedin.com/in/farimafarahani/
+
+- name: Maruf Zaber
+  degree: phd
+  photo: maruf-zaber.jpg
+  position: Senior Software Engineer
+  organization: Google
+  start: 2017
+  end: 2022
+  linkedin: https://www.linkedin.com/in/marufzaber/
+
+- name: Rohan Achar
+  degree: phd
+  photo: rohan-achar.jpg
+  position: Software Engineer
+  organization: Amazon
+  start: 2014
+  end: 2020
+  linkedin: https://www.linkedin.com/in/rohan-achar/
+
+- name: Di Yang
+  degree: phd
+  photo: di-yang.jpg
+  position: Software Engineer
+  organization: Microsoft
+  start: 2014
+  end: 2019
+  linkedin: https://www.linkedin.com/in/di-yang-uci/
+
+- name: Wen Shen
+  degree: phd
+  photo: wen-shen.jpg
+  position:
+  organization:
+  start: 2014
+  end: 2019
+  linkedin: https://scholar.google.com/citations?user=kSveYFUAAAAJ
+
+- name: Eugenia Gabrielova
+  degree: phd
+  photo: eugenia-gabrielova.jpg
+  position:
+  organization:
+  start: 2011
+  end: 2018
+  linkedin: https://www.linkedin.com/in/egabrielova/
+
+- name: Vaibhav Saini
+  degree: phd
+  photo: vaibhav-saini.jpg
+  position: Director of Engineering
+  organization: Tekion Corp
+  start: 2012
+  end: 2018
+  linkedin: https://www.linkedin.com/in/sainivaibhav/
+
+- name: Arthur Valadares
+  degree: phd
+  photo: arthur-valadares.jpg
+  position: Sr. Distinguished Architect, Data & AI Integration
+  organization: Edwards Lifesciences
+  start: 2011
+  end: 2016
+  linkedin: https://www.linkedin.com/in/arthurvaladares/
+
+- name: Hitesh Sajnani
+  degree: phd
+  photo: hitesh-sajnani.jpg
+  position: Director of Engineering
+  organization: The Trade Desk
+  start: 2010
+  end: 2016
+  linkedin: https://www.linkedin.com/in/hiteshsajnani/
+
+- name: Thomas Debeauvais
+  degree: phd
+  photo: thomas-debeauvais.jpg
+  position: Data Scientist
+  organization: Twitch
+  start: 2011
+  end: 2016
+  linkedin: https://www.linkedin.com/in/thomas-d-497430b0/
+
+- name: Maryam Khademi
+  degree: phd
+  photo: maryam-khademi.jpg
+  position: AI Research Engineer
+  organization: Google
+  start: 2012
+  end: 2015
+  linkedin: https://www.linkedin.com/in/maryamkhademi/
+
+- name: Joel Ossher
+  degree: phd
+  photo: joel-ossher.jpg
+  position: Spatial Data Infrastructure for 3D Maps
+  organization: Meta Reality Labs
+  start: 2007
+  end: 2013
+  linkedin: https://www.linkedin.com/in/ossher/
+
+- name: Sara Javanmardi
+  degree: phd
+  photo: sara-javanmardi.jpg
+  position: Principal Engineer
+  organization: Google
+  start: 2006
+  end: 2011
+  linkedin: https://www.linkedin.com/in/sarajavanmardi/
+
+- name: Yasser Ganjisaffar
+  degree: phd
+  photo: yasser-ganjisaffar.jpg
+  position: SVP of Engineering
+  organization: Forward
+  start: 2007
+  end: 2011
+  linkedin: https://www.linkedin.com/in/ganjisaffar/
+
+- name: Sushil Bajracharya
+  degree: phd
+  photo: sushil-bajracharya.jpg
+  position: Member of Technical Staff
+  organization: Amazon
+  start: 2004
+  end: 2010
+  linkedin: https://www.linkedin.com/in/bajracharya/
+
+- name: Raja Jurdak
+  degree: phd
+  photo: raja-jurdak.jpg
+  position: Professor of Distributed Systems
+  organization: Queensland University of Technology
+  start: 2001
+  end: 2005
+  linkedin: https://www.linkedin.com/in/rjurdak/
+
+# ---------------- Master's ----------------
+- name: Kareem Elaasar
+  degree: ms
+  photo: kareem-elaasar.jpg
+  position: AI/ML Software Engineer
+  organization: General Atomics Aeronautical Systems
+  start: 2024
+  end: 2026
+  linkedin: https://www.linkedin.com/in/kareemelaasar/
+
+- name: Paridhi Sirohi
+  degree: ms
+  photo: paridhi-sirohi.jpg
+  position: Software Engineer
+  organization: DoorDash
+  start: 2021
+  end: 2022
+  linkedin: https://www.linkedin.com/in/paridhi-sirohi/
+
+- name: Aishwariya Rao
+  degree: ms
+  photo: aishwariya-rao.jpg
+  position: Senior Software Engineer
+  organization: Oracle
+  start: 2020
+  end: 2021
+  linkedin: https://www.linkedin.com/in/aishwariya-rao/
+
+- name: Shrijit Venkatramana
+  degree: ms
+  photo: shrijit-venkatramana.jpg
+  position: Founder
+  organization: Hexmos
+  start: 2020
+  end: 2021
+  linkedin: https://www.linkedin.com/in/shrijith-venkatramana-32741b2b0/
+
+- name: Saumitra Kadge
+  degree: ms
+  photo:
+  position:
+  organization:
+  start: 2020
+  end: 2021
+  linkedin:
+
+- name: Xiaochen Yu
+  degree: ms
+  photo:
+  position:
+  organization:
+  start: 2020
+  end: 2021
+  linkedin:
+
+- name: Anupriya Prasad
+  degree: ms
+  photo:
+  position: Software Engineer
+  organization: Adobe
+  start: 2020
+  end: 2020
+  linkedin: https://www.linkedin.com/in/anupriyaprasad/
+
+- name: Pritha Dawn
+  degree: ms
+  photo:
+  position: Software Engineer
+  organization: Microsoft
+  start: 2019
+  end: 2020
+  linkedin: https://www.linkedin.com/in/pritha-dawn/
+
+- name: Andrea D'Souza
+  degree: ms
+  photo:
+  position:
+  organization:
+  start: 2015
+  end: 2016
+  linkedin: https://www.linkedin.com/in/andrearenikadsouza/
+
+- name: Rezvan Ghaderi
+  degree: ms
+  photo:
+  position:
+  organization:
+  start: 2014
+  end: 2015
+  linkedin:
+
+- name: Pramit Choudhary
+  degree: ms
+  photo: pramit-choudhary.jpg
+  position: Founder
+  organization: Oid Labs
+  start: 2012
+  end: 2013
+  linkedin: https://www.linkedin.com/in/pramitc/
+
+- name: Praneet Mhatre
+  degree: ms
+  photo: praneet-mhatre.jpg
+  position: Co-founder & CTO
+  organization: Healthcare AI startup
+  start: 2011
+  end: 2012
+  linkedin: https://www.linkedin.com/in/praneetmhatre/
+
+- name: Amy Henckel
+  degree: ms
+  photo: amy-henckel.jpg
+  position: Founder & CEO
+  organization: Mythos Media
+  start: 2008
+  end: 2009
+  linkedin: https://www.linkedin.com/in/amyhenckel/
+
+- name: Jae Lee
+  degree: ms
+  photo:
+  position:
+  organization:
+  start: 2007
+  end: 2008
+  linkedin:
+
+- name: Amir Haghighat
+  degree: ms
+  photo: amir-haghighat.jpg
+  position: Co-founder
+  organization: Baseten
+  start: 2005
+  end: 2006
+  linkedin: https://www.linkedin.com/in/amirhaghighat/
+
+- name: Trung Ngo
+  degree: ms
+  photo:
+  position: CEO
+  organization: AgilityIO Vietnam
+  start: 2005
+  end: 2006
+  linkedin: https://www.linkedin.com/in/trung-ngo-959b135/

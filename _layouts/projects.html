@@ -1,22 +1,47 @@
 ---
 layout: default
 ---
-<article class="post" style="margin-top: 10vh">
-  <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}"><b>{{ page.date | date: "%b %-d, %Y" }}</b></time>
-      <br>{% if page.author %}<span><span>{{ page.author }}</span></span>{% endif %}
+{% comment %}
+  One project page. Front matter is documented in README.md ("Add/Update Projects").
+{% endcomment %}
+<article id="textid" class="col-sm-12 project">
+  <a class="project-back" href="{{ site.baseurl }}/projects/">&larr; All projects</a>
+
+  <header class="project-header">
+    <h1 class="project-title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="project-subtitle">{{ page.subtitle }}</p>{% endif %}
+    <p class="project-meta">
+      {% if page.years %}<span>{{ page.years }}</span>{% endif %}
+      {% for tag in page.tags %}<span class="project-tag">{{ tag }}</span>{% endfor %}
     </p>
+    {% if page.award %}<p class="project-award">{{ page.award }}</p>{% endif %}
+    {% if page.team %}<p class="project-people"><span class="project-label">Team</span> {{ page.team }}</p>{% endif %}
+    {% if page.collaborators %}<p class="project-people"><span class="project-label">With</span> {{ page.collaborators }}</p>{% endif %}
+    {% if page.links %}
+    <div class="project-links">
+      {% for l in page.links %}
+      <a class="project-link" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>
+      {% endfor %}
+    </div>
+    {% endif %}
   </header>
 
-  <div class="col-md-12">
-    <img class="img-responsive" src="{{page.cover-img}}">
-  </div>
-
-
-  <div class="post-content">
+  <div class="project-content">
     {{ content }}
   </div>
 
+  {% if page.papers %}
+  <section class="project-papers">
+    <h2>Publications</h2>
+    <ul>
+      {% for p in page.papers %}
+      {% assign link = p.doi | default: p.url %}
+      <li>
+        <span class="project-paper-title">{% if link %}<a href="{{ link }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+        {% if p.venue %}<span class="project-paper-venue">{{ p.venue }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 </article>

@@ -1,8 +1,32 @@
-- name: John Doe
-  photo: JohnDoe.jpg
-  current_position: Masters Student
-  current_organization: University of California, Irvine
-  email: dummy@example.com
-  homepage: https://dumyan.github.io/
-  number_educ: 1
-  education1: University of California, Irvine (UCI)
+# Current students (sorted by start year, then name).
+# photo:    file in images/group-members/students/ (leave empty to show initials)
+# homepage: personal website; clicking the photo/name opens it. Leave empty for no link.
+- name: Md Rakib Hossain
+  photo: rakib-hossain.jpg
+  role: PhD Student
+  start: 2021
+  homepage: https://mrhmisu.github.io/
+
+- name: Ella Dodor
+  photo: ella-dodor.jpg
+  role: PhD Student
+  start: 2021
+  homepage:
+
+- name: Samyak Jhaveri
+  photo: samyak-jhaveri.jpg
+  role: PhD Student
+  start: 2021
+  homepage:
+
+- name: Iris Ma
+  photo: iris-ma.jpg
+  role: PhD Student
+  start: 2022
+  homepage:
+
+- name: Yuangang (Ken) Li
+  photo: yuangang-li.jpg
+  role: PhD Student
+  start: 2025
+  homepage: https://yuangang.me/

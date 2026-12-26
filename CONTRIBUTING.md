@@ -80,7 +80,7 @@ To add a publication, it requires to append the following entry at **the top** o
 
 * ### Add News
 
-The home page lists every entry of **[news.yml](/_data/news.yml)**. Add new ones at **the top**, one short line each.
+The home page shows the first five entries of **[news.yml](/_data/news.yml)** and folds the rest under "More". Add new ones at **the top**, one short line each.
 
 ```yaml
 - date: Dec 2026

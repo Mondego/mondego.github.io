@@ -4,6 +4,7 @@ title: SourcererCC
 subtitle: Scaling Type-3 Clone Detection to Large Software Repositories
 order: 1
 years: 2014–2016
+image: /images/projects/sourcerercc/card.png
 tags: [Code Clones, Tool]
 summary: >-
   A token-based clone detector that finds Type-1, Type-2 and Type-3 clones and

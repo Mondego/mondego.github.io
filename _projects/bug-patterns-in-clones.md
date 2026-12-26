@@ -4,6 +4,7 @@ title: Bug Patterns in Java Code Clones
 subtitle: An Empirical Analysis
 order: 6
 years: 2014
+image: /images/projects/bug-patterns-in-clones/card.png
 tags: [Code Clones, Empirical Study]
 summary: >-
   A study of 31 open-source Java projects (1.7 MSLOC) which found that cloned code has 3.7

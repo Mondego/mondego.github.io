@@ -6,7 +6,7 @@ sitemap: false
 permalink: /grants/
 ---
 
-<h1 style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 32px;">Grants</h1>
+<h1 style="font-size: 32px;">Grants</h1>
 
 {::nomarkdown}
 <p class="grants-intro">We gratefully acknowledge the agencies that have supported the research of the Mondego group.</p>
@@ -76,28 +76,27 @@ permalink: /grants/
 
 <style>
 .grants-intro { margin: 8px 0 24px; }
-.grants-subheading { font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 24px; margin: 8px 0 8px; }
+.grants-subheading { font-size: 24px; margin: 8px 0 8px; }
 .grant-list { list-style: none; padding: 0; margin: 0 0 40px; }
 .grant {
   display: flex;
   gap: 24px;
   padding: 16px 0;
-  border-bottom: 1px solid #DCD5C8;
-  font-family: 'Roboto', sans-serif;
+  border-bottom: 1px solid #E2E2E2;
 }
-.grant-years { flex: 0 0 96px; font-weight: 500; color: #5E5A54; font-variant-numeric: tabular-nums; }
+.grant-years { flex: 0 0 96px; font-weight: 500; color: #5C5C5C; font-variant-numeric: tabular-nums; }
 .grant-logo { flex: 0 0 64px; height: 48px; display: flex; align-items: center; justify-content: center; }
 #textid .grant-logo img { max-width: 64px; max-height: 48px; width: auto; height: auto; margin: 0; border-radius: 4px; object-fit: contain; }
 .grant-badge {
   display: flex; align-items: center; justify-content: center;
   width: 40px; height: 40px; border-radius: 50%;
-  background: #F2EDE3; border: 1px solid #DCD5C8;
-  color: #5E5A54; font-weight: 500; font-size: 18px;
+  background: #F6F6F6; border: 1px solid #E2E2E2;
+  color: #5C5C5C; font-weight: 500; font-size: 18px;
 }
 .grant-body { flex: 1; min-width: 0; }
 .grant-title { font-weight: 500; font-size: 16px; margin-bottom: 4px; }
-.grant-meta, .grant-people { font-size: 14px; color: #5E5A54; }
-.sponsors-section { margin: 0 0 48px; padding-top: 32px; border-top: 1px solid #DCD5C8; }
+.grant-meta, .grant-people { font-size: 14px; color: #5C5C5C; }
+.sponsors-section { margin: 0 0 48px; padding-top: 32px; border-top: 1px solid #E2E2E2; }
 .sponsor-logos {
   display: flex;
   flex-wrap: wrap;

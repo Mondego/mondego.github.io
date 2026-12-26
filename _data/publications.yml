@@ -14,6 +14,19 @@
 #   award:     optional, e.g. "Distinguished Paper Award"
 #   pdf / code_link: optional ("" to hide); shown as [pdf] / [code] after the year
 
+# ---------------- 2027 ----------------
+- title: "The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning"
+  authors: Cristina V. Lopes, Yuangang Li, Justin Tian Jin Chen, Alberto Krone-Martins, Iris Ma, Md Rakib Hossain Misu
+  venue: "ICLR"
+  booktitle: "The Fifteenth International Conference on Learning Representations"
+  year: 2027
+  domain_id: neurosymbolic
+  type: Conference
+  pdf: ""
+  url: "https://arxiv.org/abs/2609.32927"
+  doi: ""
+  code_link: "https://github.com/Mondego/strat"
+
 # ---------------- 2026 ----------------
 - title: "How Much Do Modern Embeddings Reveal? Inversion Attacks on Commercial Embedding Models"
   authors: Kareem Elaasar, Cristina V. Lopes
@@ -25,17 +38,6 @@
   pdf: ""
   url: ""
   doi: "https://doi.org/10.18653/2026.blackboxnlp-1.6"
-  code_link: ""
-
-- title: "The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning"
-  authors: Cristina V. Lopes, Yuangang Li, Justin Tian Jin Chen, Alberto Krone-Martins, Iris Ma, Md Rakib Hossain Misu
-  booktitle: "Under review. Preprint: arXiv:2609.32927"
-  year: 2026
-  domain_id: neurosymbolic
-  type: Under Review
-  pdf: ""
-  url: "https://arxiv.org/abs/2609.32927"
-  doi: ""
   code_link: ""
 
 - title: "Spec-Harness: Assessing and Guiding LLM-Synthesized Formal Specifications Beyond Verifiability"
@@ -118,7 +120,7 @@
   pdf: ""
   url: ""
   doi: "https://doi.org/10.1145/3649165.3690094"
-  code_link: ""
+  code_link: "https://github.com/irisma00/ragman-backend"
 
 - title: "Towards AI-Assisted Synthesis of Verified Dafny Methods"
   authors: Md Rakib Hossain Misu, Cristina V. Lopes, Iris Ma, James Noble

@@ -6,8 +6,6 @@ sitemap: false
 permalink: /awards/
 ---
 
-<h1 style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 32px;">Awards</h1>
-
 {::nomarkdown}
 <h2 class="awards-subheading">Paper Awards</h2>
 <ul class="award-list">
@@ -51,26 +49,25 @@ permalink: /awards/
 {:/nomarkdown}
 
 <style>
-.awards-subheading { font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 24px; margin: 24px 0 8px; }
+.awards-subheading { font-size: 24px; margin: 24px 0 8px; }
 .award-list { list-style: none; padding: 0; margin: 0 0 32px; }
 .award {
   display: flex;
   gap: 24px;
   padding: 14px 0;
-  border-bottom: 1px solid #DCD5C8;
-  font-family: 'Roboto', sans-serif;
+  border-bottom: 1px solid #E2E2E2;
 }
-.award-year { flex: 0 0 96px; font-weight: 500; color: #5E5A54; font-variant-numeric: tabular-nums; }
+.award-year { flex: 0 0 96px; font-weight: 500; color: #5C5C5C; font-variant-numeric: tabular-nums; }
 .award-body { flex: 1; min-width: 0; }
 .award-title { font-weight: 500; font-size: 16px; margin-bottom: 4px; }
 .award-icon { display: inline-flex; vertical-align: -3px; margin-right: 8px; color: #C9A227; }
 .award-venue {
   display: inline-block; margin-left: 6px; padding: 1px 8px;
-  border-radius: 10px; background: #F2EDE3; border: 1px solid #DCD5C8;
-  font-size: 12px; font-weight: 500; color: #5E5A54; vertical-align: middle;
+  border-radius: 10px; background: #F6F6F6; border: 1px solid #E2E2E2;
+  font-size: 12px; font-weight: 500; color: #5C5C5C; vertical-align: middle;
 }
 .award-paper { font-size: 15px; margin-bottom: 2px; }
-.award-meta { font-size: 14px; color: #5E5A54; }
+.award-meta { font-size: 14px; color: #5C5C5C; }
 @media (max-width: 600px) {
   .award { flex-direction: column; gap: 4px; }
   .award-year { flex: none; }

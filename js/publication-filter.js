@@ -9,6 +9,8 @@ $(document).ready(function () {
     for (let i = 0; i < NUM_RECENT_YEARS; i++) {
         recent_years.push(present - i);
     }
+    // a paper accepted for next year gets its own button too
+    if ($('.papers.' + (present + 1)).length > 0) recent_years.unshift(present + 1);
 
     // add year filter buttons dynamically
     $('#filterByYear').append('<button type="button" class="btn  filterBtn selected" id="all">All</button>');

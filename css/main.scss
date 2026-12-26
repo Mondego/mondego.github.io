@@ -86,6 +86,10 @@ firstp {
   margin-bottom: 24px;
 }
 
+/* photo and text start where the page title starts */
+#gridid .row > .col-sm-4,
+#gridid .row > .col-sm-8 { padding-left: 15px; }
+
 
 /* Grid overrides */
 .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-5, .col-sm-6,
@@ -123,7 +127,6 @@ firstp {
   border-color: $theme-ink;
   border-radius: 2px;
   color: $theme-ink;
-  font-family: 'Roboto', sans-serif;
   font-weight: 500;
   font-size: 12px;
   text-transform: none;
@@ -143,36 +146,52 @@ firstp {
 }
 
 .filters {
-  text-align: center;
-  margin-bottom: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
 }
 
-.filters > p {
-  text-align: center
-}
+.filters > p { display: contents; }   /* Markdown wraps the topic buttons in a paragraph */
 
-.filterBtn {
-  border-width: 0px;
+.filters .filterBtn,
+.filters .filterBtn:hover {
+  margin: 0;
+  border: 1px solid $theme-rule;
 }
 
 .filterBtn:focus {
   outline: 0;
 }
 
-.filterBtn.selected {
-  border-bottom-width: 1px;
+.filters .filterBtn.selected {
+  border-color: $theme-ink;
   background-color: $theme-ink;
   color: $theme-bg;
 }
 
 
+/* Publications: title, filters and list share the left edge */
+#publications .row { margin-left: 0; margin-right: 0; }
+#publications_space { margin-top: 24px; }
+#publications_space .col-sm-12 { padding-left: 0; padding-right: 0; }
+#publications_space p { text-wrap: pretty; }
+
 /* Footer */
 
+#footer .col-sm-4 { padding-left: 16px; padding-right: 16px; }
+
 #footer.panel {
+  margin-bottom: 0;
+  border-width: 1px 0 0;
+  border-radius: 0;
+  box-shadow: none;
   border-color: $theme-footer-rule;
 }
 
 #footer .panel-footer {
+  border-width: 0;
+  border-radius: 0;
   background-color: $theme-footer-bg;
   color: $theme-footer-ink;
   border-top-color: $theme-footer-rule;
@@ -193,16 +212,12 @@ firstp {
 /* People page */
 
 .people-heading {
-  font-family: 'Roboto', sans-serif;
-  font-weight: 500;
   font-size: 32px;
   margin-top: 48px;
   margin-bottom: 8px;
 }
 
 .people-subheading {
-  font-family: 'Roboto', sans-serif;
-  font-weight: 500;
   font-size: 20px;
   color: $theme-muted;
   margin: 28px 0 4px;
@@ -225,7 +240,6 @@ firstp {
 
 .person {
   text-align: center;
-  font-family: 'Roboto', sans-serif;
 }
 
 .person-photo {
@@ -277,10 +291,6 @@ a.person-photo:focus-visible {
   color: $theme-ink;
 }
 
-.person-name a {
-  color: inherit;
-}
-
 .person-role {
   font-size: 13px;
   line-height: 1.4;
@@ -309,6 +319,10 @@ a.person-photo:focus-visible {
     height: 96px;
   }
 }
+
+.pi-title { margin: 20px 0 2px; color: #5C5C5C; }
+#gridid .pi-name { margin: 0 0 4px; }
+.pi-honors { margin: 0 0 12px; line-height: 1.5; }
 
 .pi-links {
   display: flex;
@@ -341,6 +355,8 @@ a.person-photo:focus-visible {
 /* Projects (list: _pages/projects.md, detail: _layouts/projects.html) */
 
 
+.project-section { font-size: 32px; margin-bottom: 12px; }
+
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
@@ -356,7 +372,6 @@ a.project-card {
   border: 1px solid $theme-rule;
   border-radius: 6px;
   color: $theme-ink;
-  font-family: 'Roboto', sans-serif;
   text-decoration: none;
   transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
 }
@@ -372,6 +387,16 @@ a.project-card:focus-visible {
 
 a.project-card:focus-visible { outline: 2px solid $theme-accent; outline-offset: 2px; }
 
+.project-card-image {
+  display: block;
+  width: calc(100% + 40px);
+  max-width: none;
+  height: auto;
+  margin: -20px -20px 16px;
+  border-bottom: 1px solid $theme-rule;
+  border-radius: 5px 5px 0 0;
+}
+
 .project-card-years {
   font-size: 13px;
   color: $theme-muted;
@@ -380,7 +405,6 @@ a.project-card:focus-visible { outline: 2px solid $theme-accent; outline-offset:
 
 .project-card-title {
   font-size: 20px;
-  font-weight: 500;
   margin: 6px 0 2px;
 }
 
@@ -418,13 +442,13 @@ a.project-card:focus-visible { outline: 2px solid $theme-accent; outline-offset:
 
 .project-tag--award { color: $theme-accent; border-color: $theme-accent; }
 
-.project { font-family: 'Roboto', sans-serif; max-width: 820px; margin-bottom: 48px; }
+/* one centered column, as wide as the home page */
+.project.col-sm-12 { float: none; max-width: 802px; margin: 0 auto 48px; }
 
 .project-back {
   display: inline-block;
   margin: 8px 0 16px;
   font-size: 14px;
-  color: $theme-muted;
 }
 
 .project-back:hover { color: $theme-accent; }
@@ -435,7 +459,7 @@ a.project-card:focus-visible { outline: 2px solid $theme-accent; outline-offset:
   border-bottom: 1px solid $theme-rule;
 }
 
-.project-title { font-size: 36px; font-weight: 500; margin: 0 0 4px; }
+.project-title { font-size: 36px; margin: 0 0 4px; }
 
 .project-subtitle { font-size: 18px; color: $theme-muted; margin: 0 0 12px; }
 
@@ -475,10 +499,13 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
 
 .project-content { font-size: 15px; line-height: 1.65; }
 
-.project-content h2,
-.project-papers h2 { font-size: 22px; font-weight: 500; margin: 32px 0 12px; }
+.project-content p,
+.project-content li { font-size: 17px; text-wrap: pretty; }
 
-.project-content h3 { font-size: 17px; font-weight: 500; margin: 24px 0 8px; }
+.project-content h2,
+.project-papers h2 { font-size: 22px; margin: 32px 0 12px; }
+
+.project-content h3 { font-size: 17px; margin: 24px 0 8px; }
 
 .project-content img {
   display: block;
@@ -516,7 +543,7 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
 
 .project-papers li { padding: 10px 0; border-bottom: 1px solid $theme-rule; font-size: 15px; }
 
-.project-paper-title { font-weight: 500; }
+.project-paper-title { display: block; font-weight: 500; text-wrap: pretty; }
 
 .project-paper-venue { display: block; font-size: 13px; color: $theme-muted; margin-top: 2px; }
 
@@ -529,17 +556,20 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
 
 /* Home page */
 
+#homeid.col-sm-8 {
+  width: auto;
+  max-width: 802px;   /* 770px of text, which the intro fills, and 16px padding on each side */
+}
+
 #homeid .home {
   text-align: left;
-  max-width: 680px;
+  text-wrap: pretty;   /* no short last line; balance would leave the right side empty */
   margin: 20px auto 0;
   font-size: 17px;
   line-height: 1.65;
 }
 
 .home-title {
-  font-family: 'Roboto', sans-serif;
-  font-weight: 500;
   font-size: 40px;
   margin: 0 0 24px;
 }
@@ -555,8 +585,6 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
 }
 
 .home-heading {
-  font-family: 'Roboto', sans-serif;
-  font-weight: 500;
   font-size: 20px;
   padding-bottom: 8px;
   border-bottom: 1px solid $theme-rule;
@@ -582,22 +610,54 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
   margin-left: 8px;
 }
 
-.home-more {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 24px;
+.home-news-heading { margin-top: 32px; }
+
+.home-news {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.home-more a::after {
-  content: " \2192";
+.home-news li {
+  display: flex;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+.home-news-date {
+  flex: 0 0 5em;
+  white-space: nowrap;
+  color: $theme-muted;
+  font-variant-numeric: tabular-nums;
+}
+
+.home-post { margin-bottom: 12px; }
+
+.home-post a { font-weight: 700; }
+
+.home-post p {
+  margin: 4px 0 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: $theme-muted;
+}
+
+@media (pointer: coarse) {
+  .home-news li { padding: 0; }
+  .home-news-date { padding-top: 8px; }
+  .home-news a { display: inline-block; padding: 8px 0; }
+  .home-post a + p { margin-top: 0; }
 }
 
 @media (max-width: 480px) {
+  #homeid .home { text-wrap: balance; }
   .home-title { font-size: 30px; }
   .home-list span { display: block; margin-left: 0; }
 }
 
 /* Top menu bar */
+
+.navbar-default { border-width: 0 0 1px; }
 
 .navbar-brand,
 .navbar-nav > li > a {
@@ -638,6 +698,33 @@ html body {
 
 .pi-bio p {
   margin-bottom: 14px;
+  text-wrap: pretty;
+}
+
+/* Touch screens: tap areas of at least 44px. Padding on inline links does not move the text. */
+@media (pointer: coarse) {
+  .navbar-toggle { width: 44px; height: 44px; margin-top: 3px; margin-bottom: 3px; }
+  .navbar-toggle .icon-bar { margin-left: auto; margin-right: auto; }
+  .navbar-default .navbar-nav > li > a { padding-top: 12px; padding-bottom: 12px; }
+  .filters .filterBtn { min-width: 44px; min-height: 44px; }
+  #pub-pager .pageBtn { min-width: 44px; height: 44px; }
+  .pub-full-list a { display: inline-block; min-width: 44px; padding: 12px 0; }
+  a.project-link { min-height: 44px; }
+  .pi-links { gap: 8px; }
+  .pi-links a { width: 44px; height: 44px; }
+  #gridid h4 a,
+  .person-name a,
+  .award-paper a,
+  .award-meta a,
+  .grant-title a,
+  .project-back,
+  .project-paper-title a,
+  .project-content td a,
+  a.pub-title,
+  a.pub-extra { padding-top: 14px; padding-bottom: 14px; }
+  .project-back { margin: -6px 0 2px; }
+  .project-content td a { display: inline-block; margin: -8px 0; }
+  .project-content li > a:first-child { display: inline-block; min-width: 44px; padding: 12px 0; }
 }
 
 /* ---------- Hidden notes for Crista (js/notes.js) ---------- */

@@ -4,6 +4,7 @@ title: Cloned and Non-cloned Java Methods
 subtitle: A Comparative Study of Code Quality
 order: 5
 years: 2016–2018
+image: /images/projects/clone-metrics/card.png
 tags: [Code Clones, Empirical Study]
 summary: >-
   A statistical comparison of 412,705 cloned and 616,604 non-cloned methods in 3,562 Java

@@ -6,22 +6,22 @@ $bootstrap-sass-asset-helper: false !default;
 
 //== Theme palette
 //
-//## Light "Quiet Luxury" palette, matching the CEO website's light mode.
+//## White page, black Times text, dark blue links.
 
-$theme-bg:            #FBF9F3 !default;
-$theme-surface:       #F2EDE3 !default;
-$theme-ink:           #262626 !default;
-$theme-muted:         #5E5A54 !default;
-$theme-rule:          #DCD5C8 !default;
-$theme-accent:        #7A5C30 !default;
-$theme-field:         #FFFEFA !default;
-$theme-field-rule:    #CFC7B8 !default;
+$theme-bg:            #FFFFFF !default;
+$theme-surface:       #F6F6F6 !default;
+$theme-ink:           #1A1A1A !default;
+$theme-muted:         #5C5C5C !default;
+$theme-rule:          #E2E2E2 !default;
+$theme-accent:        #1A3E7C !default;
+$theme-field:         #FFFFFF !default;
+$theme-field-rule:    #CFCFCF !default;
 
-$theme-footer-bg:     #262626 !default;
-$theme-footer-ink:    #FBF9F3 !default;
-$theme-footer-muted:  #C4BDB1 !default;
-$theme-footer-rule:   #45423D !default;
-$theme-footer-accent: #C8A96A !default;
+$theme-footer-bg:     #FFFFFF !default;
+$theme-footer-ink:    #1A1A1A !default;
+$theme-footer-muted:  #1A3E7C !default;
+$theme-footer-rule:   #E2E2E2 !default;
+$theme-footer-accent: #1A1A1A !default;
 
 
 //== Colors
@@ -56,7 +56,7 @@ $link-color:            $brand-primary !default;
 //** Link hover color set via `darken()` function.
 $link-hover-color:      $link-color !default;
 //** Link hover decoration.
-$link-hover-decoration: underline !default;
+$link-hover-decoration: none !default;
 
 
 //== Typography
@@ -64,10 +64,10 @@ $link-hover-decoration: underline !default;
 //## Font, line-height, and color for body text, headings, and more.
 
 $font-family-sans-serif:  "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif !default;
-$font-family-serif:       Georgia, "Times New Roman", Times, serif !default;
+$font-family-serif:       "Times New Roman", Times, "Liberation Serif", serif !default;
 //** Default monospace fonts for `<code>`, `<kbd>`, and `<pre>`.
 $font-family-monospace:   Menlo, Monaco, Consolas, "Courier New", monospace !default;
-$font-family-base:        $font-family-sans-serif !default;
+$font-family-base:        $font-family-serif !default;
 
 $font-size-base:          16px !default;
 $font-size-large:         ceil(($font-size-base * 1.25)) !default; // ~18px
@@ -87,7 +87,7 @@ $line-height-computed:    floor(($font-size-base * $line-height-base)) !default;
 
 //** By default, this inherits from the `<body>`.
 $headings-font-family:    inherit !default;
-$headings-font-weight:    400 !default;
+$headings-font-weight:    700 !default;
 $headings-line-height:    1.1 !default;
 $headings-color:          $theme-ink !default;
 

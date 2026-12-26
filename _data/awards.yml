@@ -10,12 +10,26 @@
 #     earlier, i.e. "Aspect-Oriented Programming" (ECOOP'97, CV C.6).
 #   - Paper DOIs match _data/publications.yml.
 #
+#   - CV-VideiraLopes-Mar26.pdf, "Awards and Honors" (checked 2026-12-26): adds AAIS Fellow (2026)
+#     and the Khoury College 40 at 40 Award (2023).
+#
 # Fields:
 #   category: honor (Cristina V. Lopes) | paper | competition
 #   year, title, who (people, for paper/competition), venue / org, note, url
 # Newest first within each category.
 
 # ---------------- Honors (Cristina V. Lopes) ----------------
+- category: honor
+  year: 2026
+  title: "AAIS Fellow"
+  org: "International Academy of Artificial Intelligence Sciences"
+
+- category: honor
+  year: 2023
+  title: "Khoury College 40 at 40 Award"
+  org: "Northeastern University"
+  note: "Recognition of notable staff and alumni for the college's 40th anniversary"
+
 - category: honor
   year: 2021
   title: "Chancellor's Professor"

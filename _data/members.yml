@@ -3,19 +3,19 @@
 # homepage: personal website (or LinkedIn if none); clicking the photo/name opens it. Leave empty for no link.
 - name: Md Rakib Hossain
   photo: rakib-hossain.jpg
-  role: PhD Student
+  role: PhD Candidate
   start: 2021
   homepage: https://mrhmisu.github.io/
 
 - name: Ella Dodor
   photo: ella-dodor.jpg
-  role: PhD Student
+  role: PhD Candidate
   start: 2021
   homepage: https://www.linkedin.com/in/elladodor/
 
 - name: Samyak Jhaveri
   photo: samyak-jhaveri.jpg
-  role: PhD Student
+  role: PhD Candidate
   start: 2021
   homepage: https://www.linkedin.com/in/samyak-jhaveri/
 

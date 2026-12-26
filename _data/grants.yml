@@ -231,11 +231,24 @@
   amount: "$34,225"
 
 # Industry support ("Other" in the CV; no project titles given)
+# Google: from Iris Ma, not in the CV; amount to be added.
+- title: "Google"
+  category: gift
+  logo: Google_2015.webp
+  start: 2025
+
 # Amazon AWS: listed under "Additional gifts" on the old group site
-#   (Downloads/mondego/index.html); not in the CV, so no year or amount.
+#   (Downloads/mondego/index.html); not in the CV. It was AWS credits, not money;
+#   2009-2010 is an estimate (both from Iris Ma). It fits the sources: between
+#   April 2009, when Amazon started giving them to researchers, and September 2012,
+#   when the group site already listed it
+#   (web.archive.org/web/20120925082138/http://mondego.ics.uci.edu/).
 - title: "Amazon Web Services"
   category: gift
   logo: aws.svg
+  start: 2009
+  end: 2010
+  amount: "AWS credits"
 
 - title: "Northrop Grumman"
   category: gift

@@ -1,0 +1,27 @@
+# Articles and posts by Crista on the home page, newest first.
+# quotes: one to three short sentences that give the main point, copied exactly from the post.
+- date: Dec 2026
+  title: It's Not Magic. It's Simulation of an Opaque Model.
+  url: https://tagide.com/blog/its-not-magic/
+  quotes:
+    - LLMs are novel, very powerful, and very weird, but they’re not magic.
+    - So, as powerful as opaque models can be, they are a lazy way out for the human species.
+
+- date: Nov 2026
+  title: How Did Models Get So Smart?
+  url: https://tagide.com/blog/llm/how-did-models-get-so-smart/
+  quotes:
+    - The data for pretraining gets all the attention, but post-training is where the action is.
+    - If the human-generated data for post-training did not exist, LLMs, as we know them today, would not exist.
+
+- date: Nov 2026
+  title: Formal Verification is Not the Silver Bullet
+  url: https://tagide.com/blog/research/formal-verification-is-not-the-silver-bullet/
+  quotes:
+    - At every attempt, the verifier checks that your code matches your spec. It cannot check that your spec matches what you meant.
+
+- date: Jun 2026
+  title: The Anatomy of a Learning Stall
+  url: https://tagide.com/blog/llm/the-anatomy-of-a-learning-stall/
+  quotes:
+    - What will happen when people don’t know what questions to ask because they never learned the insides of anything? It seems to me this is when the line between reality and hallucination completely disappears.

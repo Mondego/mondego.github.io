@@ -85,6 +85,29 @@ To add a publication, it requires to append the following entry at **the top** o
   code_link:
 ```
 
+* ### Add News
+
+The home page lists every entry of **[news.yml](/_data/news.yml)**. Add new ones at **the top**, one short line each.
+
+```yaml
+- date: Dec 2026
+  text: “The Geometry of Logic” accepted at ICLR 2027
+  url: /projects/strat/     # optional: a page on this site or a full link
+```
+
+* ### Add an Article or Post by Crista
+
+The home page shows every entry of **[crista_posts.yml](/_data/crista_posts.yml)**. Add new ones at **the top**.
+The quotes are her own words: copy them exactly from the post, without quotation marks.
+
+```yaml
+- date: Dec 2026
+  title: "Title of the post"
+  url: https://tagide.com/blog/...
+  quotes:                   # one to three short sentences with the main point
+    - An exact sentence from the post.
+```
+
 * ### Add/Update Projects
 
 Each project is one Markdown file in **[_projects](/_projects/)**. It gets its own page at `/projects/<file-name>/`
@@ -97,7 +120,9 @@ layout: projects                 # Mandatory
 title: SourcererCC               # Mandatory
 subtitle: Scaling Type-3 Clone Detection to Large Software Repositories
 order: 1                         # position on the Projects page (lowest first)
+# recent: true                   # add this line to list the project under Recent; without it, it is under Past
 years: 2014–2016
+image: /images/projects/sourcerercc/card.png   # preview on the card, 720x360 px (optional)
 tags: [Code Clones, Tool]
 award: OOPSLA 2017 Distinguished Paper Award   # optional
 summary: >-                      # one or two sentences, shown on the card
@@ -118,13 +143,3 @@ papers:                          # optional, listed at the bottom of the page
 Page content in Markdown ...
 ```
 
-* ### Add Photos
-
-To add a new photo, it requires to append the following entry in **[photos.yml](/_data/photos.yml)**.
-<br> However, to place the photo in  specific position, make the entry in exact serialization order.
-
-```yaml
-# serial no
-- title: photo description
-  image: photo_file_name.jpg
-```

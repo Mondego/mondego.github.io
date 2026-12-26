@@ -7,11 +7,11 @@ permalink: /publications/
 ---
 
 
-<h1 style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 32px;">Publications</h1>
+<h1 style="font-size: 32px;">Publications</h1>
 
-(To view complete publication list, please visit <a href="https://scholar.google.com/citations?hl=en&user=FaY_RgsAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Google Scholar</a> and <a href="https://dblp.org/pid/l/CristinaVideiraLopes.html" target="_blank">DBLP</a>)
+<p class="pub-full-list">Full list: <a href="https://scholar.google.com/citations?hl=en&user=FaY_RgsAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Google Scholar</a>, <a href="https://dblp.org/pid/l/CristinaVideiraLopes.html" target="_blank">DBLP</a></p>
 
-<div class="row" style="margin-bottom: 0">
+<div class="row">
 <div id="filterByYear" class="filters">
 <!-- year button will be added dynamically-->
 </div>
@@ -25,7 +25,6 @@ permalink: /publications/
 </div>
 </div>
 
-<br>
 <div id="publications_space">
 {% for publi in site.data.publications %}
 <div class="papers {{ publi.year }} {{ publi.domain_id }}">
@@ -51,24 +50,23 @@ permalink: /publications/
   justify-content: center;
   gap: 6px;
   padding: 16px 0 8px;
-  font-family: 'Roboto', sans-serif;
 }
 .pub-pager .pageBtn {
   min-width: 36px;
   height: 36px;
   padding: 0 10px;
-  border: 1px solid #DCD5C8;
+  border: 1px solid #E2E2E2;
   border-radius: 4px;
   background: transparent;
   color: inherit;
   font-size: 14px;
   cursor: pointer;
 }
-.pub-pager .pageBtn:hover:not([disabled]):not(.current) { background: #F1ECE3; }
-.pub-pager .pageBtn.current { background: #262626; border-color: #262626; color: #fff; cursor: default; }
+.pub-pager .pageBtn:hover:not([disabled]):not(.current) { background: #F6F6F6; }
+.pub-pager .pageBtn.current { background: #1A1A1A; border-color: #1A1A1A; color: #fff; cursor: default; }
 .pub-pager .pageBtn[disabled] { opacity: 0.4; cursor: default; }
-.pub-pager .pageGap { padding: 0 4px; color: #5E5A54; }
-.pub-pager .pageInfo { flex-basis: 100%; text-align: center; font-size: 13px; color: #5E5A54; margin-top: 4px; }
+.pub-pager .pageGap { padding: 0 4px; color: #5C5C5C; }
+.pub-pager .pageInfo { flex-basis: 100%; text-align: center; font-size: 13px; color: #5C5C5C; margin-top: 4px; }
 
 .container {
   height: 200px;
@@ -86,28 +84,25 @@ permalink: /publications/
 
 .pub-venue {
   display: inline-block;
-  padding: 1px 7px;
+  padding: 0 7px;
   margin-right: 4px;
+  border: 1px solid #B9CFEC;
   border-radius: 3px;
-  background-color: #196CA3;
-  color: #fff;
+  background-color: #E8F0FB;
+  color: #1D4F91;
   font-size: 12px;
-  font-weight: 500;
   line-height: 18px;
   vertical-align: 1px;
   white-space: nowrap;
 }
 
-.pub-venue.pub-book { background-color: #C32B72; }
-.pub-venue.pub-chapter { background-color: #E0A526; }
-.pub-venue.pub-review { background-color: #6A4C93; }
-.pub-venue.pub-arxiv { background-color: #2E8B57; }
-.pub-venue.pub-report { background-color: #5E6B78; }
+.pub-venue.pub-book { background-color: #FBE9F1; border-color: #EDBFD3; color: #A01E5A; }
+.pub-venue.pub-chapter { background-color: #FCF1DC; border-color: #EBD3A0; color: #805200; }
+.pub-venue.pub-review { background-color: #F1EBFA; border-color: #D3C3EA; color: #5F3D94; }
+.pub-venue.pub-arxiv { background-color: #E6F4EC; border-color: #B5DAC5; color: #1F6B43; }
+.pub-venue.pub-report { background-color: #EDF0F3; border-color: #C9D1D8; color: #47545F; }
 
-a.pub-title, a.pub-title:visited { color: inherit; }
-a.pub-title:hover { color: #196CA3; text-decoration: underline; }
-a.pub-extra, a.pub-extra:visited { color: inherit; font-weight: bold; }
-a.pub-extra:hover { color: #196CA3; text-decoration: underline; }
+a.pub-extra { font-weight: bold; }
 
 .pub-award {
   color: #B3261E;

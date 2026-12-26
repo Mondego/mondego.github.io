@@ -6,13 +6,14 @@ sitemap: false
 permalink: /members/
 ---
 
-<h2 style="font-family: 'Roboto', sans-serif; font-weight: 500; font-size: 32px;">Principal Investigator</h2>
+<h2 style="font-size: 32px;">Principal Investigator</h2>
 <br>
 <div class="row">
   <div class="col-sm-4 clearfix">
   <a href="https://ics.uci.edu/~lopes/" target="_blank" rel="noopener"><img src="https://ics.uci.edu/~lopes/pics/Lopes3-square-2.jpg" class="img-responsive" width="80%" style="float: center" alt="Cristina Videira Lopes" /></a>
-  <br>
-  <h4><a href="https://ics.uci.edu/~lopes/" target="_blank">Cristina Videira Lopes</a></h4>
+  <p class="pi-title">Chancellor's Professor</p>
+  <h4 class="pi-name"><a href="https://ics.uci.edu/~lopes/" target="_blank">Cristina Videira Lopes</a></h4>
+  <p class="pi-honors">IEEE Fellow<br>AAIS Fellow<br>ACM Distinguished Scientist</p>
   <div class="pi-links" markdown="0">
 <a href="https://scholar.google.com/citations?hl=en&user=FaY_RgsAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
 <a href="https://dblp.org/pid/l/CristinaVideiraLopes.html" target="_blank" rel="noopener" title="DBLP" aria-label="DBLP"><i class="ai ai-dblp"></i></a>
@@ -23,8 +24,10 @@ permalink: /members/
 
   </div>
 <div class="col-sm-8 pi-bio" markdown="0">
-<p>Cristina (Crista) Lopes is a Professor of Informatics in the School of Information and Computer Sciences at the University of California, Irvine, and Director of the Institute for Software Research at UC Irvine. Her research focuses on software engineering and programming languages for large-scale data and systems. Early in her career, she was a founding member of the team at Xerox PARC that developed Aspect-Oriented Programming. Along with her research program, she is also a prolific software developer. Her open source contributions include being one of the core developers of OpenSimulator, a virtual world server. She is also a founder and consultant of Encitra, a company specializing in online virtual reality for early-stage sustainable urban redevelopment projects. Her book “Exercises in Programming Style” has gained rave reviews. ACM Computing Surveys chose this volume in their list of “Notable Books” in 2014.</p>
-<p>She has a Ph.D. from Northeastern University, and MS and BS degrees from Instituto Superior Tecnico in Portugal. She is the recipient of several awards, including a prestigious CAREER Award and a Pizzigati Prize for Software in the Public Interest.</p>
+<p>Cristina (Crista) Lopes is a Chancellor’s Professor of Software Engineering in the School of Information and Computer Sciences at the University of California, Irvine. Her research covers software engineering, programming languages and large-scale software data. Her recent work studies large language models: what they memorize, how they reason, and how they can improve software.</p>
+<p>Early in her career, she was a founding member of the team at Xerox PARC that developed Aspect-Oriented Programming. The original paper received the AITO Test of Time Award in 2017. She is also a prolific software developer. She is a core developer of OpenSimulator, a virtual world server, and designed its Hypergrid, which connects separate virtual worlds. That work earned her the Pizzigati Prize for Software in the Public Interest. Her book “Exercises in Programming Style”, now in its second edition, was on ACM Computing Reviews’ list of notable books of 2014.</p>
+<p>At UC Irvine, she led the creation of the Master of Software Engineering program and directed it from 2018 to 2024. She also directed the Institute for Software Research (2017–2018). She was the founding Editor in Chief of the journal The Art, Science, and Engineering of Programming, and led the creation of the Proceedings of the ACM on Programming Languages.</p>
+<p>She has a Ph.D. in Computer Science from Northeastern University, and MS and BS degrees in Electrical and Computer Engineering from Instituto Superior Técnico in Portugal. She is a Fellow of the IEEE and of the International Academy of Artificial Intelligence Sciences (AAIS), and received an NSF CAREER Award.</p>
 </div>
 </div>
 

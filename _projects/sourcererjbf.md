@@ -4,6 +4,7 @@ title: SourcererJBF
 subtitle: A Java Build Framework for Large-Scale Compilation
 order: 2
 years: 2021–2024
+image: /images/projects/sourcererjbf/card.png
 tags: [Build Systems, Dataset, Tool]
 summary: >-
   A framework that automatically compiles large Java corpora without project-specific

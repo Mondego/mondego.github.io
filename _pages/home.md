@@ -9,19 +9,30 @@ permalink: /
 <div class="home" markdown="0">
 
 <p class="home-intro">
-We study large software systems and the large data they produce.
-Our work covers AI for code and large language models, code clone detection and reuse,
-empirical studies of software, and programming languages and systems.
+We study large language models and how they can improve software.
+We look inside the models: what they memorize, what their embeddings reveal,
+and how new architectures can make their reasoning more reliable.
+We also use them to write formal specifications, parallelize code and check code style,
+and to build assistants that answer from chosen documents.
 The group is led by <a href="https://ics.uci.edu/~lopes/" target="_blank" rel="noopener">Prof. Crista Lopes</a>
 in the <a href="https://www.informatics.uci.edu/" target="_blank" rel="noopener">Department of Informatics</a>,
 Donald Bren School of Information and Computer Sciences.
 </p>
 
-<p class="home-more">
-<a href="{{ site.url }}{{ site.baseurl }}/publications">Read our papers</a>
-<a href="{{ site.url }}{{ site.baseurl }}/projects">See our projects</a>
-<a href="{{ site.url }}{{ site.baseurl }}/members">Meet the people</a>
-<a href="https://github.com/Mondego" target="_blank" rel="noopener">Code on GitHub</a>
-</p>
+{% if site.data.news.size > 0 %}
+<h2 class="home-heading home-news-heading">News</h2>
+<ul class="home-news">
+{% for n in site.data.news %}  <li><span class="home-news-date">{{ n.date }}</span> {% if n.url %}<a href="{{ n.url | relative_url }}">{{ n.text }}</a>{% else %}<span>{{ n.text }}</span>{% endif %}</li>
+{% endfor %}</ul>
+{% endif %}
+
+{% if site.data.crista_posts.size > 0 %}
+<h2 class="home-heading home-news-heading">Articles and Posts</h2>
+<ul class="home-news">
+{% for p in site.data.crista_posts %}  <li><span class="home-news-date">{{ p.date }}</span>
+    <div class="home-post"><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title | escape }}</a>
+      {% for q in p.quotes %}<p>{{ q | escape }}</p>{% endfor %}</div></li>
+{% endfor %}</ul>
+{% endif %}
 
 </div>

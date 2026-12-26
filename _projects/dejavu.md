@@ -4,6 +4,7 @@ title: DéjàVu
 subtitle: A Map of Code Duplicates on GitHub
 order: 4
 years: 2017
+image: /images/projects/dejavu/card.png
 tags: [Code Clones, Dataset, Empirical Study]
 award: OOPSLA 2017 Distinguished Paper Award
 summary: >-

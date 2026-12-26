@@ -1,0 +1,5 @@
+# News on the home page, newest first. One short line each.
+# url: optional, a page on this site (/projects/strat/) or a full link.
+- date: Dec 2026
+  text: “The Geometry of Logic” accepted at ICLR 2027
+  url: /projects/strat/

@@ -231,11 +231,12 @@
   amount: "$34,225"
 
 # Industry support ("Other" in the CV; no project titles given)
-# Google: from Iris Ma, not in the CV; amount to be added.
+# Google: a gift, not a grant; amount from Iris Ma, not in the CV.
 - title: "Google"
   category: gift
   logo: Google_2015.webp
   start: 2025
+  amount: "$75,000 (gift)"
 
 # Amazon AWS: listed under "Additional gifts" on the old group site
 #   (Downloads/mondego/index.html); not in the CV. It was AWS credits, not money;

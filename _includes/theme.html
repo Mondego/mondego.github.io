@@ -1,0 +1,21 @@
+<script>
+  // Light or dark mode: the visitor's saved choice, else the device setting. Runs before the page is drawn, so it does not flash.
+  (function () {
+    var root = document.documentElement, KEY = 'mondego-mode';
+    var device = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+    var saved = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+    var chosen = saved();
+    var apply = function () {
+      root.setAttribute('data-mode', chosen === 'dark' || chosen === 'light' ? chosen : device && device.matches ? 'dark' : 'light');
+    };
+    apply();
+    if (device && device.addEventListener) device.addEventListener('change', apply);
+    window.addEventListener('storage', function (e) { if (e.key === KEY) { chosen = e.newValue; apply(); } });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('.mode-toggle')) return;
+      chosen = root.getAttribute('data-mode') === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem(KEY, chosen); } catch (e) {}
+      apply();
+    });
+  })();
+</script>

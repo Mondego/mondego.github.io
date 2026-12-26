@@ -40,7 +40,6 @@ permalink: /publications/
 </div>
 <div id="pub-pager" class="pub-pager"></div>
 
-<br><br>
 <style>
 .pub-pager {
   clear: both;
@@ -55,18 +54,18 @@ permalink: /publications/
   min-width: 36px;
   height: 36px;
   padding: 0 10px;
-  border: 1px solid #E2E2E2;
+  border: 1px solid var(--rule);
   border-radius: 4px;
   background: transparent;
   color: inherit;
   font-size: 14px;
   cursor: pointer;
 }
-.pub-pager .pageBtn:hover:not([disabled]):not(.current) { background: #F6F6F6; }
-.pub-pager .pageBtn.current { background: #1A1A1A; border-color: #1A1A1A; color: #fff; cursor: default; }
+.pub-pager .pageBtn:hover:not([disabled]):not(.current) { background: var(--surface); }
+.pub-pager .pageBtn.current { background: var(--ink); border-color: var(--ink); color: var(--bg); cursor: default; }
 .pub-pager .pageBtn[disabled] { opacity: 0.4; cursor: default; }
-.pub-pager .pageGap { padding: 0 4px; color: #5C5C5C; }
-.pub-pager .pageInfo { flex-basis: 100%; text-align: center; font-size: 13px; color: #5C5C5C; margin-top: 4px; }
+.pub-pager .pageGap { padding: 0 4px; color: var(--muted); }
+.pub-pager .pageInfo { flex-basis: 100%; text-align: center; font-size: 13px; color: var(--muted); margin-top: 4px; }
 
 .container {
   height: 200px;
@@ -86,26 +85,20 @@ permalink: /publications/
   display: inline-block;
   padding: 0 7px;
   margin-right: 4px;
-  border: 1px solid #B9CFEC;
+  border: 1px solid var(--tag-rule);
   border-radius: 3px;
-  background-color: #E8F0FB;
-  color: #1D4F91;
+  background-color: var(--tag-bg);
+  color: var(--tag-ink);
   font-size: 12px;
   line-height: 18px;
   vertical-align: 1px;
   white-space: nowrap;
 }
 
-.pub-venue.pub-book { background-color: #FBE9F1; border-color: #EDBFD3; color: #A01E5A; }
-.pub-venue.pub-chapter { background-color: #FCF1DC; border-color: #EBD3A0; color: #805200; }
-.pub-venue.pub-review { background-color: #F1EBFA; border-color: #D3C3EA; color: #5F3D94; }
-.pub-venue.pub-arxiv { background-color: #E6F4EC; border-color: #B5DAC5; color: #1F6B43; }
-.pub-venue.pub-report { background-color: #EDF0F3; border-color: #C9D1D8; color: #47545F; }
-
 a.pub-extra { font-weight: bold; }
 
 .pub-award {
-  color: #B3261E;
+  color: var(--award);
   font-weight: 500;
 }
 
@@ -117,4 +110,3 @@ a.pub-extra { font-weight: bold; }
   margin-right:6px;
 }
 </style>
-<br><br>

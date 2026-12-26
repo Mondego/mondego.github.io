@@ -22,8 +22,16 @@ Donald Bren School of Information and Computer Sciences.
 {% if site.data.news.size > 0 %}
 <h2 class="home-heading home-news-heading">News</h2>
 <ul class="home-news">
-{% for n in site.data.news %}  <li><span class="home-news-date">{{ n.date }}</span> {% if n.url %}<a href="{{ n.url | relative_url }}">{{ n.text }}</a>{% else %}<span>{{ n.text }}</span>{% endif %}</li>
+{% for n in site.data.news limit:5 %}  <li><span class="home-news-date">{{ n.date }}</span> {% if n.url %}<a href="{{ n.url | relative_url }}">{{ n.text }}</a>{% else %}<span>{{ n.text }}</span>{% endif %}</li>
 {% endfor %}</ul>
+{% if site.data.news.size > 5 %}
+<details class="home-more">
+<summary>More ({{ site.data.news.size | minus: 5 }})</summary>
+<ul class="home-news">
+{% for n in site.data.news offset:5 %}  <li><span class="home-news-date">{{ n.date }}</span> {% if n.url %}<a href="{{ n.url | relative_url }}">{{ n.text }}</a>{% else %}<span>{{ n.text }}</span>{% endif %}</li>
+{% endfor %}</ul>
+</details>
+{% endif %}
 {% endif %}
 
 {% if site.data.crista_posts.size > 0 %}

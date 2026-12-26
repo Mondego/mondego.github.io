@@ -721,6 +721,29 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
   font-variant-numeric: tabular-nums;
 }
 
+/* everything after the first five news lines, folded */
+.home-more summary {
+  display: inline-block;
+  padding: 4px 0;
+  font-size: 1.6rem;
+  color: $theme-muted;
+  cursor: pointer;
+}
+.home-more summary::-webkit-details-marker { display: none; }
+.home-more summary:after {   /* arrow: down when folded, up when open */
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 8px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-3px) rotate(45deg);
+}
+.home-more[open] summary:after { transform: rotate(225deg); }
+.home-more summary:hover { color: $theme-accent; }
+.home-more summary:focus-visible { outline: 2px solid $theme-accent; outline-offset: 2px; }
+
 .home-post { margin-bottom: 12px; }
 
 .home-post a { font-weight: 700; }
@@ -735,6 +758,7 @@ a.project-link:focus-visible { color: $theme-bg; background-color: $theme-ink; t
 @media (pointer: coarse) {
   .home-news li { padding: 0; }
   .home-news-date { padding-top: 8px; }
+  .home-more summary { padding: 10px 0; min-height: 44px; }
   .home-news a { display: inline-block; padding: 8px 0; }
   .home-post a + p { margin-top: 0; }
 }
@@ -779,13 +803,50 @@ html[data-mode] .mode-toggle { display: flex; }
 html[data-mode="dark"] .mode-to-dark { display: none; }
 html[data-mode="dark"] .mode-to-light { display: inline; }
 
-@media (min-width: 768px) {
-  .mode-toggle { margin: 12px -12px 12px 16px; }
-  .navbar-default .navbar-nav > li > a { padding-left: 10px; padding-right: 10px; }   /* room for the button */
+/* GitHub, Google Scholar and the mode button: one set of line icons, lighter than the page names */
+.nav-icon svg,
+.mode-toggle svg { width: 18px; height: 18px; }
+.nav-icon svg { vertical-align: -3px; }
+
+@media (min-width: 992px) {
+  .mode-toggle { width: 34px; margin: 12px -8px 12px 15px; }
+  .mode-toggle,
+  .navbar-default .navbar-nav > .nav-icon > a { color: $theme-muted; }
+  .mode-toggle:hover,
+  .navbar-default .navbar-nav > .nav-icon > a:hover { color: $theme-accent; }
+  .navbar-default .navbar-nav > li > a { padding-left: 10px; padding-right: 10px; }
+  .navbar-default .navbar-nav > .nav-icon > a { padding-left: 8px; padding-right: 8px; }
+  .navbar-nav > li:not(.nav-icon) + .nav-icon { margin-left: 8px; }   /* page names and icons are two groups */
+
+  .nav-icon span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
 }
 
-@media (max-width: 767px) {
+@media (min-width: 992px) and (pointer: coarse) {   /* 44px tap areas on large tablets */
+  .mode-toggle { width: 44px; margin-right: -13px; margin-left: 15px; }
+  .navbar-default .navbar-nav > .nav-icon > a { padding-left: 13px; padding-right: 13px; }
+}
+
+@media (max-width: 991px) and (pointer: coarse) {
+  .navbar-default .navbar-nav > li > a { padding-top: 12px; padding-bottom: 12px; }
+}
+
+@media (max-width: 991px) {
   .navbar-toggle { margin-right: 4px; }
+  .navbar-default .navbar-nav > li > a { font-size: 18px; }
+  .nav-icon svg { margin-right: 8px; }
+}
+
+/* a clicked link keeps the focus: show it only to keyboard users */
+.navbar-default .navbar-nav > li > a:focus:not(:hover):not(:focus-visible),
+.navbar-default .navbar-brand:focus:not(:hover):not(:focus-visible) { color: $theme-ink; }
+@media (min-width: 992px) {
+  .navbar-default .navbar-nav > .nav-icon > a:focus:not(:hover):not(:focus-visible) { color: $theme-muted; }
 }
 
 /* on a short page the footer stays at the bottom of the window */
@@ -797,7 +858,7 @@ html body {
   padding-top: 16px;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 992px) {
   html body {
     padding-top: 40px;
   }
@@ -806,14 +867,14 @@ html body {
   }
   .navbar-default .navbar-brand {
     height: 68px;
-    padding: 22px 15px;
+    padding: 22px 0 22px 15px;
     font-size: 22px;
     line-height: 24px;
   }
   .navbar-default .navbar-nav > li > a {
     padding-top: 23px;
     padding-bottom: 23px;
-    font-size: 17px;
+    font-size: 19px;
     line-height: 22px;
   }
 }
@@ -833,7 +894,6 @@ html body {
 @media (pointer: coarse) {
   .navbar-toggle { width: 44px; height: 44px; margin-top: 3px; margin-bottom: 3px; }
   .navbar-toggle .icon-bar { margin-left: auto; margin-right: auto; }
-  .navbar-default .navbar-nav > li > a { padding-top: 12px; padding-bottom: 12px; }
   .filters .filterBtn { min-width: 44px; min-height: 44px; }
   #pub-pager .pageBtn { min-width: 44px; height: 44px; }
   .pub-full-list a { display: inline-block; min-width: 44px; padding: 12px 0; }

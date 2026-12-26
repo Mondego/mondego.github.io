@@ -12,6 +12,9 @@
     if (device && device.addEventListener) device.addEventListener('change', apply);
     window.addEventListener('storage', function (e) { if (e.key === KEY) { chosen = e.newValue; apply(); } });
     document.addEventListener('click', function (e) {
+      // A mouse or touch click on a link to another tab, or on the button, leaves no highlight behind. Keyboard focus stays.
+      var used = e.detail > 0 && e.target.closest && e.target.closest('a[target="_blank"], .mode-toggle');
+      if (used) used.blur();
       if (!e.target.closest || !e.target.closest('.mode-toggle')) return;
       chosen = root.getAttribute('data-mode') === 'dark' ? 'light' : 'dark';
       try { localStorage.setItem(KEY, chosen); } catch (e) {}

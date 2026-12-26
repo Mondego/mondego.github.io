@@ -1,5 +1,20 @@
-# News on the home page, newest first. One short line each.
+# News on the home page, newest first. One short line each. After the first five, the rest is folded under "More".
 # url: optional, a page on this site (/projects/strat/) or a full link.
 - date: Dec 2026
   text: “The Geometry of Logic” accepted at ICLR 2027
   url: /projects/strat/
+- date: Sep 2026
+  text: “How Much Do Modern Embeddings Reveal?” accepted at BlackboxNLP @ EMNLP 2026
+  url: https://aclanthology.org/2026.blackboxnlp-1.6/
+- date: Dec 2025
+  text: Iris Ma advanced to PhD candidacy
+  url: https://aclanthology.org/2025.l2m2-1.13/
+- date: Nov 2025
+  text: Vanessa Klotzman defended her PhD. Congratulations, Dr. Klotzman!
+  url: https://escholarship.org/uc/item/2zs4w991
+- date: Jun 2025
+  text: "“Memorization: A Close Look at Books” accepted at L2M2 @ ACL 2025"
+  url: https://aclanthology.org/2025.l2m2-1.13/
+- date: May 2025
+  text: “Development of a CDH-Specific Conversational Assistant Using RAG” published in the IPLDSC proceedings
+  url: https://doi.org/10.1007/978-3-031-88346-0_3

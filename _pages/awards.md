@@ -51,6 +51,7 @@ permalink: /awards/
 <style>
 .awards-subheading { font-size: 24px; margin: 24px 0 8px; }
 .award-list { list-style: none; padding: 0; margin: 0 0 32px; }
+.award-list:last-of-type { margin-bottom: 0; }
 .award {
   display: flex;
   gap: 24px;

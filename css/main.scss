@@ -64,11 +64,9 @@ $theme-rule: var(--rule);
 $theme-accent: var(--accent);
 $theme-field: var(--field);
 $theme-field-rule: var(--field-rule);
-$theme-footer-bg: var(--bg);
 $theme-footer-ink: var(--ink);
 $theme-footer-muted: var(--accent);
 $theme-footer-rule: var(--rule);
-$theme-footer-accent: var(--ink);
 
 /* Bootstrap's own colors, with the same selectors, so that they follow the mode */
 body { background-color: $theme-bg; color: $theme-ink; }
@@ -264,36 +262,39 @@ firstp {
 #publications_space .col-sm-12 { padding-left: 0; padding-right: 0; }
 #publications_space p { text-wrap: pretty; }
 
-/* Footer */
+/* Footer: who we are on the left, how to reach us on the right, three lines each */
 
-#footer .col-sm-4 { padding-left: 16px; padding-right: 16px; }
-
-#footer.panel {
-  margin-bottom: 0;
-  border-width: 1px 0 0;
-  border-radius: 0;
-  box-shadow: none;
-  border-color: $theme-footer-rule;
+#footer {
+  margin-top: 32px;   /* the only space above the footer: the last item of a page has none below it */
+  border-top: 1px solid $theme-footer-rule;
+  color: $theme-muted;
+  font-size: 1.4rem;   /* 14px: lighter than the page; Bootstrap sets 1rem to 10px */
 }
 
-#footer .panel-footer {
-  border-width: 0;
-  border-radius: 0;
-  background-color: $theme-footer-bg;
-  color: $theme-footer-ink;
-  border-top-color: $theme-footer-rule;
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  line-height: 2.4rem;
 }
 
-#footer .panel-footer b {
-  color: $theme-footer-accent;
+.footer-row:before,
+.footer-row:after { content: none; }   /* Bootstrap's clearfix would count as flex items */
+.footer-row > div > * { display: block; }
+.footer-row b { color: $theme-footer-ink; font-size: 1.6rem; line-height: 2.4rem; }
+.footer-row a { color: $theme-footer-muted; }
+.footer-row a:hover { color: $theme-footer-ink; }
+.footer-contact { text-align: right; }
+
+@media (max-width: 47.9375em) {
+  .footer-row { flex-direction: column; }
+  .footer-contact { text-align: left; }
 }
 
-#footer .panel-footer a {
-  color: $theme-footer-muted;
-}
-
-#footer .panel-footer a:hover {
-  color: $theme-footer-ink;
+@media (pointer: coarse) {
+  .footer-row a { padding: 12px 0; min-height: 44px; }
 }
 
 /* People page */
@@ -451,6 +452,8 @@ a.person-photo:focus-visible {
   margin-bottom: 48px;
 }
 
+.project-grid:last-of-type { margin-bottom: 0; }
+
 a.project-card {
   display: flex;
   flex-direction: column;
@@ -530,7 +533,7 @@ a.project-card:focus-visible { outline: 2px solid $theme-accent; outline-offset:
 .project-tag--award { color: $theme-accent; border-color: $theme-accent; }
 
 /* one centered column, as wide as the home page */
-.project.col-sm-12 { float: none; max-width: 802px; margin: 0 auto 48px; }
+.project.col-sm-12 { float: none; max-width: 802px; margin: 0 auto; }
 
 .project-back {
   display: inline-block;
@@ -777,13 +780,17 @@ html[data-mode="dark"] .mode-to-dark { display: none; }
 html[data-mode="dark"] .mode-to-light { display: inline; }
 
 @media (min-width: 768px) {
-  .mode-toggle { margin: 12px -12px 12px 18px; }
+  .mode-toggle { margin: 12px -12px 12px 16px; }
   .navbar-default .navbar-nav > li > a { padding-left: 10px; padding-right: 10px; }   /* room for the button */
 }
 
 @media (max-width: 767px) {
   .navbar-toggle { margin-right: 4px; }
 }
+
+/* on a short page the footer stays at the bottom of the window */
+html body { display: flex; flex-direction: column; height: auto; min-height: 100vh; }
+#container { flex: 1 0 auto; width: 100%; }
 
 /* header.html has an inline "html, body { padding: 0 }" reset; out-specify it */
 html body {

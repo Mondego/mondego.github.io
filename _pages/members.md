@@ -59,9 +59,6 @@ permalink: /members/
 {% endfor %}
 {:/nomarkdown}
 
-<br>
-<br>
-<br>
 {::nomarkdown}
 <script src="{{ site.baseurl }}/js/notes.js" data-base="{{ site.baseurl }}" defer></script>
 {:/nomarkdown}

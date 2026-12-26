@@ -96,7 +96,7 @@ permalink: /grants/
 .grant-body { flex: 1; min-width: 0; }
 .grant-title { font-weight: 500; font-size: 16px; margin-bottom: 4px; }
 .grant-meta, .grant-people { font-size: 14px; color: var(--muted); }
-.sponsors-section { margin: 0 0 48px; padding-top: 32px; border-top: 1px solid var(--rule); }
+.sponsors-section { margin: 0; padding-top: 32px; border-top: 1px solid var(--rule); }
 .sponsor-logos {
   display: flex;
   flex-wrap: wrap;

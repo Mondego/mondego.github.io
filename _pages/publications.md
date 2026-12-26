@@ -40,7 +40,6 @@ permalink: /publications/
 </div>
 <div id="pub-pager" class="pub-pager"></div>
 
-<br><br>
 <style>
 .pub-pager {
   clear: both;
@@ -111,4 +110,3 @@ a.pub-extra { font-weight: bold; }
   margin-right:6px;
 }
 </style>
-<br><br>

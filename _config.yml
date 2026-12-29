@@ -10,7 +10,7 @@ title: Mondego Research Group
 email: lopes@ics.uci.edu
 description: > # this means to ignore newlines until "baseurl:"
   Mondego Research Group at UC Irvine, led by Prof. Crista Lopes.
-  We study large software systems: AI for code, code clones, and empirical software engineering.
+  We study large language models and how they can improve software.
 baseurl: ""
 url: ""
 future: true

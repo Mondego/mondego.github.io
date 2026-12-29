@@ -6,7 +6,7 @@ order: 4
 years: 2017
 image: /images/projects/dejavu/card.png
 tags: [Code Clones, Dataset, Empirical Study]
-award: OOPSLA 2017 Distinguished Paper Award
+award: OOPSLA 2017 Distinguished Artifact Award
 summary: >-
   An analysis of 428 million files in 4.5 million GitHub projects, which found that 70% of
   the code on GitHub is a clone of previously created files.

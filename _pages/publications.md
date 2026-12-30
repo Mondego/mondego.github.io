@@ -1,7 +1,7 @@
 ---
 title: "Publications"
 layout: publications 
-excerpt: "Name -- Publications."
+excerpt: "Mondego publications"
 sitemap: false 
 permalink: /publications/
 ---

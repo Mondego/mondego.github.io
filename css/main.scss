@@ -843,6 +843,8 @@ html[data-mode="dark"] .mode-to-light { display: inline; }
 }
 
 /* a clicked link keeps the focus: show it only to keyboard users */
+a:focus:not(:focus-visible) { outline: 0; }
+.navbar-default .navbar-toggle:focus:not(:hover):not(:focus-visible) { background-color: transparent; }
 .navbar-default .navbar-nav > li > a:focus:not(:hover):not(:focus-visible),
 .navbar-default .navbar-brand:focus:not(:hover):not(:focus-visible) { color: $theme-ink; }
 @media (min-width: 992px) {
